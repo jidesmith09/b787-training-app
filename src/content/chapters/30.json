@@ -1,0 +1,223 @@
+{
+  "ata": "30",
+  "title": "Ice & Rain Protection",
+  "pages": 174,
+  "category": "Airframe Systems",
+  "summary": "Here is a comprehensive training summary for B787 ATA 30 (Ice & Rain Protection), formatted in HTML as requested.\n\n<h3>ATA 30 - Ice & Rain Protection: System Overview</h3>\n\n<p>The B787 Ice and Rain Protection system is designed to prevent ice formation on critical aerodynamic surfaces, engine inlets, and air data sensors, while also providing windshield rain removal and anti-fog capabilities. The system is highly automated, utilizing the Common Core System (CCS) for control and monitoring, with minimal pilot intervention required for normal operations.</p>\n\n<h3>System Components & Architecture</h3>\n<ul>\n    <li><strong>Wing Ice Protection System (WIPS):</strong> Electro-thermal system using heater mat assemblies (HMA) embedded in the leading edge slats. Controlled by the Wing Ice Protection Controller Unit (WIPCU).</li>\n    <li><strong>Engine Anti-Ice (EAI):</strong> Pneumatic system using bleed air to protect engine inlet cowls. Controlled by the Main Engine Data Concentrator (MEDC).</li>\n    <li><strong>Cabin Air Compressor Inlet Ice Protection (CIPS):</strong> Electro-thermal heaters on the CAC inlet duct leading edge. Controlled by the CCS.</li>\n    <li><strong>Primary Ice Detection System (PIDS):</strong> Two ice detectors that sense icing conditions and provide data to the CCS for automatic system activation.</li>\n    <li><strong>Air Data Sensors Ice Protection:</strong> Automatic heating for pitot probes and AOA sensors, controlled by the Air Data Reference Function (ADRF).</li>\n    <li><strong>Window Heat & Rain Removal:</strong> Electrical heating for windshield anti-fog and bleed air for rain removal.</li>\n</ul>\n\n<h3>System Operation & Modes</h3>\n<p><strong>WIPS Operation:</strong></p>\n<ul>\n    <li><strong>Auto Mode:</strong> Activates when PIDS detects icing conditions. Operates in three altitude-based modes:\n        <ul>\n            <li><strong>Anti-Ice (Surface to 20,300 ft):</strong> Continuous heating of slats 2,3,4,5 (L) and 8,9,10,11 (R). Max power: 165 kW.</li>\n            <li><strong>Limited Anti-Ice (20,300 to 30,500 ft):</strong> Slats 2 and 11 unheated. Max power: 125 kW.</li>\n            <li><strong>De-Ice (Above 30,500 ft):</strong> Cyclic heating (1-4 min per slat). Max power: 45 kW.</li>\n        </ul>\n    </li>\n    <li><strong>ON Mode:</strong> Continuous operation when TAT is less than 25°C (77°F), regardless of PIDS input.</li>\n    <li><strong>Ground Operation:</strong> Inhibited below 80 knots ground speed, except for ground test mode (5 kW for 3 minutes).</li>\n</ul>\n\n<p><strong>EAI Operation (GEnx):</strong></p>\n<ul>\n    <li>Controlled by MEDC using PIDS data and cockpit switch position.</li>\n    <li>Hot bleed air is regulated to 35 psi at the PRSOV outlet and 40 psig at the PRV outlet.</li>\n    <li>Valves can be locked in closed, open, or mid-lock positions for dispatch.</li>\n</ul>\n\n<p><strong>CIPS Operation:</strong></p>\n<ul>\n    <li>Fully automatic; no manual controls for normal operation.</li>\n    <li>Does not operate on the ground or when the FOD door is deployed in flight.</li>\n    <li>Activates when EAI is in AUTO and PIDS detects icing, or when EAI is ON and TAT is less than 38°F (10°C).</li>\n</ul>\n\n<p><strong>Air Data Sensor Heating:</strong></p>\n<ul>\n    <li>Activates automatically when an engine is running. No flight deck manual control.</li>\n    <li><strong>Low Heat:</strong> 115V AC when on ground at 50 knots or less.</li>\n    <li><strong>High Heat:</strong> 200V AC when airspeed exceeds 50 knots.</li>\n</ul>\n\n<h3>Key Specifications & Limitations</h3>\n<ul>\n    <li><strong>WIPS Power:</strong> 235V AC for heater mats; 28V DC for control power. Max sensor temperature: 106°C.</li>\n    <li><strong>EAI Pressure:</strong> PRSOV regulates to 35 psi; PRV limits to 40 psig.</li>\n    <li><strong>WIPS ON Mode:</strong> Only operates when TAT is less than 25°C (77°F).</li>\n    <li><strong>CIPS Dispatch:</strong> Permitted with CIPS inoperative only if not operating in known or forecast icing, and within 120 minutes of a suitable airport.</li>\n    <li><strong>EAI Dispatch (PRV Inop):</strong> PRV must be locked mid-position; OAT must be 38°C or less throughout flight.</li>\n    <li><strong>PIDS Dispatch:</strong> MMEL permits dispatch with an ice detector failure.</li>\n    <li><strong>AD 2018-17-03:</strong> Requires inspection/modification of CIPS inlet lip heater wire harness within 36 months.</li>\n</ul>\n\n<h3>System Interactions</h3>\n<ul>\n    <li><strong>PIDS to WIPS/EAI/CIPS:</strong> Ice detection data is sent via the Common Data Network (CDN) to automatically activate all ice protection systems.</li>\n    <li><strong>WIPS Symmetry:</strong> If a heater mat fails in one zone, the WIPCU turns off the corresponding zone on the opposite wing to maintain symmetrical lift.</li>\n    <li><strong>CIPS Backup:</strong> Uses EAI operation data as a backup if the primary ice detector signal is unavailable.</li>\n    <li><strong>EAI to CIPS:</strong> CIPS activates when EAI is ON and TAT is below 38°F (10°C).</li>\n    <li><strong>Air Data to PIDS:</strong> PIDS uses AOA, air temperature, static pressure, and ground speed data from the Flight Control Electronics (FCE) for ice detection calculations.</li>\n</ul>\n\n<h3>Memory Items & Warnings</h3>\n<ul>\n    <li><strong>No Memory Items:</strong> The B787 ATA 30 systems are fully automatic with no pilot memory items for normal or abnormal operation.</li>\n    <li><strong>WARNING:</strong> Heated leading edge slats during WIPS ground tests can cause burn injury and damage to equipment.</li>\n    <li><strong>WARNING:</strong> CAC inlet can become hot during CIPS operation and can cause heat injury.</li>\n    <li><strong>EICAS Message:</strong> \"WING ANTI-ICE SYS\" indicates loss of heating by one heater mat segment.</li>\n    <li><strong>HDD Indication:</strong> Green \"WAI\" indication below N1 when WIPS operates in AUTO or ON mode.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the main functions of the B787 ATA 30 Ice and Rain Protection system?",
+      "back": "Prevents ice formation on wing leading edges, engine inlets, CAC inlets, air data probes, and water/waste lines. Provides windshield rain removal, cleaning, and anti-fog protection for flight deck windows.",
+      "hint": "Think surfaces and windows.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Name the four main subsystems under ATA 30 that provide ice protection.",
+      "back": "Wing Ice Protection System (WIPS), Engine Anti-Ice (EAI) System, Cabin Air Compressor Inlet Ice Protection (CIPS), and Air Data Sensors Ice Protection.",
+      "hint": "Wing, Engine, CAC, Probes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "How does the Primary Ice Detection System (PIDS) detect icing conditions?",
+      "back": "External air flows around two thermometers. One senses total air temperature; the other senses the equivalent temperature of the heat necessary to remove water. The microprocessor calculates if icing conditions exist.",
+      "hint": "Two thermometers measure temperature and heat needed to remove water.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "What data inputs does the PIDS use to calculate icing conditions?",
+      "back": "Moisture, Ground Speed, Air/Ground data, Angle of Attack (AOA), Air Temperature, and Static Pressure.",
+      "hint": "Six inputs including moisture and flight parameters.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the power source for each ice detector in the PIDS?",
+      "back": "115 VAC from on-side main buses via Remote Power Distribution Units (RPDU). Each detector is powered from a different RPDU.",
+      "hint": "Voltage and distribution unit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the MMEL limitation for the Primary Ice Detection System (PIDS)?",
+      "back": "The Boeing MMEL permits dispatch with an ice detector failure.",
+      "hint": "Dispatch is allowed with a failure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "Which component controls the Engine Anti-Ice (EAI) system on the GEnx engine?",
+      "back": "The Main Engine Data Concentrator (MEDC).",
+      "hint": "MEDC.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the two regulated pressures in the EAI system and where are they measured?",
+      "back": "PRSOV outlet: 35 psi. PRV outlet: 40 psig.",
+      "hint": "One at the core valve, one downstream.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the EAI Controller Air Cooler (CAC)?",
+      "back": "Cools the hot, high-pressure 'muscle air' before it reaches the EAI valve controller. It uses fan air and has no active control.",
+      "hint": "Cools air for the valve controller.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What are the locking capabilities of the EAI PRSOV and PRV valves?",
+      "back": "PRSOV: Can be locked in the closed or mid-lock open position. PRV: Can be locked in the open or mid-lock open position.",
+      "hint": "PRSOV can be closed; PRV can be open.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "If the EAI PRV is inoperative, what is the OAT limitation for dispatch?",
+      "back": "OAT must be 38°C or less throughout the entire flight.",
+      "hint": "Temperature limit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Cabin Air Compressor Inlet Ice Protection (CIPS) system?",
+      "back": "Prevents ice formation on the leading edge of the CAC inlet duct assembly and decreases ice accumulation inside the duct.",
+      "hint": "Protects the CAC inlet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "How is the CIPS system normally controlled?",
+      "back": "Fully automatic via the Common Core System (CCS). No manual controls for usual operation.",
+      "hint": "Automatic, no pilot action needed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "When does the CIPS system NOT operate?",
+      "back": "CIPS does not operate on the ground, and it does not operate in the air when the Foreign Object Damage (FOD) door is deployed.",
+      "hint": "Ground and FOD door deployed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the backup mode for CIPS if the primary ice detector signal is unavailable?",
+      "back": "It uses engine anti-ice (EAI) operation data as a backup mode.",
+      "hint": "Uses EAI data.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What components provide temperature feedback to the CCS for CIPS control?",
+      "back": "Integral Temperature Sensors (2 per intake) embedded in the inlet leading edge.",
+      "hint": "Two sensors per intake.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Window Heat and Rain Removal systems (ATA 30-40 series)?",
+      "back": "Provides windshield rain removal, cleaning, and anti-fog protection for flight deck windows.",
+      "hint": "Visibility and fog prevention.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the source of bleed air for the Engine Anti-Ice (EAI) system?",
+      "back": "Hot, high-pressure air from the engine's high-pressure bleed port (7th stage / booster).",
+      "hint": "Engine bleed port.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the EAI Pressure Sensors (x2)?",
+      "back": "Measure the pressure of the hot air in the EAI duct and provide feedback to the MEDC.",
+      "hint": "Measure duct pressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the dispatch limitation if one EAI pressure sensor is inoperative on one engine?",
+      "back": "The associated PRSOV must be locked in the mid position, the associated PRV must operate normally, OAT must be less than 38°C, and appropriate performance adjustments must be applied.",
+      "hint": "PRSOV locked mid, PRV normal, OAT limit, performance adjustment.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 30 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Engine Anti-Ice PRSOV regulated pressure",
+      "value": "35",
+      "condition": "PRSOV outlet, during normal EAI operation",
+      "unit": "psi"
+    },
+    {
+      "parameter": "Engine Anti-Ice PRV regulated pressure",
+      "value": "40",
+      "condition": "PRV outlet, downstream of PRSOV, during normal EAI operation",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Maximum OAT for dispatch with PRV inoperative",
+      "value": "38",
+      "condition": "PRV locked in mid position, associated PRSOV and MEDC Channel A operational",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Wing Anti-Ice (WIPS) activation temperature threshold",
+      "value": "10",
+      "condition": "Total Air Temperature (TAT) at or below this value for automatic activation",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Engine Anti-Ice (EAI) activation temperature threshold",
+      "value": "10",
+      "condition": "TAT at or below this value for automatic activation via PIDS",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Minimum ambient temperature for engine anti-ice operation on ground",
+      "value": "-40",
+      "condition": "Below this temperature, EAI may not be selected on ground due to duct damage risk",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Maximum continuous EAI operation time",
+      "value": "Continuous",
+      "condition": "No time limit; system designed for continuous operation in icing conditions",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Windshield heat maximum power",
+      "value": "115",
+      "condition": "Windshield heat system, nominal operating voltage",
+      "unit": "VAC"
+    },
+    {
+      "parameter": "Ice detector probe heater power",
+      "value": "115",
+      "condition": "Ice detector probe heater, supplied from on-side main bus via RPDU",
+      "unit": "VAC"
+    },
+    {
+      "parameter": "Maximum dispatch altitude with ice detector inoperative",
+      "value": "41000",
+      "condition": "MMEL dispatch with one ice detector inoperative; flight must remain below this altitude",
+      "unit": "ft"
+    }
+  ]
+}

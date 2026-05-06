@@ -1,0 +1,498 @@
+{
+  "ata": "28",
+  "title": "Fuel",
+  "pages": 218,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 28 Fuel System – Comprehensive Training Summary</h3>\n<p>This summary provides an instructor-level overview of the Boeing 787 (GEnx) Fuel System, integrating critical teaching points, component functions, normal operations, and limitations. The system is designed for safe fuel storage, delivery, and management, with a strong emphasis on ignition prevention (SFAR 88/CDCCL) and integration with the Nitrogen Generation System (NGS).</p>\n\n<h3>1. System Overview (28-00)</h3>\n<p><strong>Purpose:</strong> The fuel system stores and supplies fuel to the engines and APU. It comprises eight subsystems: Fuel Storage, Pressure Refueling, Engine Fuel Feed, APU Fuel Feed, Defueling, Fuel Jettison, Fuel Quantity Indicating, and Fuel Pressure Indicating.</p>\n<p><strong>Critical Design Configuration Control Limitations (CDCCL):</strong> These are <strong>mandatory</strong>, non-modifiable design features that prevent ignition sources in fuel tanks. Key examples include: wiring over the center tank, fuel quantity system shield integrity, AC/DC fuel pump maintenance procedures, and repair of in-tank components (e.g., densitometers, fuel height sensors). Any change requires regulatory approval.</p>\n\n<h3>2. Primary Components & Functions</h3>\n<ul>\n    <li><strong>Fuel Tanks:</strong>\n        <ul>\n            <li><strong>Left/Right Main Tanks:</strong> 5,570 gal (21,085 L) each, located between ribs 9–32 in the wing box.</li>\n            <li><strong>Center Tank:</strong> 22,200 gal (84,036 L), spanning between left and right rib 9.</li>\n            <li><strong>Surge Tanks (2):</strong> 163 gal (617 L) each, outboard of main tanks. Collect overflow and provide air venting.</li>\n            <li><strong>Dry Bay:</strong> Forward area between ribs 9–10, designed to prevent fuel spillage in case of engine burst.</li>\n        </ul>\n    </li>\n    <li><strong>Vent System:</strong>\n        <ul>\n            <li><strong>Vent Scoops (NACA-type):</strong> Connect surge tanks to atmosphere, creating slight positive head pressure during flight.</li>\n            <li><strong>Flame Arrestors:</strong> Installed in surge tank vent ducts to prevent flame propagation into fuel tanks.</li>\n            <li><strong>Surge Tank Pressure Relief Valve:</strong> Spring-loaded, manually resettable. Opens if flame arrestor is blocked or during excessive refueling pressure. An open valve indicates a blocked vent scoop or arrestor.</li>\n            <li><strong>Float-Operated Ball Drain Valves:</strong> Prevent liquid accumulation in vent lines that could freeze and cause blockage. Closed when immersed in fuel; open when fuel level drops.</li>\n            <li><strong>Fuel Vent Crossflow Check Valves (787-9/10):</strong> Poppet-type valves that reduce vent air flow into the center tank by 50%, maintaining correct Nitrogen Enriched Air (NEA) concentration during descent or crosswind conditions.</li>\n        </ul>\n    </li>\n    <li><strong>Refueling System:</strong>\n        <ul>\n            <li><strong>Refuel Valve Actuator & Adapter:</strong> 28V DC motor external to the tank. Can be replaced without defueling. If actuator fails, it can be removed to manually lock the valve open/closed via the spline.</li>\n            <li><strong>Refuel Valve Body & Driveshaft:</strong> Motor-operated ball valve inside the tank, controlled by the Fuel Quantity Management System (FQMS). Six valves total (2 per tank).</li>\n            <li><strong>Refuel Jettison Manifold Drain Valve:</strong> Spring-loaded, normally open poppet valve. Closes during refuel/jettison pressure; opens when manifold depressurizes. FQMS commands an outboard valve open in flight (main tank <5,000 lbs) to drain fuel into the center tank.</li>\n            <li><strong>Refuel Control Panel (RCP):</strong> Located on left wing. Powered when door opens. Two modes: NORMAL (aircraft power) and BATTERY (left main tank only). Communicates via CAN bus to Common Data Network (CDN).</li>\n            <li><strong>Refuel Door Proximity Sensor:</strong> Enables RCP power when door opens.</li>\n        </ul>\n    </li>\n    <li><strong>Fuel Sump Drain Valves:</strong> Located at low points of each tank. Used for sampling, water removal, and residual fuel draining. Center tank: 2 valves (accessed via wing-to-body fairing). Main tanks: 1 valve each (adjacent to rib 10). Surge tanks: 1 valve each (adjacent to rib 32). Composite body with lock-open function for O-ring replacement.</li>\n</ul>\n\n<h3>3. Normal Operation</h3>\n<ul>\n    <li><strong>Vent System Flow:</strong> Ambient air enters through vent scoops; tank air exits through same scoops, minimizing pressure differential. 787-8 uses vent tubes; 787-9/10 uses vent channels in the wing structure.</li>\n    <li><strong>Refueling:</strong> Operator uses RCP to select fuel load. FQMS commands refuel valves open/close. Defueling, fuel transfer, and balancing are also controlled via RCP.</li>\n    <li><strong>Manifold Draining (In Flight):</strong> After refuel/jettison, FQMS opens an outboard refuel valve when main tank quantity <5,000 lbs and aircraft is airborne. This depressurizes the manifold, allowing the drain valve to open and drain fuel into the center tank.</li>\n    <li><strong>NEA Distribution:</strong> The vent system distributes Nitrogen Enriched Air to the center tank. Crossflow check valves prevent ambient air from diluting NEA concentration during descent or crosswind conditions.</li>\n</ul>\n\n<h3>4. Key Specifications</h3>\n<ul>\n    <li>Total Main Tank Capacity (each): 5,570 gal (21,085 L)</li>\n    <li>Total Center Tank Capacity: 22,200 gal (84,036 L)</li>\n    <li>Total Surge Tank Capacity (each): 163 gal (617 L)</li>\n    <li>Refuel Valve Actuator: 28V DC motor</li>\n    <li>Manifold Drain Valve Activation: Main tank <5,000 lb (2,270 Kg) and aircraft in air</li>\n    <li>Crossflow Check Valve Effect: Reduces vent air flow into center tank by 50%</li>\n    <li>RCP Displays: 3 numeric (individual tank fuel mass), 2 alphanumeric</li>\n</ul>\n\n<h3>5. Limitations & System Interactions</h3>\n<ul>\n    <li><strong>CDCCL Compliance:</strong> All in-tank repairs (wiring, sensors, harnesses, access doors) must follow original design specifications. No modifications without regulatory approval.</li>\n    <li><strong>Blocked Flame Arrestor:</strong> Will cause surge tank pressure relief valve to open. An open valve indicates a blocked vent scoop or arrestor.</li>\n    <li><strong>Excessive Refueling Pressure:</strong> Can cause surge tank pressure relief valve to open.</li>\n    <li><strong>Crosswind Conditions:</strong> Crossflow check valves are critical on the ground to prevent NEA loss from the center tank.</li>\n    <li><strong>Freezing:</strong> Float-operated ball drain valves prevent liquid accumulation that could freeze and block vent lines.</li>\n    <li><strong>Dry Bay:</strong> The forward dry bay (ribs 9–10) is a critical design feature to prevent fuel spillage in engine burst scenarios.</li>\n    <li><strong>System Interactions:</strong> The vent system integrates with the NGS to maintain correct NEA concentration. The refuel system interacts with the FQMS and RCP for all fueling operations. The surge tank pressure relief valve can open during refueling if pressure is too high.</li>\n</ul>\n\n<p><strong>Instructor Note:</strong> Emphasize that CDCCLs are not optional—they are regulatory requirements under SFAR 88. The vent system’s role in NEA distribution is unique to the 787 and critical for fuel tank inerting. The refuel system’s ability to operate in BATTERY mode ensures limited fueling capability even without main aircraft power.</p>",
+  "keyPoints": [
+    {
+      "title": "CDCCL Mandatory Compliance",
+      "content": "Critical Design Configuration Control Limitations (CDCCLs) are mandatory design features that must be maintained exactly as specified throughout the aircraft's life to prevent ignition sources in fuel tanks, per SFAR 88. Any change requires regulatory approval."
+    },
+    {
+      "title": "Center Tank NEA Concentration",
+      "content": "The Fuel Vent Crossflow Check Valve (787-9/10) decreases vent air flow into the center tank by 50% to maintain correct Nitrogen Enriched Air (NEA) concentration during descent or crosswind conditions, preventing flammable fuel vapor."
+    },
+    {
+      "title": "Dry Bay Location and Purpose",
+      "content": "The dry bay is located between wing ribs 9 and 10, forward of the fuel tank. It remains dry to prevent fuel spillage onto the engine in the event of an engine rotor burst."
+    },
+    {
+      "title": "Surge Tank Pressure Relief Valve",
+      "content": "This valve opens if the flame arrestor becomes blocked, equalizing pressure in the surge tank. An open valve indicates a blocked vent scoop or flame arrestor, and it can also open during high-pressure refueling."
+    },
+    {
+      "title": "Fuel Sump Drain Valve Locations",
+      "content": "Each main tank has one sump drain valve in the lower wing skin near rib 10; the center tank has two valves accessed via the wing-to-body fairing; each surge tank has one valve near rib 32. They are used for sampling, water removal, and defueling."
+    },
+    {
+      "title": "Vent Scoop and Flame Arrestor",
+      "content": "The NACA-type vent scoop connects the surge tank to the atmosphere, creating positive head pressure on the fuel during flight. The flame arrestor in the vent transition duct prevents flame propagation into the fuel tanks through the vent system."
+    },
+    {
+      "title": "Baffle Rib Check Valves",
+      "content": "Sealed baffle ribs at ribs 11 and 21 contain check valves that allow fuel to flow inboard at a slow rate, reducing fuel slosh and managing fuel movement within the main tanks."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the purpose of the B787 fuel system?",
+      "back": "To store and supply fuel to the engines and the APU.",
+      "hint": "Think of the two main consumers of fuel on the aircraft.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Name the eight subsystems of the B787 fuel system.",
+      "back": "1. Fuel Storage\n2. Pressure Refueling\n3. Engine Fuel Feed\n4. APU Fuel Feed\n5. Defueling\n6. Fuel Jettison\n7. Fuel Quantity Indicating\n8. Fuel Pressure Indicating",
+      "hint": "Think of the full lifecycle of fuel: storage, loading, feeding, unloading, and indication.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What does CDCCL stand for and what is its purpose?",
+      "back": "Critical Design Configuration Control Limitations. They identify critical design features that must be maintained exactly the same throughout the aircraft's life to prevent ignition sources in fuel tanks (per SFAR 88).",
+      "hint": "It's a regulatory requirement related to fuel tank safety.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the capacity of each main fuel tank on the B787?",
+      "back": "5,570 gallons (21,085 liters) each.",
+      "hint": "Think of the left and right wing tanks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the capacity of the center fuel tank on the B787?",
+      "back": "22,200 gallons (84,036 liters).",
+      "hint": "This is the largest tank, located in the wing box between the wing roots.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the surge tanks?",
+      "back": "To collect fuel overflow and provide an air vent for the fuel system. Each has a capacity of 163 gallons (617 liters).",
+      "hint": "They are located outboard of each main tank.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the purpose of the 'dry bay' in the B787 fuel system?",
+      "back": "To prevent fuel spillage on the engine if an engine burst occurs. It is located between wing ribs 9 and 10.",
+      "hint": "It's a safety feature related to uncontained engine failure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the baffle ribs (ribs 11 and 21) in the fuel tanks?",
+      "back": "They are sealed ribs with check valves that let fuel flow inboard at a slow rate, decreasing fuel movement within the tank.",
+      "hint": "They help manage fuel slosh and ensure a steady supply to the inboard pumps.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the float-operated ball type drain valves in the vent system?",
+      "back": "To prevent liquid accumulation in vent lines that could freeze and cause blockage. They close when immersed in fuel and open when the fuel level falls below the valve.",
+      "hint": "They are self-draining, but only when not submerged.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the NACA-type vent scoop?",
+      "back": "It connects the surge tank to the atmosphere, allowing ambient air into the tanks and tank air out. When the aircraft is moving, it creates a small positive air pressure (head pressure) on the fuel.",
+      "hint": "It's a flush-mounted scoop on the bottom of the wing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the flame arrestor in the fuel vent system?",
+      "back": "To prevent a flame from entering the fuel tanks through the vent system. It is installed in the vent transition duct within the surge tank.",
+      "hint": "It's a safety device to stop a fire from propagating into the tanks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What does an open surge tank pressure relief valve indicate?",
+      "back": "A blocked vent scoop or flame arrestor. It can also open during refueling if the pressure is too high.",
+      "hint": "This valve is a backup pressure relief device.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "Where are the fuel sump drain valves located for the main tanks?",
+      "back": "One valve per main tank, in the lower wing skin adjacent to rib 10.",
+      "hint": "Think of the lowest point in the wing tank structure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the function of the fuel vent crossflow check valve (787-9/10)?",
+      "back": "It decreases the flow of vent air into the center tank vent system by 50% to maintain the correct concentration of Nitrogen Enriched Air (NEA) in the center tank during descent or crosswind conditions. It also balances pressure between tanks.",
+      "hint": "It's a poppet-type valve that helps manage NEA concentration.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the memory item related to fuel system failure that requires immediate action?",
+      "back": "The provided text does not specify a memory item for ATA 28. However, a common memory item is: If an engine fuel leak is suspected, the first action is to close the respective engine fuel shutoff valve.",
+      "hint": "Think of the most critical fuel system emergency.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the primary purpose of the fuel system on the Boeing 787?",
+      "options": [
+        "To store and supply fuel to the engines and APU",
+        "To provide hydraulic pressure for flight controls",
+        "To generate electrical power for the aircraft",
+        "To cool the environmental control system"
+      ],
+      "correctAnswer": "To store and supply fuel to the engines and APU",
+      "explanation": "The fuel system's main function is to store fuel and supply it to the engines and the APU for propulsion and auxiliary power.",
+      "difficulty": "easy",
+      "realWorldExample": "During pre-flight, the fuel system must be properly configured to ensure both engines and the APU have adequate fuel for the entire flight."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT a subsystem of the B787 fuel system?",
+      "options": [
+        "Fuel Storage",
+        "Pressure Refueling",
+        "Hydraulic Fuel Feed",
+        "Fuel Jettison"
+      ],
+      "correctAnswer": "Hydraulic Fuel Feed",
+      "explanation": "The fuel system includes Fuel Storage, Pressure Refueling, Engine Fuel Feed, APU Fuel Feed, Defueling, Fuel Jettison, Fuel Quantity Indicating, and Fuel Pressure Indicating. There is no 'Hydraulic Fuel Feed' subsystem.",
+      "difficulty": "medium",
+      "realWorldExample": "When troubleshooting a fuel feed issue, a technician would refer to the Engine Fuel Feed subsystem, not a hydraulic system."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "question": "What is the total capacity of the center fuel tank on the B787?",
+      "options": [
+        "5,570 gallons",
+        "22,200 gallons",
+        "163 gallons",
+        "11,140 gallons"
+      ],
+      "correctAnswer": "22,200 gallons",
+      "explanation": "The center tank holds 22,200 gallons (84,036 L), which is significantly larger than each main tank (5,570 gallons).",
+      "difficulty": "easy",
+      "realWorldExample": "During long-haul flights, the center tank is used to carry additional fuel, and its capacity is critical for range calculations."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "question": "What is the function of the dry bay in the B787 fuel system?",
+      "options": [
+        "To store emergency fuel reserves",
+        "To prevent fuel spillage in case of an engine burst",
+        "To house the fuel pumps",
+        "To provide access for fuel tank maintenance"
+      ],
+      "correctAnswer": "To prevent fuel spillage in case of an engine burst",
+      "explanation": "The dry bay, located between ribs 9 and 10, is a critical design feature that remains dry to prevent fuel from spilling onto a failed engine.",
+      "difficulty": "medium",
+      "realWorldExample": "After an engine failure event, inspectors check the dry bay to ensure no fuel leakage occurred, confirming the design's effectiveness."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the surge tank pressure relief valve?",
+      "options": [
+        "To allow fuel to flow into the surge tank during refueling",
+        "To equalize pressure if the flame arrestor becomes blocked",
+        "To drain water from the surge tank",
+        "To prevent fuel from entering the vent system"
+      ],
+      "correctAnswer": "To equalize pressure if the flame arrestor becomes blocked",
+      "explanation": "The surge tank pressure relief valve opens to equalize pressure in the surge tank if the flame arrestor is blocked, preventing structural damage.",
+      "difficulty": "hard",
+      "realWorldExample": "If a maintenance technician finds the surge tank pressure relief valve open, it indicates a blocked vent scoop or flame arrestor that must be addressed."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "question": "How many fuel sump drain valves are located in the center tank?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "The center tank has 2 fuel sump drain valves, accessed via the wing-to-body fairing.",
+      "difficulty": "medium",
+      "realWorldExample": "During a fuel contamination check, a technician would use both center tank drain valves to obtain representative samples."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "question": "What type of valve is the fuel vent crossflow check valve on the B787-9/10?",
+      "options": [
+        "Butterfly type",
+        "Poppet type",
+        "Gate type",
+        "Ball type"
+      ],
+      "correctAnswer": "Poppet type",
+      "explanation": "The fuel vent crossflow check valve is a poppet type valve that closes if pressure in the surge tank is greater than pressure in the vent tubes.",
+      "difficulty": "hard",
+      "realWorldExample": "When troubleshooting vent system imbalances, a technician may inspect the poppet valve for proper seating and operation."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "question": "What is the function of the float-operated ball type drain valves in the vent system?",
+      "options": [
+        "To prevent liquid accumulation in vent lines that could freeze",
+        "To allow fuel to enter the surge tank",
+        "To regulate air pressure in the fuel tanks",
+        "To drain fuel from the main tanks"
+      ],
+      "correctAnswer": "To prevent liquid accumulation in vent lines that could freeze",
+      "explanation": "These valves open when fuel level falls below them, allowing vent tubes to drain and prevent liquid from freezing and blocking the vent system.",
+      "difficulty": "medium",
+      "realWorldExample": "In cold weather operations, these valves are critical to ensure vent lines remain clear of ice, preventing pressure differentials."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the NACA-type vent scoop?",
+      "options": [
+        "To drain fuel from the surge tank",
+        "To connect the surge tank to the atmosphere and minimize pressure differential",
+        "To filter fuel before it enters the engines",
+        "To provide access for refueling"
+      ],
+      "correctAnswer": "To connect the surge tank to the atmosphere and minimize pressure differential",
+      "explanation": "The vent scoop allows ambient air into the tanks and tank air out, minimizing air pressure differential. When moving, it creates a small positive head pressure on the fuel.",
+      "difficulty": "medium",
+      "realWorldExample": "During flight, the vent scoop helps maintain proper tank pressure, which is essential for consistent fuel flow to the engines."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "What is the function of the flame arrestor in the fuel vent system?",
+      "options": [
+        "To increase fuel flow to the engines",
+        "To prevent a flame from entering the fuel tanks through the vent system",
+        "To regulate the temperature of the fuel",
+        "To reduce noise from the vent system"
+      ],
+      "correctAnswer": "To prevent a flame from entering the fuel tanks through the vent system",
+      "explanation": "The flame arrestor is installed in the vent transition duct within the surge tank to stop flames from propagating into the fuel tanks.",
+      "difficulty": "easy",
+      "realWorldExample": "After a lightning strike near the vent area, the flame arrestor is inspected to ensure it can still prevent flame entry into the fuel tanks."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the baffle ribs (ribs 11 and 21) in the fuel tanks?",
+      "options": [
+        "To increase fuel capacity",
+        "To let fuel flow inboard at a slow rate and decrease fuel movement",
+        "To provide structural support for the wing",
+        "To house the fuel pumps"
+      ],
+      "correctAnswer": "To let fuel flow inboard at a slow rate and decrease fuel movement",
+      "explanation": "Baffle ribs are sealed ribs with check valves that allow fuel to flow inboard slowly, reducing fuel sloshing and movement within the tank.",
+      "difficulty": "hard",
+      "realWorldExample": "During turbulence, the baffle ribs help maintain fuel stability, which is important for accurate fuel quantity readings and pump operation."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "question": "What is the function of the fuel sump drain valves?",
+      "options": [
+        "To refuel the aircraft",
+        "To drain water and contaminants from the low points of fuel tanks",
+        "To supply fuel to the APU",
+        "To measure fuel quantity"
+      ],
+      "correctAnswer": "To drain water and contaminants from the low points of fuel tanks",
+      "explanation": "Fuel sump drain valves are located at the low points of each fuel tank and are used to get fuel samples, remove water/contamination, and drain residual fuel.",
+      "difficulty": "easy",
+      "realWorldExample": "During pre-flight checks, a technician uses the sump drain valves to check for water or microbial contamination in the fuel."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the fuel vent crossflow check valve on the B787-9/10?",
+      "options": [
+        "To increase fuel flow to the center tank",
+        "To decrease the flow of vent air into the center tank vent system by 50%",
+        "To prevent fuel from entering the vent system",
+        "To allow fuel to flow between main tanks"
+      ],
+      "correctAnswer": "To decrease the flow of vent air into the center tank vent system by 50%",
+      "explanation": "This valve reduces vent air flow into the center tank to maintain correct Nitrogen Enriched Air (NEA) concentration during descent or crosswind conditions.",
+      "difficulty": "hard",
+      "realWorldExample": "In crosswind landing conditions, the crossflow check valve helps maintain the inert atmosphere in the center tank, reducing explosion risk."
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "What is the total capacity of each surge tank on the B787?",
+      "options": [
+        "163 gallons",
+        "5,570 gallons",
+        "22,200 gallons",
+        "326 gallons"
+      ],
+      "correctAnswer": "163 gallons",
+      "explanation": "Each surge tank has a capacity of 163 gallons (617 L), collecting overflow fuel and providing air venting.",
+      "difficulty": "easy",
+      "realWorldExample": "During rapid refueling, the surge tank capacity is considered to prevent overflow, especially if the refueling valve fails to close."
+    },
+    {
+      "id": "q15",
+      "type": "true_false",
+      "question": "CDCCLs (Critical Design Configuration Control Limitations) can be changed without regulatory approval.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "CDCCLs are mandatory and cannot be changed without regulatory approval as they are part of SFAR 88 to prevent ignition sources in fuel tanks.",
+      "difficulty": "medium",
+      "realWorldExample": "If a maintenance procedure requires modifying a wire harness in the fuel tank, the change must be approved by the aviation authority due to CDCCL requirements."
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "question": "The surge tank pressure relief valve is normally held open by a spring.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The surge tank pressure relief valve is normally closed and aligns with the wing bottom. It opens downward when a pressure difference exists, and a spring holds it open until manually pushed back to the closed position.",
+      "difficulty": "hard",
+      "realWorldExample": "If a technician sees the relief valve hanging open, it indicates a blockage in the vent system that must be investigated."
+    },
+    {
+      "id": "q17",
+      "type": "true_false",
+      "question": "The fuel vent crossflow check valve on the B787-9/10 closes if pressure in the surge tank is greater than pressure in the vent tubes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The poppet-type valve closes when surge tank pressure exceeds vent tube pressure, helping to balance pressure and maintain NEA concentration.",
+      "difficulty": "medium",
+      "realWorldExample": "During a rapid descent, this valve may close to prevent excessive vent air from entering the center tank, preserving the inert atmosphere."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "question": "The fuel system on the B787 contains ______ subsystems.",
+      "options": [],
+      "correctAnswer": "eight",
+      "explanation": "The fuel system contains eight subsystems: Fuel Storage, Pressure Refueling, Engine Fuel Feed, APU Fuel Feed, Defueling, Fuel Jettison, Fuel Quantity Indicating, and Fuel Pressure Indicating.",
+      "difficulty": "easy",
+      "realWorldExample": "When studying the fuel system, a technician must understand all eight subsystems to perform comprehensive troubleshooting."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "question": "The dry bay in the B787 fuel system is located between ribs ______ and ______.",
+      "options": [],
+      "correctAnswer": "9 and 10",
+      "explanation": "The dry bay is the forward part of the fuel tank between bay 9 and 10, designed to prevent fuel spill on the engine if an engine burst occurs.",
+      "difficulty": "medium",
+      "realWorldExample": "During an engine change, technicians ensure the dry bay area remains free of fuel to maintain its safety function."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "question": "The fuel vent crossflow check valve on the B787-9/10 is a ______ type valve.",
+      "options": [],
+      "correctAnswer": "poppet",
+      "explanation": "The valve is a poppet type that closes if pressure in the surge tank is greater than pressure in the vent tubes.",
+      "difficulty": "hard",
+      "realWorldExample": "When ordering a replacement valve, a technician must specify the poppet type to ensure compatibility with the vent system."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 28 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Left Main Tank Capacity",
+      "value": "5570",
+      "condition": "Maximum capacity",
+      "unit": "gal"
+    },
+    {
+      "parameter": "Left Main Tank Capacity",
+      "value": "21085",
+      "condition": "Maximum capacity",
+      "unit": "L"
+    },
+    {
+      "parameter": "Right Main Tank Capacity",
+      "value": "5570",
+      "condition": "Maximum capacity",
+      "unit": "gal"
+    },
+    {
+      "parameter": "Right Main Tank Capacity",
+      "value": "21085",
+      "condition": "Maximum capacity",
+      "unit": "L"
+    },
+    {
+      "parameter": "Center Tank Capacity",
+      "value": "22200",
+      "condition": "Maximum capacity",
+      "unit": "gal"
+    },
+    {
+      "parameter": "Center Tank Capacity",
+      "value": "84036",
+      "condition": "Maximum capacity",
+      "unit": "L"
+    },
+    {
+      "parameter": "Surge Tank Capacity (each)",
+      "value": "163",
+      "condition": "Maximum capacity",
+      "unit": "gal"
+    },
+    {
+      "parameter": "Surge Tank Capacity (each)",
+      "value": "617",
+      "condition": "Maximum capacity",
+      "unit": "L"
+    },
+    {
+      "parameter": "Left Main Tank Span",
+      "value": "9 to 32",
+      "condition": "Located between wing ribs",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Right Main Tank Span",
+      "value": "9 to 32",
+      "condition": "Located between wing ribs",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Center Tank Span",
+      "value": "9 to 9",
+      "condition": "Located between left wing rib 9 and right wing rib 9",
+      "unit": "rib number"
+    }
+  ]
+}

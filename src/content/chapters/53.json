@@ -1,0 +1,247 @@
+{
+  "ata": "53",
+  "title": "Fuselage",
+  "pages": 16,
+  "category": "Structures",
+  "summary": "<h3>B787 ATA 53 – Fuselage: Training Summary</h3>\n\n<p>This summary covers the B787 fuselage system, focusing on its composite construction, key components, operational principles, specifications, limitations, and interactions with other aircraft systems. As a Type Rating Instructor, emphasize that the fuselage is a primary structure providing the pressure boundary and load path for the entire airframe.</p>\n\n<h3>System Overview</h3>\n<p>The B787 fuselage is a pressurized, semi-monocoque structure constructed primarily from Carbon Fiber Reinforced Plastic (CFRP), specifically BMS 8-276 carbon tape and fabric. This material choice reduces weight and improves corrosion and fatigue resistance compared to traditional aluminum. The fuselage is built from large, one-piece barrel sections, minimizing the number of joints and fasteners. The pressure vessel extends from Body Station (STA) 132.5 to STA 1878.</p>\n\n<h3>Key Components and Specifications</h3>\n<ul>\n    <li><strong>Fuselage Skin:</strong> Carries cabin pressurization and body bending loads. It is stiffened longitudinally by co-cured, hat-shaped stringers. The upper lobe radius is 113 inches, and the lower lobe radius is 110 inches. Local high-load areas use mechanically fastened titanium or aluminum stringers.</li>\n    <li><strong>Fuselage Stringers:</strong> Carry body bending loads and prevent skin buckling. Primarily hat-shaped and co-cured to the skin from BMS 8-276 carbon.</li>\n    <li><strong>Fuselage Frames:</strong> Prevent skin and stringer buckling and maintain fuselage shape. Material varies by variant: 787-8 uses braided carbon; 787-9 uses carbon tape and fabric.</li>\n    <li><strong>Fuselage Frame Shear Ties:</strong> Carry loads from the floors to the fuselage skin. Made from BMS 8-276 carbon. In the 787-8, shear ties are fastened to the frame; in the 787-9, they are integral to the one-piece carbon frame.</li>\n    <li><strong>Passenger Window Frames:</strong> Carry cabin pressurization loads. Constructed from molded carbon and epoxy resin.</li>\n    <li><strong>Floor Beams:</strong> Support the passenger floor and react to fuselage pressurization loads. Made from BMS 8-276 carbon.</li>\n    <li><strong>Doors & Cutouts:</strong> Doors 1, 2, and 4 are Type A (42\" x 74\"). Door 3 is Type C (32\" x 74\"), though the cutout is sized for a Type A. Cargo doors (right side) are 106\" x 67\"; bulk cargo door (left side) is 40\" x 45\".</li>\n</ul>\n\n<h3>Operation and Interactions</h3>\n<p>The fuselage operates as a pressure vessel, maintaining cabin altitude. It interacts directly with the <strong>Air Conditioning and Pressurization System</strong> (ATA 21) and the <strong>Cabin Interiors</strong> (ATA 25). The floor beams and shear ties transfer loads from the cabin floor and payload to the fuselage skin. The fuselage also provides attachment points for the <strong>Wings</strong> (ATA 57), <strong>Empennage</strong> (ATA 55), and <strong>Landing Gear</strong> (ATA 32).</p>\n\n<h3>Limitations and Repair Notes</h3>\n<ul>\n    <li><strong>Material Limitations:</strong> CFRP is susceptible to impact damage (e.g., from ground equipment or hail) that may not be visible on the surface (barely visible impact damage – BVID). Refer to the Structural Repair Manual (SRM) for damage limits.</li>\n    <li><strong>Repair to Solid Laminates (Edge Repairs):</strong> When performing edge repairs, a composite piece is bonded to the edge of the structure to extend the scarfed surface area. This extension supports overhanging plies and the heat blanket during cure. The edge support is removed after the repair cure is complete.</li>\n    <li><strong>No Memory Items:</strong> There are no immediate action memory items associated with the fuselage structure in normal operations.</li>\n</ul>\n\n<h3>Summary for Training</h3>\n<p>Emphasize the composite construction and its implications for maintenance and inspection. The fuselage is a single-piece barrel design with co-cured stringers, reducing part count and weight. The pressure boundary is critical; any damage must be assessed per the SRM. The interaction with pressurization and floor loads is key to understanding structural behavior. No memory items exist, but awareness of structural limitations is essential for safe operation.</p>",
+  "keyPoints": [
+    {
+      "title": "Fuselage General Construction & Material",
+      "content": "The B787 fuselage is a CFRP (Carbon Fiber Reinforced Plastic) monocoque structure, primarily using BMS 8-276 carbon tape and fabric. The pressure vessel extends from Body Station (STA) 132.5 to STA 1878. The upper lobe radius is 113 inches, and the lower lobe radius is 110 inches. Construction features co-cured longitudinal stringers, CFRP frames, bulkheads, and floor beams."
+    },
+    {
+      "title": "Fuselage Skin & Stringers",
+      "content": "The skin carries cabin pressurization and body bending loads. It is stiffened longitudinally by co-cured, hat-shaped CFRP stringers. The skin is fabricated on an Inner Mold Line (IML) tool as a single barrel. In areas of high concentrated load, mechanically fastened titanium or aluminum stringers are used instead of CFRP."
+    },
+    {
+      "title": "Fuselage Frames & Shear Ties",
+      "content": "Frames prevent skin/stringer buckling and retain fuselage shape. Material differs by variant: 787-8 uses braided carbon; 787-9 uses carbon tape and fabric. Shear ties carry loads from the floors to the fuselage skin. On the 787-8, shear ties are fastened to the frame; on the 787-9, they are part of the one-piece carbon frame."
+    },
+    {
+      "title": "Passenger Window Frames & Floor Beams",
+      "content": "Passenger window frames are made from molded carbon and epoxy resin to carry pressurization loads. Floor beams are made from BMS 8-276 carbon and support the passenger floor while reacting to fuselage pressurization loads."
+    },
+    {
+      "title": "Doors & Cutouts (Configuration)",
+      "content": "Doors 1, 2, and 4 are Type A Entry Doors (42\" x 74\"). Door 3 is a Type C Entry Door (32\" x 74\"), but its cutout is sized for a 42\" x 74\" Type A. Cargo doors (right side) are 106\" x 67\". The bulk cargo door (left side) is 40\" x 45\"."
+    },
+    {
+      "title": "Repair to Solid Laminates (Edge Repairs)",
+      "content": "For edge repairs, a composite piece is bonded to the edge of the structure to extend the scarfed surface area. This extension supports overhanging plies and the heat blanket during cure. The edge support is removed after the repair cure is complete."
+    },
+    {
+      "title": "Memory Items & Limitations",
+      "content": "There are no immediate action memory items associated with ATA 53 (Fuselage structure) in normal training. This chapter covers structure only; no flight crew memory items apply."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the B787 fuselage?",
+      "back": "To provide a pressure boundary for the cabin and a means to carry payload.",
+      "hint": "Think of the two main roles: containing pressure and carrying cargo/people.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the upper and lower lobe radii of the B787 fuselage?",
+      "back": "Upper lobe: 113 inches. Lower lobe: 110 inches.",
+      "hint": "The upper lobe is slightly larger than the lower lobe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Between which Body Stations (STA) does the pressure vessel extend?",
+      "back": "Between STA 132.5 and STA 1878.",
+      "hint": "These are the forward and aft limits of the pressurized section.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the primary material used for the B787 fuselage skin?",
+      "back": "BMS 8-276 carbon tape and fabric (CFRP).",
+      "hint": "It is a specific type of carbon fiber reinforced plastic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "How are the fuselage stringers constructed in relation to the skin?",
+      "back": "They are co-cured, hat-shaped stringers, fabricated on an Inner Mold Line (IML) tool as a single barrel.",
+      "hint": "They are not mechanically fastened; they are cured together with the skin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "What materials are used for stringers in local areas of concentrated load?",
+      "back": "Mechanically fastened titanium or aluminum stringers.",
+      "hint": "These replace the standard carbon stringers in high-stress areas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the two functions of the fuselage stringers?",
+      "back": "1. Carry body bending loads. 2. Prevent fuselage skin buckling.",
+      "hint": "They act as longitudinal stiffeners.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the two functions of the fuselage frames?",
+      "back": "1. Prevent skin and stringer buckling. 2. Retain the shape of the fuselage.",
+      "hint": "They are the circumferential stiffeners.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the material difference for fuselage frames between the 787-8 and 787-9?",
+      "back": "787-8: Braided carbon. 787-9: Carbon tape and fabric.",
+      "hint": "The manufacturing process changed between variants.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the fuselage frame shear ties?",
+      "back": "To carry loads from the floors to the fuselage skin.",
+      "hint": "They connect the floor structure to the outer shell.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How do the shear tie construction methods differ between the 787-8 and 787-9?",
+      "back": "787-8: Shear ties are fastened to the frame. 787-9: Shear ties are part of the one-piece carbon frame.",
+      "hint": "One is a separate piece, the other is integrated.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What material are the passenger window frames made of?",
+      "back": "Molded carbon and epoxy resin.",
+      "hint": "They are composite, not metal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What are the two functions of the floor beams?",
+      "back": "1. Support the passenger floor. 2. React to fuselage pressurization loads.",
+      "hint": "They are structural, not just for walking on.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What are the dimensions of a Type A Entry Door?",
+      "back": "42 inches by 74 inches.",
+      "hint": "These are the main passenger doors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What type of door is Door 3, and what is its actual cutout size?",
+      "back": "Door 3 is a Type C Entry Door (32\" x 74\"), but the cutout is sized for a 42\" x 74\" Type A.",
+      "hint": "The cutout is larger than the installed door.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What are the dimensions of the main cargo door?",
+      "back": "106 inches by 67 inches.",
+      "hint": "Located on the right side of the fuselage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What are the dimensions of the bulk cargo door?",
+      "back": "40 inches by 45 inches.",
+      "hint": "Located on the left side of the fuselage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "Are there any memory items associated with ATA 53 (Fuselage)?",
+      "back": "No. This chapter covers structure only; no immediate action memory items are associated with fuselage structure in normal training.",
+      "hint": "Structure is passive; no crew action is required for structural failures.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc19",
+      "front": "In a solid laminate edge repair, what is the purpose of the bonded composite piece?",
+      "back": "To extend the scarfed surface area, supporting overhanging plies and the heat blanket during cure.",
+      "hint": "It is a temporary support for the repair process.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What happens to the edge support piece after a solid laminate repair cure is complete?",
+      "back": "It is removed.",
+      "hint": "It is not a permanent part of the repair.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 53 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Upper lobe radius",
+      "value": 113,
+      "condition": "Fuselage cross-section",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Lower lobe radius",
+      "value": 110,
+      "condition": "Fuselage cross-section",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Forward pressure bulkhead location",
+      "value": 132.5,
+      "condition": "Body Station (STA) forward limit of pressure vessel",
+      "unit": "STA"
+    },
+    {
+      "parameter": "Aft pressure bulkhead location",
+      "value": 1878,
+      "condition": "Body Station (STA) aft limit of pressure vessel",
+      "unit": "STA"
+    },
+    {
+      "parameter": "Door 1, 2, 4 cutout dimensions",
+      "value": "42 x 74",
+      "condition": "Type A Entry Door",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Door 3 cutout dimensions",
+      "value": "32 x 74",
+      "condition": "Type C Entry Door (cutout sized for 42 x 74 Type A)",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Cargo door cutout dimensions",
+      "value": "106 x 67",
+      "condition": "Right side cargo doors",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Bulk cargo door cutout dimensions",
+      "value": "40 x 45",
+      "condition": "Left side bulk cargo door",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Frame material type",
+      "value": "Braided carbon",
+      "condition": "787-8 variant",
+      "unit": "material"
+    },
+    {
+      "parameter": "Frame material type",
+      "value": "Carbon tape and fabric",
+      "condition": "787-9 variant",
+      "unit": "material"
+    }
+  ]
+}

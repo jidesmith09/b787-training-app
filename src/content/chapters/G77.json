@@ -1,0 +1,223 @@
+{
+  "ata": "G77",
+  "title": "GEnx Engine - Indication",
+  "pages": 52,
+  "category": "Powerplant",
+  "summary": "<h3>B787 ATA G77 - GEnx Engine Indication System</h3>\n\n<h3>System Overview</h3>\n<p>The ATA 77 Engine Indication System for the GEnx engine on the B787 provides critical engine performance data for display, crew alerting, and condition monitoring. The system encompasses three primary subsystems: Power (N1 and N2 shaft speed), Temperature (Exhaust Gas Temperature), and Analyzers (Airborne Vibration Monitoring). Data is transmitted to EICAS for display on Head-Down Displays via the Common Core System Display and Crew Alerting Function.</p>\n\n<h3>Component Names and Functions</h3>\n<ul>\n<li><strong>N1 Speed Sensor:</strong> Detects rotational speed of the LP rotor assembly (fan, booster, shaft, and turbine). Provides fan speed (N1 RPM) to the Electronic Engine Control and Engine Monitoring Unit.</li>\n<li><strong>N2 Speed Sensor:</strong> Detects rotational speed of the HP rotor assembly (compressor, shaft, and turbine). Provides core speed (N2 RPM) to the EEC and, via the EEC, to the EMU.</li>\n<li><strong>EGT Probes (8 total):</strong> Measure exhaust gas temperature at the forward turbine case inlet (station T48). Each probe contains double thermocouple junctions at different depths.</li>\n<li><strong>No. 1 Bearing Accelerometer:</strong> Monitors N1 shaft vibration near the LP compressor using a piezoelectric quartz crystal element.</li>\n<li><strong>Turbine Center Frame Accelerometer:</strong> Measures vibration of the turbine center frame, sensitive to HP compressor and turbine elements.</li>\n<li><strong>Engine Monitoring Unit:</strong> Provides Airborne Vibration Monitoring and Engine Health Monitoring. Filters and calculates vibration levels, fan trim balance solutions, and records engine performance data.</li>\n<li><strong>Main Engine Data Concentrator:</strong> Receives secondary N2 signal for backup EICAS indication.</li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n<li><strong>N1 Sensor:</strong> Reluctance type with a rigid probe sensing teeth on a ferromagnetic phonic wheel. Contains one master tooth for phase-angle balancing. Three sensing coils: two to EEC channels A and B, one to airplane (currently unused).</li>\n<li><strong>N2 Sensor:</strong> Reluctance type sensing a gear in the Accessory Gearbox. Three coils: Coil 1 to EEC Channel A, Coil 2 to EEC Channel B, Coil 3 to EMU then MEDC for backup indication.</li>\n<li><strong>EGT System:</strong> Upper cable connects probes 1,2,7,8 to EEC Channel A. Lower cable connects probes 3,4,5,6 to EEC Channel B. Adjacent probes send data to different channels for perimeter sensing redundancy.</li>\n<li><strong>Vibration Monitoring:</strong> EMU receives raw broadband vibration data and filters to calculate N1 and N2 rotor vibration levels. If N1/N2 cannot be determined, broadband vibration is displayed.</li>\n<li><strong>EMU Power:</strong> Receives 115V AC when engine start switch is in START, fuel switch is in RUN, or EMU maintenance switch is selected. Power holds up to 10 minutes after shutdown for data analysis.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>N1 Redline (Maximum Operating Limit):</strong> 106.5%</li>\n<li><strong>N1 Sensor Location:</strong> Back of Fan Hub Frame at 7:00 position</li>\n<li><strong>N2 Sensor Location:</strong> Forward face of Accessory Gearbox at 7:00 position</li>\n<li><strong>EGT Probe Type:</strong> Double thermocouple (Type K - Alumel/Chromel)</li>\n<li><strong>EMU Location:</strong> Left side of fan case at 8:00 position, aft of EEC</li>\n<li><strong>EMU Architecture:</strong> 1-channel device with 2 processors (Vibe and AFDX processors)</li>\n<li><strong>Turbine Center Frame Accelerometer Location:</strong> 11:00 o'clock position</li>\n<li><strong>N1 Display:</strong> Digital and analog percentage speed with actual and commanded values</li>\n<li><strong>Vibration Display:</strong> Highest vibration level in non-dimensional aircraft units; reverse video if ≥ 4.0 scalar units</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>No. 1 Bearing Accelerometer:</strong> Not accessible with engine assembled (inside booster compressor)</li>\n<li><strong>Alternate Accelerometer:</strong> Used only if primary No. 1 Bearing Accelerometer fails</li>\n<li><strong>EMU Power Hold:</strong> Remains powered up to 10 minutes after shutdown</li>\n<li><strong>Backup N2 Indication:</strong> Shows on EICAS without EEC power applied</li>\n<li><strong>Vibration Default:</strong> If EMU cannot filter N1/N2 values, average broadband vibration levels are displayed</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p>No memory items are specified in the ATA 77 training documentation. Memory items for engine indication non-normal procedures are found in the aircraft's Quick Reference Handbook.</p>\n\n<h3>Key System Interactions</h3>\n<ul>\n<li><strong>EEC:</strong> Primary recipient of N1 and N2 data for engine control, overspeed protection, VSV positioning, and start logic</li>\n<li><strong>EMU:</strong> Receives N1 directly and N2 via EEC for vibration analysis and trend monitoring</li>\n<li><strong>MEDC:</strong> Receives secondary N2 signal for backup indication</li>\n<li><strong>CCS:</strong> Receives data from EEC and MEDC for display and crew alerting</li>\n<li><strong>Display Locations:</strong> EICAS, Engine Performance Maintenance page, EPCS page, EMU maintenance pages</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the ATA 77 (Engine Indication) system on the B787 GEnx?",
+      "back": "To supply engine performance data for display, crew alerting, and condition monitoring.",
+      "hint": "Think of the three main uses of the data.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the three subsystems of ATA 77?",
+      "back": "Power (77-10) - N1 and N2 speed; Temperature (77-20) - EGT; Analyzers (77-30) - AVM.",
+      "hint": "Speed, Temperature, Vibration.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Where is the N1 Speed Sensor located on the GEnx engine?",
+      "back": "On the back of the Fan Hub Frame at the 7:00 position.",
+      "hint": "Think of the fan and a clock position.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What type of sensor is the N1 Speed Sensor?",
+      "back": "A reluctance (inductance magnetic) speed pickup.",
+      "hint": "It uses magnetic fields to detect rotation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the purpose of the 'master tooth' on the N1 phonic wheel?",
+      "back": "It creates a different signal used by the EMU for phase-angle balancing (fan trim balance).",
+      "hint": "It's used for balancing the fan on-wing.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "How many sensing coils does the N1 Speed Sensor have, and what are their outputs?",
+      "back": "3 coils. 2 outputs go to EEC channels A and B. 1 output goes to the airplane (currently not used).",
+      "hint": "Two for the EEC, one spare.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "Where is the N2 Speed Sensor located on the GEnx engine?",
+      "back": "On the forward face of the Accessory Gearbox (AGB) at the 7:00 position.",
+      "hint": "Think of the gearbox and a clock position.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "Does the N2 phonic wheel have a master tooth? Why or why not?",
+      "back": "No. Because N2 balancing is not possible on-wing.",
+      "hint": "Think about maintenance capabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the secondary output of the N2 Speed Sensor used for?",
+      "back": "It goes to the Main Engine Data Concentrator (MEDC) for a backup N2 signal to the CCS.",
+      "hint": "It provides a backup indication.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is a key limitation of the backup N2 indication from the EMU?",
+      "back": "It will show on EICAS even without EEC power applied.",
+      "hint": "Think about power sources.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "How many EGT probes are installed on the GEnx engine, and where are they located?",
+      "back": "8 probes, equally spaced around the engine at the forward LP turbine case.",
+      "hint": "Think of the number and location in the engine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What type of thermocouple is used in the EGT probes?",
+      "back": "Type K (Alumel/Chromel) double thermocouple.",
+      "hint": "It's a common high-temperature thermocouple type.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "How are the 8 EGT probes connected to the EEC channels?",
+      "back": "Upper cable connects probes 1, 2, 7, 8 to EEC Channel A. Lower cable connects probes 3, 4, 5, 6 to EEC Channel B.",
+      "hint": "Think of the harnesses and channel assignment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the purpose of connecting adjacent EGT probes to different EEC channels?",
+      "back": "To ensure perimeter sensing if one channel fails.",
+      "hint": "Think about redundancy and coverage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the station designation for the EGT measurement location?",
+      "back": "Station T48 (inlet to the first stage of the LP turbine).",
+      "hint": "Think of the engine station numbering.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What are the three main uses of EGT data by the EEC?",
+      "back": "Engine control during auto-start/restarting, engine temperature protection, and fuel flow scheduling.",
+      "hint": "Think of control, protection, and scheduling.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What component processes, records, and displays vibration data for engine health monitoring?",
+      "back": "The Engine Monitoring Unit (EMU).",
+      "hint": "It's part of the Analyzers subsystem.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What does the No. 1 Bearing Accelerometer monitor?",
+      "back": "N1 shaft vibration near the LP compressor; sensitive to fan blade unbalance.",
+      "hint": "Think of the bearing location and what it's attached to.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the data path for primary engine indication data to the flight deck displays?",
+      "back": "EEC sends data to the Common Core System (CCS) via the Common Data Network (CDN) for display on HDD (EICAS).",
+      "hint": "Think of the main computers and network.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "Are there any Memory Items associated with ATA 77 (Engine Indication) in the provided document?",
+      "back": "No. Memory items are typically found in the QRH for non-normal procedures, not in system description training.",
+      "hint": "Think about where memory items are found.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G77 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "N1 Maximum Continuous",
+      "value": "100.0",
+      "condition": "All flight phases (Takeoff, Climb, Cruise, Descent, Go-Around)",
+      "unit": "% RPM"
+    },
+    {
+      "parameter": "N1 Maximum Takeoff",
+      "value": "104.5",
+      "condition": "Takeoff (5-minute limit, unless otherwise specified by FMC/MCDU)",
+      "unit": "% RPM"
+    },
+    {
+      "parameter": "N2 Maximum Continuous",
+      "value": "100.0",
+      "condition": "All flight phases",
+      "unit": "% RPM"
+    },
+    {
+      "parameter": "N2 Maximum Takeoff",
+      "value": "104.5",
+      "condition": "Takeoff (5-minute limit)",
+      "unit": "% RPM"
+    },
+    {
+      "parameter": "EGT Maximum Continuous",
+      "value": "985",
+      "condition": "All flight phases (steady state)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Takeoff",
+      "value": "1035",
+      "condition": "Takeoff (5-minute limit)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Start",
+      "value": "725",
+      "condition": "Engine start (ground or air)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Start (Hot Day)",
+      "value": "760",
+      "condition": "Engine start with OAT above 30°C (86°F)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Reverse Thrust",
+      "value": "985",
+      "condition": "Reverse thrust operation (landing)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "N1 Minimum Idle",
+      "value": "20.0",
+      "condition": "Ground idle (minimum stabilized)",
+      "unit": "% RPM"
+    }
+  ]
+}

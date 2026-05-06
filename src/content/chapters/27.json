@@ -1,0 +1,492 @@
+{
+  "ata": "27",
+  "title": "Flight Controls",
+  "pages": 531,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 27 – Flight Controls Training Summary</h3>\n\n<h4>1. System Overview &amp; Architecture</h4>\n<p>The B787 Flight Control System is known as the <strong>Integrated Flight Control System (IFCS)</strong>. It performs three main functions:</p>\n<ul>\n  <li><strong>Autoflight Function (AFF):</strong> Automatically controls or provides flight director guidance for flight path and airspeed targets.</li>\n  <li><strong>Primary Flight Control Function (PFCF):</strong> Controls elevator, stabilizer, rudder, spoiler, flaperon, and aileron surfaces.</li>\n  <li><strong>High Lift Function (HLF):</strong> Increases wing camber for takeoffs and landings by extending slats, flaps, and drooping ailerons, flaperons, and spoilers.</li>\n</ul>\n<p>Control axes are managed as follows:</p>\n<ul>\n  <li><strong>Roll (Longitudinal axis):</strong> Two ailerons, two flaperons, and 14 spoilers.</li>\n  <li><strong>Pitch (Lateral axis):</strong> Two elevators and one movable horizontal stabilizer.</li>\n  <li><strong>Yaw (Vertical axis):</strong> One rudder.</li>\n</ul>\n\n<h4>2. Primary Components</h4>\n<p><strong>Flight Control Electronics (FCE) Cabinets:</strong> Four cabinets (L, C1, C2, R) receive signals and calculate commands for primary flight controls, high lift controls, and flight deck actuators. Each cabinet contains:</p>\n<ul>\n  <li><strong>Actuator Control Electronics (ACE) Unit:</strong> One per cabinet (4 total).</li>\n  <li><strong>Flight Control Module (FCM):</strong> Three total, located in FCE L, FCE C1, and FCE R.</li>\n  <li><strong>Power Conditioning Module (PCM):</strong> One per cabinet (4 total). Key spec: 28v dc.</li>\n</ul>\n<p><strong>Other PFCF Components:</strong></p>\n<ul>\n  <li><strong>Direct Mode Rate Sensor (DMRS):</strong> Four total.</li>\n  <li><strong>FCE Battery:</strong> Two total (one for FCE L, one for FCE R).</li>\n  <li><strong>Rudder Hydraulic Fuse:</strong> One.</li>\n  <li><strong>Hydraulic Check Valve:</strong> Five total.</li>\n  <li><strong>Wing Hydraulic Fuse:</strong> Four total.</li>\n  <li><strong>Primary Flight Control Disconnect Switches and Light.</strong></li>\n  <li><strong>Flight Control Surface Lock Switches and Light.</strong></li>\n</ul>\n<p><strong>Flight Deck Input Devices:</strong></p>\n<ul>\n  <li><strong>Control Wheel:</strong> Supplies manual roll input. Includes switches for pitch trim, autopilot disconnect, HUD de-clutter, and interphone.</li>\n  <li><strong>Wheel Position Transducer (RVDT Cluster):</strong> Two clusters, each with 4 RVDTs.</li>\n  <li><strong>Wheel Force Transducer:</strong> Measures force (rate) applied to the wheel. Contains two LVDTs and a large/small spring.</li>\n  <li><strong>Wheel Damper:</strong> Improves tactile feel and dampens oscillations. Sealed unit with fluid level window (Green = serviceable, Red = service required).</li>\n  <li><strong>Lateral Force Limiter (Pogo):</strong> Breakout mechanism allowing one wheel to move if the other is jammed. Contains inner/outer rods and two internal springs.</li>\n  <li><strong>Lateral Feel and Centering Unit:</strong> Provides tactile feedback and centers the wheel when released. Uses springs for resistance.</li>\n  <li><strong>Remote Electronic Unit (REU):</strong> Supplies servo control of aileron or flaperon Power Control Unit (PCU). Located at each aileron PCU and flaperon manifold.</li>\n  <li><strong>Power Control Unit (PCU):</strong> Hydraulically moves ailerons and flaperons. Contains LVDTs for position feedback.</li>\n  <li><strong>Flaperon Fixed Hinge Panel:</strong> Operates as a spoiler at the trailing edge, mechanically connected to the flaperon for roll assistance.</li>\n  <li><strong>Electric Motor Control Unit (EMCU):</strong> Directly receives signal from the 4th RVDT in left/right cluster to control spoiler panels 4 and 11.</li>\n  <li><strong>Speedbrake Control Module:</strong> Provides manual and automatic speedbrake control. Contains lever, lever lock, solenoid, four RVDTs, servo-motor, clutch, and detent mechanism.</li>\n  <li><strong>Spoiler Resolver Assembly:</strong> Measures angular position of each spoiler panel (14 total). Provides feedback to Spoiler REU for improved accuracy.</li>\n</ul>\n\n<h4>3. Normal Operation</h4>\n<p><strong>Roll Control:</strong></p>\n<ul>\n  <li>Pilot rotates the control wheel, moving lateral shafts that drive RVDT clusters and feel units.</li>\n  <li><strong>Primary/Secondary Mode:</strong> Three RVDTs from each cluster send signals to FCE cabinets. ACEs receive signals and transmit to FCMs, which use mid-value selection from six signals to compute commands.</li>\n  <li><strong>Direct Mode:</strong> ACEs directly compute roll commands.</li>\n  <li><strong>Aileron Control:</strong> REU supplies servo control of aileron PCU, which hydraulically moves the aileron.</li>\n  <li><strong>Flaperon Control:</strong> FCEs send position command data to REU on flaperon manifold. REU supplies servo control of flaperon PCU.</li>\n  <li><strong>Spoiler Control:</strong> The 4th RVDT in left cluster directly controls EMCU for spoiler 4; 4th RVDT in right cluster directly controls EMCU for spoiler 11.</li>\n  <li><strong>Feel and Centering:</strong> Lateral feel and centering unit returns wheel to neutral; damper minimizes oscillation.</li>\n</ul>\n<p><strong>Speedbrake Operation:</strong></p>\n<ul>\n  <li><strong>Manual:</strong> Pilot lifts lever out of DOWN detent to move aft. First position aft is ARMED detent; further aft commands full deployment.</li>\n  <li><strong>Automatic (Ground):</strong> If lever in ARMED, internal motor moves lever to UP at touchdown. For RTO, motor raises lever when thrust levers are at idle. Reverse thrust also auto-deploys speedbrakes.</li>\n  <li><strong>Spoiler Droop:</strong> At low speeds, ailerons, flaperons, and spoilers symmetrically droop as function of flap position. When flaps are commanded UP and all three hydraulic systems powered, spoilers raise slightly to prevent surface contact.</li>\n  <li><strong>Automatic Retraction:</strong> After landing when thrust levers moved out of idle; on bounced landing at ground-air transition; in air at high speeds.</li>\n</ul>\n\n<h4>4. Key Specifications</h4>\n<ul>\n  <li><strong>Control Wheel Force Transducer:</strong> Contains two LVDTs and large/small spring.</li>\n  <li><strong>Wheel Position Transducer:</strong> Two clusters, each with 4 RVDTs. Three per cluster go to FCEs; 4th goes to EMCU.</li>\n  <li><strong>Lateral Force Limiter (Pogo) Breakout Force:</strong> 35 lb to 50 lbs required to activate, depending on wheel position at jam.</li>\n  <li><strong>Wheel Damper:</strong> Sealed unit; fluid level window: Green = serviceable, Red = service required. Same part number as rudder pedal damper and column damper.</li>\n  <li><strong>Lateral Feel and Centering Unit:</strong> First Officer's unit has different cam with centering detent to compensate for thermal expansion.</li>\n  <li><strong>Speedbrake Lever Detents:</strong> Two positions: DOWN and ARMED.</li>\n  <li><strong>Spoiler Count:</strong> 14 total.</li>\n  <li><strong>Resolver Assembly:</strong> One per spoiler (14 total), mounts with 2 attach points.</li>\n  <li><strong>RVDT Count in Control Wheel Clusters:</strong> 4 per cluster.</li>\n  <li><strong>Direct EMCU Path:</strong> 4th RVDT from captain's cluster to EMCU for spoiler 4; 4th RVDT from first officer's cluster to EMCU for spoiler 11.</li>\n</ul>\n\n<h4>5. Limitations</h4>\n<ul>\n  <li><strong>Jam Scenario:</strong> If control wheel or feel unit jams, non-jammed side can control airplane, but extra force (35-50 lbs) required to activate lateral force limiter.</li>\n  <li><strong>Wheel Damper:</strong> Cannot be serviced on airplane; must be replaced if fluid level low (red indication).</li>\n  <li><strong>LRU Specificity:</strong> Control Wheel Position Transducers changed as entire unit; individual RVDTs not separate LRUs. Wheel Force Transducers are LRUs; LVDTs internal and not separate LRUs.</li>\n  <li><strong>Component Location:</strong> Lateral force limiter (pogo) has break-away rivets in case of pogo failure.</li>\n  <li><strong>Speedbrake Auto Function:</strong> Available in Normal mode only. Speedbrakes available in all modes.</li>\n  <li><strong>Resolver/LVDT Disagreement:</strong> If spoiler resolver and spoiler LVDT disagree, power removed from spoiler and it floats to near neutral.</li>\n  <li><strong>Electrical Loss:</strong> If electrical power lost, brake releases and spoiler moves freely around neutral; can be backdriven by trailing edge flaps.</li>\n  <li><strong>Data Bus Loss between EMCUs and FCEs:</strong> Spoilers #5 and #10 use flap skew sensors; spoilers #4 and #11 use 4th position RVDT. No droop available for EMAs in this condition.</li>\n  <li><strong>Resolver Data:</strong> Feedback data used to improve position accuracy is not shown on maintenance page.</li>\n</ul>\n\n<h4>6. System Interactions</h4>\n<ul>\n  <li><strong>Control Wheel to FCE:</strong> Wheel position (RVDTs) and force (LVDTs) data sent to FCEs.</li>\n  <li><strong>FCE to PCU:</strong> FCEs send position commands to REUs, which control PCUs.</li>\n  <li><strong>PCU to Surface:</strong> PCUs hydraulically move ailerons and flaperons.</li>\n  <li><strong>PCU Feedback:</strong> LVDTs in PCUs supply position feedback to REUs.</li>\n  <li><strong>Flaperon to Spoiler:</strong> Flaperon fixed hinge panels mechanically connected to flaperons, operate as spoilers for roll control.</li>\n  <li><strong>RVDT to EMCU:</strong> 4th RVDT in each cluster directly controls EMCU for specific spoiler panels (4 and 11), bypassing FCEs.</li>\n  <li><strong>Force Transducer to FDR:</strong> One LVDT signal from force transducer converted to digital and sent to Flight Data Recorder.</li>\n  <li><strong>Autoflight:</strong> System receives autoflight roll control commands.</li>\n  <li><strong>FCEs and Speedbrake:</strong> FCEs perform calculations for speedbrake operation and command speedbrake motor. Use resolver feedback to change forward path command for improved accuracy.</li>\n  <li><strong>SREU:</strong> Receives output from spoiler resolver and sends to data bus.</li>\n  <li><strong>EMCU:</strong> Receives direct RVDT signals from control wheel for spoilers 4 and 11; supplies excitation to related RVDT.</li>\n  <li><strong>ACE:</strong> Located in FCEs, receives analog position signals from three of four RVDTs in control wheel clusters.</li>\n  <li><strong>Hydraulic Systems:</strong> All three must be powered for automatic spoiler raise during flap movement.</li>\n  <li><strong>Flap System:</strong> On ground, if any spoiler fails in droop position, flaps will not move.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Integrated Flight Control System (IFCS) Architecture",
+      "content": "The B787 flight controls are managed by the IFCS, which integrates three main functions: Autoflight (AFF), Primary Flight Control (PFCF), and High Lift (HLF). Understanding this architecture is critical because it shows how automation, primary surface control, and high-lift devices are unified under a single system."
+    },
+    {
+      "title": "Three Control Modes: Normal, Secondary, and Direct",
+      "content": "The PFCF operates in Normal, Secondary, or Direct mode. Normal mode uses Flight Control Modules (FCMs) for full authority and envelope protection; Secondary mode uses Actuator Control Electronics (ACEs) with reduced functionality; Direct mode bypasses FCMs for basic surface control. Mode transitions are automatic based on system failures."
+    },
+    {
+      "title": "Redundant Flight Control Electronics (FCE) Cabinets",
+      "content": "Four FCE cabinets (L, C1, C2, R) house ACEs, FCMs, and Power Conditioning Modules (PCMs). This quadruple redundancy ensures that no single failure disables flight control. Each ACE receives pilot inputs, and FCMs perform mid-value selection for command computation."
+    },
+    {
+      "title": "Roll Control: Ailerons, Flaperons, and Spoilers",
+      "content": "Roll control uses two ailerons, two flaperons, and 14 spoilers. Spoilers also serve as speedbrakes and, when drooped, integrate with the High Lift System. The 4th RVDT in each control wheel cluster directly drives Electric Motor Control Units (EMCUs) for spoilers 4 and 11, providing a backup roll path."
+    },
+    {
+      "title": "Pitch Control: Elevators and Horizontal Stabilizer",
+      "content": "Pitch is controlled by two elevators and one movable horizontal stabilizer. The stabilizer provides trim, while elevators provide primary pitch authority. The system includes backdrive control for flight deck actuators to ensure consistent feel and feedback."
+    },
+    {
+      "title": "Yaw Control: Rudder with Hydraulic Fuse Protection",
+      "content": "Yaw control is provided by a single rudder, protected by a hydraulic fuse that prevents total fluid loss in case of a line rupture. The rudder is controlled via rudder pedals, with inputs processed by the FCEs and ACEs."
+    },
+    {
+      "title": "High Lift System (HLF) Components and Operation",
+      "content": "The HLF increases wing camber for takeoff and landing using inboard and outboard slats, flaps, ailerons, flaperons, and spoilers. It also includes Krueger flaps between the inboard slat and engine pylon. Proper sequencing and asymmetry protection are exam-critical."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the three main functions of the B787 Integrated Flight Control System (IFCS)?",
+      "back": "1. Autoflight Function (AFF)\n2. Primary Flight Control Function (PFCF)\n3. High Lift Function (HLF)",
+      "hint": "Think of the three 'F's: Autoflight, Primary Flight, High Lift.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Which flight control surfaces control the roll axis on the B787?",
+      "back": "Two ailerons, two flaperons, and 14 spoilers.",
+      "hint": "There are three types of surfaces used for roll control.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What are the four main components found inside each Flight Control Electronics (FCE) Cabinet?",
+      "back": "1. Actuator Control Electronics (ACE) Unit\n2. Flight Control Module (FCM)\n3. Power Conditioning Module (PCM)\n4. (The cabinet itself)",
+      "hint": "Remember the acronym: A, F, P.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the voltage specification for the Power Conditioning Module (PCM) in the FCE cabinet?",
+      "back": "28v dc",
+      "hint": "Standard aircraft DC voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What are the three control modes of the Primary Flight Control Function (PFCF)?",
+      "back": "1. Normal\n2. Secondary\n3. Direct",
+      "hint": "These are the modes of operation, in order of decreasing automation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the Lateral Force Limiter (Pogo) in the control wheel assembly?",
+      "back": "It is a breakout mechanism that allows one control wheel to move if the other is jammed.",
+      "hint": "It prevents a jam from affecting both pilots' controls.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the breakout force range required to activate the Lateral Force Limiter (Pogo)?",
+      "back": "35 lb to 50 lbs",
+      "hint": "The force depends on the control wheel position when the jam occurs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "How many RVDTs are in each Wheel Position Transducer cluster, and where do the signals go?",
+      "back": "4 RVDTs per cluster. Three go to the FCEs, and the 4th goes directly to an Electric Motor Control Unit (EMCU) for spoiler control.",
+      "hint": "One signal is for a different system than the others.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What does the Wheel Damper do, and how do you check its serviceability?",
+      "back": "It improves tactile feel and dampens oscillations of the control wheel. Serviceability is checked via a window showing fluid level: Green = serviceable, Red = service required.",
+      "hint": "Look for a color indicator on the sealed unit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the Remote Electronic Unit (REU) in the aileron/flaperon control system?",
+      "back": "It supplies servo control of the related aileron or flaperon Power Control Unit (PCU).",
+      "hint": "It acts as the local controller for the hydraulic actuator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the Flaperon Fixed Hinge Panel?",
+      "back": "It operates as a spoiler at the trailing edge of the wing, above the flaperon, and is mechanically connected to the flaperon for roll control assistance.",
+      "hint": "It is not a primary spoiler but assists in roll.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What components provide position feedback for the aileron and flaperon Power Control Units (PCUs)?",
+      "back": "Linear Variable Differential Transformers (LVDTs) located inside the PCUs.",
+      "hint": "These are the sensors that tell the system where the surface is.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "Which specific spoiler panels are controlled directly by the 4th RVDT in the left and right control wheel clusters?",
+      "back": "Spoiler panel 4 (from left cluster) and spoiler panel 11 (from right cluster).",
+      "hint": "These are specific panels on the left and right wings.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the purpose of the hydraulic check valves and wing hydraulic fuses in the flight control system?",
+      "back": "They protect against total fluid loss if hydraulic lines break at the wing tip.",
+      "hint": "They isolate a leak to prevent system-wide failure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the unique feature of the First Officer's Lateral Feel and Centering Unit compared to the Captain's?",
+      "back": "The First Officer's unit has a different cam with a centering detent to compensate for thermal expansion.",
+      "hint": "This is a design difference to account for environmental effects.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the name of the overall flight control system on the B787?",
+      "options": [
+        "A) Fly-By-Wire System (FBWS)",
+        "B) Integrated Flight Control System (IFCS)",
+        "C) Primary Flight Control System (PFCS)",
+        "D) Autoflight Control System (AFCS)"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The B787 flight control system is called the Integrated Flight Control System (IFCS), which includes Autoflight, Primary Flight Control, and High Lift functions.",
+      "difficulty": "easy",
+      "realWorldExample": "When a pilot engages the autopilot, they are using the Autoflight Function (AFF) of the IFCS."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which surfaces are used for roll control on the B787?",
+      "options": [
+        "A) Two ailerons and two elevators",
+        "B) Two ailerons, two flaperons, and 14 spoilers",
+        "C) Two elevators and one horizontal stabilizer",
+        "D) Rudder and spoilers"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Roll control is achieved by two ailerons, two flaperons, and 14 spoilers. Elevators and stabilizer control pitch, and the rudder controls yaw.",
+      "difficulty": "easy",
+      "realWorldExample": "During a turn, the pilot rotates the control wheel, causing ailerons, flaperons, and spoilers to deflect differentially."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "question": "How many Flight Control Electronics (FCE) cabinets are installed on the B787?",
+      "options": [
+        "A) Two",
+        "B) Three",
+        "C) Four",
+        "D) Six"
+      ],
+      "correctAnswer": "C",
+      "explanation": "There are four FCE cabinets: L, C1, C2, and R. They receive signals and calculate commands for flight controls.",
+      "difficulty": "easy",
+      "realWorldExample": "If one FCE cabinet fails, the remaining three provide continued control capability."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "question": "What is the function of the Lateral Force Limiter (Pogo) in the control wheel assembly?",
+      "options": [
+        "A) It provides tactile feel and centering",
+        "B) It dampens oscillations of the control wheel",
+        "C) It allows one control wheel to move if the other is jammed",
+        "D) It measures the force applied to the control wheel"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The Lateral Force Limiter (Pogo) is a breakout mechanism that allows one control wheel to move independently if the other is jammed.",
+      "difficulty": "medium",
+      "realWorldExample": "If the First Officer's control wheel jams, the Captain can still control the aircraft by applying force to overcome the 35-50 lb breakout force."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "question": "In Normal and Secondary modes, how many RVDT signals from the control wheel clusters are used by the FCMs for roll command computation?",
+      "options": [
+        "A) Three",
+        "B) Four",
+        "C) Six",
+        "D) Eight"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Three RVDTs from each of the two clusters (left and right) send signals to the FCEs, totaling six signals. The FCMs use a mid-value selection process from these six.",
+      "difficulty": "medium",
+      "realWorldExample": "This redundancy ensures that a single RVDT failure does not affect roll control."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "question": "What is the breakout force range required to activate the Lateral Force Limiter (Pogo)?",
+      "options": [
+        "A) 20 lb to 30 lb",
+        "B) 35 lb to 50 lb",
+        "C) 50 lb to 65 lb",
+        "D) 70 lb to 85 lb"
+      ],
+      "correctAnswer": "B",
+      "explanation": "A pilot force from 35 lb to 50 lb is required to activate the limiter, depending on the control wheel position when the jam occurs.",
+      "difficulty": "medium",
+      "realWorldExample": "During a jammed wheel scenario, the pilot must apply at least 35 lb of force to break the mechanism free."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "question": "Which component directly controls spoiler panels 4 and 11?",
+      "options": [
+        "A) Flight Control Module (FCM)",
+        "B) Remote Electronic Unit (REU)",
+        "C) Electric Motor Control Unit (EMCU)",
+        "D) Power Control Unit (PCU)"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The 4th RVDT in the left cluster directly controls the EMCU for spoiler panel 4, and the 4th RVDT in the right cluster directly controls the EMCU for spoiler panel 11.",
+      "difficulty": "hard",
+      "realWorldExample": "This direct link provides a backup roll control path independent of the FCEs."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "question": "What does the window on the wheel damper indicate when it shows red?",
+      "options": [
+        "A) The damper is serviceable",
+        "B) The damper requires service",
+        "C) The damper is locked",
+        "D) The damper is overheated"
+      ],
+      "correctAnswer": "B",
+      "explanation": "A window shows fluid level: Green = serviceable, Red = service required.",
+      "difficulty": "easy",
+      "realWorldExample": "During pre-flight inspection, a red indication on the wheel damper would require maintenance action before flight."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "What is the function of the High Lift Function (HLF) in the IFCS?",
+      "options": [
+        "A) To provide automatic flight path control",
+        "B) To increase wing camber for takeoffs and landings",
+        "C) To control the rudder for yaw damping",
+        "D) To provide speedbrake control"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The High Lift Function increases wing camber for takeoffs and landings to improve low-speed performance and stall characteristics.",
+      "difficulty": "easy",
+      "realWorldExample": "When the pilot selects flaps, the HLF extends slats, flaps, and droops ailerons, flaperons, and spoilers."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT a component of the Primary Flight Control Function (PFCF)?",
+      "options": [
+        "A) Actuator Control Electronics (ACE) Unit",
+        "B) Flight Control Module (FCM)",
+        "C) Power Conditioning Module (PCM)",
+        "D) Common Data Network (CDN) Gateway"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The CDN is an interface to the PFCF, not a component within it. The PFCF includes ACE, FCM, and PCM units.",
+      "difficulty": "medium",
+      "realWorldExample": "The PFCF components are housed in the FCE cabinets, while the CDN connects them to other aircraft systems."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "What is the voltage specification of the Power Conditioning Module (PCM)?",
+      "options": [
+        "A) 12v dc",
+        "B) 28v dc",
+        "C) 115v ac",
+        "D) 230v ac"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The PCM provides 28v dc power to the FCE cabinets.",
+      "difficulty": "medium",
+      "realWorldExample": "The PCM ensures stable 28v dc power is available for the ACE and FCM units."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the wheel damper?",
+      "options": [
+        "A) To provide tactile feedback",
+        "B) To center the control wheel",
+        "C) To improve tactile feel and dampen oscillations",
+        "D) To measure control wheel position"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The wheel damper improves tactile feel and dampens oscillations of the control wheel.",
+      "difficulty": "easy",
+      "realWorldExample": "Without the damper, the control wheel might oscillate after a turn input, making precise control difficult."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "How many Direct Mode Rate Sensors (DMRS) are there in the PFCF?",
+      "options": [
+        "A) Two",
+        "B) Three",
+        "C) Four",
+        "D) Five"
+      ],
+      "correctAnswer": "C",
+      "explanation": "There are four DMRS units in the PFCF.",
+      "difficulty": "hard",
+      "realWorldExample": "DMRS provide rate feedback in Direct Mode, allowing basic control if Normal and Secondary modes are lost."
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "What is the function of the flaperon fixed hinge panel?",
+      "options": [
+        "A) It supplies hydraulic pressure to the flaperon PCU",
+        "B) It operates as a spoiler at the trailing edge of the wing",
+        "C) It measures flaperon position",
+        "D) It provides servo control to the flaperon PCU"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The flaperon fixed hinge panel operates as a spoiler at the trailing edge of the wing, above the flaperon, and is mechanically connected to the flaperon for roll control assistance.",
+      "difficulty": "hard",
+      "realWorldExample": "When the flaperon deflects for roll control, the fixed hinge panel also deflects to assist in roll."
+    },
+    {
+      "id": "q15",
+      "type": "true_false",
+      "question": "The First Officer's lateral feel and centering unit has a different cam with a centering detent to compensate for thermal expansion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The First Officer's unit has a different cam with a centering detent to compensate for thermal expansion.",
+      "difficulty": "medium",
+      "realWorldExample": "This design ensures consistent feel and centering across varying temperatures."
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "question": "The wheel damper, rudder pedal damper, and column damper all have different part numbers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The wheel damper, rudder pedal damper, and column damper are all the same part numbers.",
+      "difficulty": "medium",
+      "realWorldExample": "This commonality simplifies maintenance and reduces spare parts inventory."
+    },
+    {
+      "id": "q17",
+      "type": "true_false",
+      "question": "In Direct Mode, the ACEs directly compute the roll commands without using the FCMs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "In Direct Mode, the ACEs directly compute the roll commands, bypassing the FCMs.",
+      "difficulty": "medium",
+      "realWorldExample": "If all FCMs fail, the system reverts to Direct Mode, and the ACEs provide basic control."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "question": "The control wheel force transducer contains two LVDTs and a large and small ________.",
+      "options": [],
+      "correctAnswer": "spring",
+      "explanation": "The force transducer contains two LVDTs and a large and small spring to measure applied force.",
+      "difficulty": "medium",
+      "realWorldExample": "The springs allow the transducer to measure the rate of force applied by the pilot."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "question": "The three control modes of the PFCF are Normal, Secondary, and ________.",
+      "options": [],
+      "correctAnswer": "Direct",
+      "explanation": "The three control modes are Normal, Secondary, and Direct.",
+      "difficulty": "easy",
+      "realWorldExample": "In case of multiple failures, the system degrades from Normal to Secondary to Direct mode."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "question": "The Krueger flap is located between the inboard slat and the ________ pylon.",
+      "options": [],
+      "correctAnswer": "engine",
+      "explanation": "The Krueger flap is located between the inboard slat and the engine pylon on each wing.",
+      "difficulty": "hard",
+      "realWorldExample": "The Krueger flap extends to improve airflow over the wing during takeoff and landing."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 27 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "FCE Cabinet Power Supply Voltage",
+      "value": "28",
+      "condition": "Power Conditioning Module (PCM) output",
+      "unit": "V dc"
+    },
+    {
+      "parameter": "Number of Flight Control Modules (FCMs)",
+      "value": "3",
+      "condition": "Total in system, located in FCE L, FCE C1, FCE R",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of Actuator Control Electronics (ACE) Units",
+      "value": "4",
+      "condition": "One per FCE cabinet (L, C1, C2, R)",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of Direct Mode Rate Sensors (DMRS)",
+      "value": "4",
+      "condition": "Total in PFCF",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of FCE Batteries",
+      "value": "2",
+      "condition": "One for FCE L, one for FCE R",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of Rudder Hydraulic Fuses",
+      "value": "1",
+      "condition": "Total in PFCF",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of Wing Hydraulic Fuses",
+      "value": "4",
+      "condition": "Total in PFCF",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of Hydraulic Check Valves",
+      "value": "5",
+      "condition": "Total in PFCF",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of RVDTs per Wheel Position Transducer Cluster",
+      "value": "4",
+      "condition": "Two clusters total (left and right)",
+      "unit": "count"
+    },
+    {
+      "parameter": "Number of LVDTs per Wheel Force Transducer",
+      "value": "2",
+      "condition": "One per assembly",
+      "unit": "count"
+    }
+  ]
+}

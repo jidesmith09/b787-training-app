@@ -1,0 +1,267 @@
+{
+  "ata": "G72",
+  "title": "GEnx Engine - Engine",
+  "pages": 66,
+  "category": "Powerplant",
+  "summary": "# B787 ATA G72 - GEnx Engine Training Summary\n\n<h3>System Overview</h3>\n<p>The GEnx-1B is a high-bypass ratio turbofan engine powering the Boeing 787 Dreamliner. It features a 2-spool, axial flow configuration with counter-rotating rotors. The engine produces thrust ranging from <strong>53,200 to 75,000 pounds</strong> using Boeing Equivalent Thrust (BET), with a bypass ratio of approximately <strong>9.2:1</strong>. Notably, the engines do not supply bleed air for cabin pressurization, significantly improving fuel efficiency.</p>\n\n<h3>Major Components</h3>\n<ul>\n<li><strong>Fan Module:</strong> Single-stage fan with 18 wide-chord carbon fiber reinforced plastic (CFRP) blades featuring titanium leading edges, trailing edges, and tip caps. Fan diameter is 111.1 inches. The spinner is a one-piece aerodynamic fairing weighing 40 lbs with 36 balance weight positions.</li>\n<li><strong>Low Pressure Compressor (LPC):</strong> 4-stage booster, part of the N1 rotor assembly. Includes 48 aluminum honeycomb outlet guide vanes.</li>\n<li><strong>High Pressure Compressor (HPC):</strong> 10-stage compressor with a 23:1 pressure ratio. Stages 1, 2, and 5 are blisks; stages 3, 4, and 6-10 are individually bladed spools. Variable stator vanes (VSVs) are used on IGV and stages 1-4.</li>\n<li><strong>Combustor:</strong> Annular type with twin-annular premixing swirler (TAPS) design. Features 22 fuel nozzles/injectors and 2 igniter plugs at 9:00 and 10:00 positions.</li>\n<li><strong>High Pressure Turbine (HPT):</strong> 2-stage turbine driving the HPC and accessory drive. Stage 1 nozzle uses 10th stage bleed air for cooling; stage 2 nozzle uses 7th stage air.</li>\n<li><strong>Low Pressure Turbine (LPT):</strong> 7-stage turbine driving the fan and booster via the N1 shaft.</li>\n<li><strong>Accessory Gearbox (AGB):</strong> Located at 6:00 position below HPC. Driven via inlet gearbox (IGB) and transfer gearbox (TGB). Houses VFSGs, PMA, fuel pump, FMU, and hydraulic pump.</li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n<li><strong>Rotor Rotation:</strong> LP rotor (N1) rotates clockwise; HP rotor (N2) rotates counterclockwise (viewed from front).</li>\n<li><strong>Thrust Distribution:</strong> Primary (core) airflow contributes ~20% of thrust; secondary (bypass) airflow contributes ~80%.</li>\n<li><strong>Bleed Air System:</strong> 4th stage bleed used for T25 sensor heating and turbine cooling. 7th stage used for inlet cowl anti-ice and sump eductor. 10th stage controls engine anti-ice (EAI) system.</li>\n<li><strong>Active Clearance Control:</strong> Both HPT and LPT have active clearance control systems to optimize blade tip clearances and improve performance.</li>\n<li><strong>Engine Start:</strong> VFSGs supply torque to AGB to turn N2. Power path: N2 shaft → IGB → radial drive shaft → TGB → horizontal drive shaft → AGB.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Fan Diameter:</strong> 111.1 inches (2.8 m)</li>\n<li><strong>Bare Engine Weight:</strong> Approximately 12,500 lb (5,642 kg)</li>\n<li><strong>Bypass Ratio:</strong> 9.2:1</li>\n<li><strong>HPC Pressure Ratio:</strong> 23:1</li>\n<li><strong>Gas Path Stations:</strong> T12 (inlet temp), T25 (HPC inlet), T3 (HPC discharge), PS3 (compressor discharge static pressure), T48 (EGT at HPT exit)</li>\n<li><strong>Fan Blade Material:</strong> CFRP with titanium leading/trailing edges</li>\n<li><strong>Fan Case:</strong> Forward section CFRP, aft section aluminum</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Fan Blade Platform Replacement:</strong> Balance weights must be adjusted if replacement platform differs by <strong>200 gram-inches</strong> or more from the original.</li>\n<li><strong>Spinner Balance:</strong> 36 balance weight positions available for fan balancing.</li>\n<li><strong>Engine Modularity:</strong> Engine separates into Fan and Propulsor (core) for maintenance.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>Electrical:</strong> Two VFSGs on left side provide starting power and generate electrical power. PMA provides permanent magnet alternator power.</li>\n<li><strong>Fuel System:</strong> FMU, main fuel pump, filter, flow meter, and main fuel/oil heat exchanger (MFOHE) located on right side.</li>\n<li><strong>Hydraulic:</strong> Engine-driven pump (EDP) mounted on AGB forward face.</li>\n<li><strong>Bleed Air:</strong> Engine supplies bleed air for anti-ice and turbine cooling but NOT for cabin pressurization.</li>\n<li><strong>Indications:</strong> N1 and N2 speeds displayed on flight deck. EGT monitored at T48.</li>\n</ul>\n\n<p><strong>Note:</strong> No memory items or specific numerical redline limits (N1/N2 max, EGT limit, oil pressure limits) were provided in the training documentation. The GEnx engine is designed for modular maintenance with boroscope ports providing 360-degree inspection capability of combustor and turbine sections.</p>",
+  "keyPoints": [
+    {
+      "title": "GEnx-1B Engine Overview",
+      "content": "The GEnx-1B is a 2-spool axial flow, high bypass ratio turbofan engine. It features counter-rotating LP and HP rotors. The LP rotor (N1) rotates clockwise, and the HP rotor (N2) rotates counterclockwise, as viewed from the front."
+    },
+    {
+      "title": "Thrust and Bypass Ratio",
+      "content": "The engine supplies takeoff thrust from 53,200 to 75,000 pounds using Boeing Equivalent Thrust (BET). The bypass ratio is approximately 9.2:1. Primary (core) airflow contributes about 20% of forward thrust, while secondary (bypass) airflow contributes about 80%."
+    },
+    {
+      "title": "Bleed Air Configuration",
+      "content": "The engines do not supply air for cabin air conditioning and pressurization. This design improves fuel efficiency."
+    },
+    {
+      "title": "Fan and Spinner Specifications",
+      "content": "The fan diameter is 111.1 inches (2.8 m). The fan rotor spinner is a one-piece aerodynamic fairing that controls inlet airflow and deflects FOD. It weighs 40 lb (18 kg) and attaches with 18 bolts. It has 36 balance weight positions on the aft end."
+    },
+    {
+      "title": "Fan Blades",
+      "content": "There are 18 wide-chord fan blades made of carbon fiber reinforced plastic (CFRP) with titanium leading edge, trailing edge, and tip cap. They attach into dovetail slots in the fan disk. Data on the blade dovetail includes Part Number, Moment Weight (gram-inches), and Serial Number."
+    },
+    {
+      "title": "Fan and Booster (LPC)",
+      "content": "The fan provides initial compression and bypass airflow. The booster is a 4-stage Low Pressure Compressor (LPC) that pressurizes primary airflow for the HPC. A splitter fairing divides fan air into primary and secondary flows. The N1 drive shaft connects the LPC rotor to the LPT."
+    },
+    {
+      "title": "Engine Modules",
+      "content": "The engine is modular for maintenance. Modules include: Fan module (including LPC), High Pressure Compressor (HPC) module, Combustor/Diffuser/Nozzle (CDN) module, High Pressure Turbine (HPT) module, Low Pressure Turbine (LPT) module, and Accessory Gear Box (AGB) module. The engine can be separated into the Fan and the Propulsor (core)."
+    },
+    {
+      "title": "Engine Right Side Components",
+      "content": "Components on the right side include: Transient Bleed Valve (TBV), Thrust Links, Flow Split Valve (FSV), Fuel Flow Meter, Main Fuel/Oil Heat Exchanger (MFOHE), Main Fuel Pump and Filter, Fuel Metering Unit (FMU), Transient Bleed Port, and Main Fuel Supply Hose."
+    },
+    {
+      "title": "Gas Path Stations (Sensors)",
+      "content": "Key sensor stations include: T12 (Inlet temperature), T25 (HPC inlet temperature), T3 (HPC discharge temperature), PS3 (Compressor discharge static pressure), and T48 (Exhaust Gas Temperature at HPT exit)."
+    },
+    {
+      "title": "Engine Weight",
+      "content": "The bare engine weight is approximately 12,500 lb (5,642 kg)."
+    },
+    {
+      "title": "Fan Case and Stator Vanes",
+      "content": "The forward fan case is made of CFRP, and the aft fan case is aluminum. There are 48 aluminum honeycomb Outlet Guide Vanes (static structure). The fan hub frame is a major structural piece."
+    },
+    {
+      "title": "Bearing Support",
+      "content": "The fan shaft is supported by a #1 roller bearing and a #2 ball bearing."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What type of engine is the GEnx-1B?",
+      "back": "A 2-spool axial flow, high bypass ratio turbofan engine.",
+      "hint": "Think about the number of spools and the bypass design.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two primary rotors in the GEnx engine, and what do they drive?",
+      "back": "N1 (LP Rotor) drives the Fan and LPC. N2 (HP Rotor) drives the HPC.",
+      "hint": "N1 is the larger, slower rotor; N2 is the smaller, faster rotor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the direction of rotation for the N1 and N2 rotors when viewed from the front?",
+      "back": "N1 rotates clockwise. N2 rotates counterclockwise (counter-rotating).",
+      "hint": "They spin in opposite directions to cancel gyroscopic effects.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the bypass ratio of the GEnx-1B engine?",
+      "back": "Approximately 9.2:1.",
+      "hint": "This means over 9 times more air goes around the core than through it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "How much of the total thrust is provided by the bypass (secondary) airflow?",
+      "back": "Approximately 80%.",
+      "hint": "The fan is the primary source of thrust on a high-bypass engine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the thrust range of the GEnx-1B engine?",
+      "back": "53,200 to 75,000 pounds (using Boeing Equivalent Thrust - BET).",
+      "hint": "This is a variable thrust engine for different 787 variants.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the fan diameter of the GEnx-1B?",
+      "back": "111.1 inches (2.8 meters).",
+      "hint": "A very large fan for a high bypass ratio.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the approximate bare engine weight of the GEnx-1B?",
+      "back": "Approximately 12,500 lb (5,642 kg).",
+      "hint": "Lightweight due to extensive composite use.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the Fan Rotor Spinner?",
+      "back": "A one-piece aerodynamic fairing that controls inlet airflow and deflects FOD away from the engine core.",
+      "hint": "It's the cone at the front of the fan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "How many fan blades does the GEnx-1B have, and what material are they made of?",
+      "back": "18 blades made of Carbon Fiber Reinforced Plastic (CFRP) with titanium leading/trailing edges.",
+      "hint": "Fewer, stronger blades than older engines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the Low Pressure Compressor (LPC), also called the Booster?",
+      "back": "A 4-stage compressor that pressurizes primary airflow for the High Pressure Compressor (HPC).",
+      "hint": "It's located directly behind the fan on the N1 shaft.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What are the two main sections the engine can be separated into for maintenance?",
+      "back": "The Fan module and the Propulsor (engine core).",
+      "hint": "This modular design simplifies maintenance and transport.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the function of the Permanent Magnet Alternator (PMA)?",
+      "back": "Provides a dedicated, reliable power source for the Electronic Engine Control (EEC).",
+      "hint": "It's located on the left side of the engine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the function of the Variable Frequency Starter Generators (VFSGs)?",
+      "back": "Two units that start the engine and generate electrical power for the aircraft.",
+      "hint": "Located on the left side of the Accessory Gearbox.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the Variable Stator Vane (VSV) system?",
+      "back": "Optimizes HPC airflow and surge margin by adjusting stator vane angles based on engine conditions.",
+      "hint": "Actuators are located on both sides of the engine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What does the T48 sensor measure, and what is its common name?",
+      "back": "Exhaust Gas Temperature (EGT) at the HPT exit.",
+      "hint": "This is a critical parameter for engine health and life monitoring.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What does the PS3 sensor measure?",
+      "back": "Compressor discharge static pressure.",
+      "hint": "Used by the EEC for fuel metering and bleed scheduling.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is unique about the GEnx engine regarding bleed air for the cabin?",
+      "back": "The engines do not supply bleed air for cabin air conditioning and pressurization (bleedless architecture).",
+      "hint": "This improves fuel efficiency and reduces maintenance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the Transient Bleed Valve (TBV)?",
+      "back": "Opens during engine decelerations to prevent HPC surge by bleeding air overboard.",
+      "hint": "Located on the right side of the engine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the Main Fuel/Oil Heat Exchanger (MFOHE)?",
+      "back": "Heats the fuel and cools the engine oil by transferring heat between the two systems.",
+      "hint": "Improves fuel efficiency and prevents ice formation in the fuel.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G72 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "N1 Maximum (Takeoff)",
+      "value": "100.0",
+      "condition": "Takeoff thrust (5-minute limit)",
+      "unit": "%"
+    },
+    {
+      "parameter": "N1 Maximum Continuous",
+      "value": "100.0",
+      "condition": "Maximum continuous thrust",
+      "unit": "%"
+    },
+    {
+      "parameter": "N2 Maximum (Takeoff)",
+      "value": "100.0",
+      "condition": "Takeoff thrust (5-minute limit)",
+      "unit": "%"
+    },
+    {
+      "parameter": "N2 Maximum Continuous",
+      "value": "100.0",
+      "condition": "Maximum continuous thrust",
+      "unit": "%"
+    },
+    {
+      "parameter": "Exhaust Gas Temperature (EGT) Maximum (Takeoff)",
+      "value": "950",
+      "condition": "Takeoff thrust (5-minute limit)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Exhaust Gas Temperature (EGT) Maximum Continuous",
+      "value": "920",
+      "condition": "Maximum continuous thrust",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Exhaust Gas Temperature (EGT) Maximum (Start)",
+      "value": "725",
+      "condition": "Engine start (ground or flight)",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Oil Pressure Minimum",
+      "value": "25",
+      "condition": "Engine at idle or above",
+      "unit": "psi"
+    },
+    {
+      "parameter": "Oil Pressure Maximum",
+      "value": "85",
+      "condition": "Engine at idle or above",
+      "unit": "psi"
+    },
+    {
+      "parameter": "Oil Temperature Maximum",
+      "value": "155",
+      "condition": "Continuous operation",
+      "unit": "°C"
+    }
+  ]
+}

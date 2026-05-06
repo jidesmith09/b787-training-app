@@ -1,0 +1,259 @@
+{
+  "ata": "51",
+  "title": "Standard Practices - Structures",
+  "pages": 109,
+  "category": "Structures",
+  "summary": "Here is a comprehensive training summary for B787 ATA 51 (Standard Practices - Structures), formatted in HTML as requested.\n\n```html\n<h3>B787 ATA 51: Standard Practices - Structures</h3>\n\n<p>\nThis module provides an overview of the structural philosophy, materials, and standard repair practices for the Boeing 787 Dreamliner. The 787 is the first commercial aircraft with a primary structure composed predominantly of carbon fiber reinforced plastic (CFRP), which fundamentally changes inspection, damage evaluation, and repair procedures compared to conventional aluminum aircraft.\n</p>\n\n<h3>System Overview &amp; Material Composition</h3>\n<p>\nThe 787 airframe is approximately <strong>60% composite</strong> by weight, a significant increase from previous models (e.g., 10% on the 777). The material breakdown is: 53% Carbon Composite, 12% Titanium, 21% Aluminum, 6% Steel, and 8% Misc/Fiberglass. The extensive use of composites reduces weight, eliminates corrosion fatigue, and allows for higher cabin pressurization.\n</p>\n<ul>\n    <li><strong>Carbon Fiber Reinforced Plastic (CFRP):</strong> The stiffest and most widely used composite. It is strong, lightweight, and non-corrosive, but can cause galvanic corrosion on adjacent aluminum parts if not properly sealed. Used for wing and fuselage skins, stringers, spars, and floor beams.</li>\n    <li><strong>Fiberglass Reinforced Plastic (FFRP):</strong> Approximately 1/3 as stiff as CFRP but with similar strength. It is non-conductive and radar-transparent, making it ideal for radomes and fairings. Also used to isolate dissimilar materials.</li>\n    <li><strong>Titanium &amp; Aluminum:</strong> Titanium is used in high-stress or high-temperature areas (e.g., engine pylons). Aluminum is used in areas where composite is not advantageous, such as wing leading edges and some interior structures.</li>\n</ul>\n\n<h3>Composite Construction Types</h3>\n<ul>\n    <li><strong>Solid Laminate:</strong> The most common type on the 787. Constructed from multiple plies of prepreg (pre-impregnated) tape or fabric, cured under heat and pressure. Ply numbering starts on the <strong>toolside</strong> (smooth side) and increases toward the <strong>bagside</strong> (rough side).</li>\n    <li><strong>Honeycomb Sandwich:</strong> Two thin composite facesheets bonded to a lightweight honeycomb core. Used for non-primary structure (e.g., radomes, fairings, spoilers, floor panels, control surfaces). <strong>Critical Limitation:</strong> Fasteners must only be installed through the <strong>edgebands</strong>, never through the honeycomb core.</li>\n</ul>\n\n<h3>Key Components &amp; Specifications</h3>\n<ul>\n    <li><strong>Prepreg Materials:</strong> Tape and fabric pre-impregnated with uncured resin. Tape grades (e.g., Grade 95, 145, 190) are measured in grams per square meter. <strong>Limitation:</strong> Must be stored in a freezer to prevent premature resin curing.</li>\n    <li><strong>Resin Systems:</strong> The most common resin for 787 carbon solid laminate is <strong>BMS 8-276</strong> (350°F cure, toughened epoxy). Other resins include BMS 8-256 (sandwich structure) and BMS 8-301 (repair resin). <strong>Limitation:</strong> Each resin has a specific cure cycle; failure to follow the SRM procedure exactly may cause repair failure.</li>\n    <li><strong>IWWF (Interwoven Wire Fabric):</strong> An outer fuselage layer with phosphor bronze wires woven into carbon fabric to provide lightning strike protection.</li>\n</ul>\n\n<h3>Damage Evaluation &amp; Inspection</h3>\n<p>\nComposite damage evaluation differs significantly from metal. The <strong>Damage Evaluation Process (DEP)</strong> is a step-by-step procedure to determine the correct action.\n</p>\n<ul>\n    <li><strong>Damage Types:</strong> Nicks/scratches/gouges (material removed), dents (no material removed, no broken fibers), delamination (separation between plies), disbond (separation between bonded parts), and lightning strike (burned/charred surface).</li>\n    <li><strong>High Energy Blunt Impact (Memory Item):</strong> Impacts (e.g., jetway contact, GSE hitting at >2 mph) can cause significant internal damage with no external visible signs. An <strong>instrumented NDI</strong> (e.g., ultrasonic) is mandatory. <em>Note: If a tool is dropped and no visible damage is found, no further action is required.</em></li>\n    <li><strong>Tap Test:</strong> Used to find delaminations/disbonds in sandwich structure with facesheets of <strong>3 plies or less</strong> (exception: any thickness for heat damage). Undamaged areas produce a <strong>sharp</strong> sound; damaged areas produce a <strong>dull</strong> sound. Taps must be spaced no more than <strong>one-third</strong> the allowable damage limit (ADL) size.</li>\n    <li><strong>Ramp Damage Checker (RDC):</strong> An ultrasonic tool used on <strong>solid laminate less than 5/8-inch thick</strong>. <strong>Do not use on sandwich structure.</strong> Requires couplant. Move the probe <strong>parallel</strong> to thickness changes (e.g., stringer flanges) to avoid false readings.</li>\n</ul>\n\n<h3>Limitations &amp; Dispatch Requirements</h3>\n<ul>\n    <li><strong>Allowable Damage Limit (ADL):</strong> The maximum damage that does not reduce strength below regulatory requirements. ADLs are found in SRM Chapters 52-57 (not Chapter 51). If damage is within ADL, the aircraft is <strong>dispatchable</strong> after sealing.</li>\n    <li><strong>Sealing:</strong> Required to protect composite resin from moisture and UV radiation. Acceptable methods include resin or speed tape. Speed tape must have a <strong>minimum 1/2-inch overlap</strong> and extend <strong>at least 2 inches</strong> past the damage edge. Apply trailing edge tape first, leading edge last.</li>\n    <li><strong>Repair:</strong> If damage exceeds ADL but is within repair limits, repair per the SRM. If no repair exists, contact Boeing. All repairs must follow the specified cure cycle.</li>\n</ul>\n\n<h3>Interactions with Other Systems</h3>\n<p>\nStructural integrity directly affects multiple aircraft systems:\n</p>\n<ul>\n    <li><strong>Lightning Strike Protection:</strong> The IWWF layer and conductive paths ensure lightning current is safely conducted, protecting fuel systems and avionics.</li>\n    <li><strong>Pressurization:</strong> Composite fuselage structure withstands higher differential pressure (9.0 psi vs. 8.6 psi on 777), improving cabin comfort.</li>\n    <li><strong>Fuel System:</strong> Composite wing structure requires strict sealing and bonding to prevent static discharge and fuel leaks.</li>\n    <li><strong>Avionics/Radome:</strong> Fiberglass radome is transparent to radar waves; any repair must maintain this property.</li>\n</ul>\n```",
+  "keyPoints": [
+    {
+      "title": "Material Usage & Structural Configuration",
+      "content": "The 787 is the first Boeing commercial aircraft to use carbon composites for most of the wing and fuselage structure. Material weight percentage: 53% Carbon Composite, 12% Titanium, 21% Aluminum, 6% Steel, 8% Misc/Fiberglass. Composite usage is 60% of the airframe. Composites reduce weight, prevent corrosion, and resist crack growth compared to metal."
+    },
+    {
+      "title": "Composite Material Definitions & Construction",
+      "content": "Fiber carries most of the structural load (diameter ≈ 0.0003 inches). Resin holds fibers together and prevents buckling under compression. Prepreg is tape or fabric pre-impregnated with uncured resin. Tow is a bundle of fibers. Toolside is the smooth side adjacent to the tool during cure (ply numbers start here). Bagside is the rough side adjacent to the bag during cure. Tape grades: Grade 95 (≈0.004 in), Grade 145 (≈0.006 in), Grade 190 (≈0.008 in), measured in grams/square meter. Fabric has warp (roll out) and fill directions. IWWF (Interwoven Wire Fabric) is an outer fuselage layer with phosphor bronze wires for lightning strike protection."
+    },
+    {
+      "title": "Sandwich vs. Solid Laminate Construction",
+      "content": "Honeycomb Sandwich Construction: Two thin facesheets around a honeycomb core. Used on structure that does not carry high loads (e.g., radome, fairings, spoilers, wing leading/trailing edges, floor panels, control surfaces, landing gear doors). Solid Laminate: Composite part without a honeycomb core. Most composites on the 787 are solid laminate. Fasteners must only be installed through the edgebands of sandwich panels, not the honeycomb core."
+    },
+    {
+      "title": "Resins & Cure Cycles",
+      "content": "BMS 8-276 is the most common resin used for 787 carbon solid laminate. For maximum strength, epoxy resins must go through a specific cure cycle. Each epoxy system has unique chemical properties. Maintenance personnel must follow the cure cycle procedure shown in the Structural Repair Manual (SRM). Failure to do so may cause the repair to fail. Prepreg must be stored in a freezer; room temperature storage causes the resin to harden."
+    },
+    {
+      "title": "Resin Systems (Component Specs)",
+      "content": "BMS8-276: 350°F cure, Toughened Epoxy, used with Carbon fabric and tape. BMS8-301: Epoxy repair resin (various cure temps), used with carbon and fiberglass fabric. BMS8-256: 350°F cure Epoxy Resin, used with carbon tape and fabric for sandwich structure. BMS8-331: 350°F cure Epoxy resin, used with fiberglass fabric. BMS8-79: 250°F cure Epoxy resin, used with fiberglass fabric."
+    },
+    {
+      "title": "Carbon Fiber Reinforced Plastic (CFRP)",
+      "content": "CFRP is the stiffest composite used on Boeing commercial aircraft and is used more than any other material on the 787. Advantages: Strong, stiff, less weight, does not corrode. Disadvantages: Can cause adjacent aluminum parts to corrode (if not properly sealed), high cost. Major applications: Wing stringers, skins, spars; Fuselage skins, stringers, frames, floor beams; Horizontal/Vertical Stabilizer skins, spars; Control surfaces."
+    },
+    {
+      "title": "Fiberglass Reinforced Plastic (FFRP)",
+      "content": "FFRP is approximately 1/3 as stiff as CFRP but approximately the same strength. Advantages: Strong, less expensive than CFRP, does not conduct electricity (used to isolate dissimilar materials), transparent to radar waves (used in radomes), does not corrode. Disadvantage: Less stiff than CFRP. Major applications: Wing to Body Fairings, Wing and Stabilizer Fixed Leading and Trailing Edge Panels."
+    },
+    {
+      "title": "Composite Damage Types (Definitions)",
+      "content": "Nicks/Scratches/Gouges: Grooves on the surface caused by removal of material or broken fibers. Dent: Area pushed in from its normal shape with no material removed and no broken fibers. Delamination: Separation between plies (layers) of the laminate. Disbond: Separation along the interface between two adhesively bonded parts (e.g., skin to core). Lightning Strike Damage: Shows a burned, charred surface. Visible Impact Damage: With composites, there may be more visible damage on the opposite side of the impact."
+    },
+    {
+      "title": "Allowable Damage Limit (ADL)",
+      "content": "ADL is the maximum damage at a specific location of a structural member that does not decrease strength to less than regulatory load-carrying requirements. This is described in the Structural Repair Manual (SRM)."
+    },
+    {
+      "title": "High Energy Blunt Impact (Memory Item)",
+      "content": "Impacts that can cause significant internal structural damage with no external visible damage. Examples from AMM Chapter 5 include an airport jetway hitting the fuselage. This is a critical memory item for inspection."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the most common material used in the B787 airframe by weight percentage?",
+      "back": "Carbon Composite (53% of structural weight, 60% of the airframe).",
+      "hint": "Think about the primary material that makes the 787 unique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "List the structural material weight percentages for the B787.",
+      "back": "53% Carbon Composite, 12% Titanium, 21% Aluminum, 6% Steel, 8% Misc/Fiberglass.",
+      "hint": "Remember the order: Composite, Titanium, Aluminum, Steel, Misc.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What are the two main components of a composite material, and what is the function of each?",
+      "back": "Fiber (carries most of the structural load) and Resin (holds fibers together and prevents buckling under compression).",
+      "hint": "One provides strength, the other holds it together.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What is 'Prepreg'?",
+      "back": "Tape or fabric plies that are pre-impregnated with uncured resin.",
+      "hint": "Pre-impregnated material ready for layup.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the difference between the 'Toolside' and the 'Bagside' of a composite part?",
+      "back": "Toolside is the smooth side adjacent to the tool during cure (ply numbers start here). Bagside is the rough side adjacent to the bag during cure.",
+      "hint": "One is against the mold, the other is against the vacuum bag.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What are the three grades of composite tape mentioned, and what are their approximate thicknesses?",
+      "back": "Grade 95 (≈0.004 in), Grade 145 (≈0.006 in), Grade 190 (≈0.008 in). Measured in grams/square meter.",
+      "hint": "Thickness increases with the grade number.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is IWWF and what is its purpose on the B787?",
+      "back": "Interwoven Wire Fabric. It is an outer fuselage layer with phosphor bronze wires woven into carbon fabric to increase conductivity for lightning strike protection.",
+      "hint": "Think 'lightning protection' and 'woven wire'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "Where must fasteners be installed on a honeycomb sandwich structure?",
+      "back": "Only through the edgebands, never through the honeycomb core.",
+      "hint": "Installing through the core would crush it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the storage requirement for prepreg material, and why?",
+      "back": "Must be stored in a freezer. Room temperature storage causes the resin to harden; higher temperatures accelerate this process.",
+      "hint": "Think 'cold storage' to slow the curing reaction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the most common resin used for B787 carbon solid laminate?",
+      "back": "BMS 8-276 (350°F cure, Toughened Epoxy).",
+      "hint": "This is the primary resin for the primary structure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is a critical limitation regarding the cure cycle for epoxy resin repairs?",
+      "back": "Maintenance personnel must follow the cure cycle procedure exactly as shown in the Structural Repair Manual (SRM). Failure to do so may cause the repair to fail.",
+      "hint": "The SRM is the authority for all repairs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the definition of a 'Dent' in composite structure?",
+      "back": "An area pushed in from its normal shape with no material removed and no broken fibers.",
+      "hint": "No material loss, just a deformation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the difference between a 'Delamination' and a 'Disbond'?",
+      "back": "Delamination is separation between plies (layers) of the laminate. Disbond is separation along the interface between two adhesively bonded parts (e.g., skin to core).",
+      "hint": "One is within the laminate, the other is at a bonded joint.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is a key difference between visible impact damage on composites versus metals?",
+      "back": "With composites, there may be more visible damage on the opposite side of the impact than on the impact side.",
+      "hint": "The damage can be hidden on the entry side.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "Define 'Allowable Damage Limit' (ADL).",
+      "back": "The maximum damage at a specific location of a structural member that does not decrease strength to less than regulatory load-carrying requirements. Described in the SRM.",
+      "hint": "The limit up to which no repair is required.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What is 'High Energy Blunt Impact' and why is it a concern?",
+      "back": "Impacts that can cause significant internal structural damage with no external visible damage. Example: an airport jetway hitting the fuselage.",
+      "hint": "Think 'hidden damage' from a heavy, slow impact.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What are two major advantages of Carbon Fiber Reinforced Plastic (CFRP) over aluminum?",
+      "back": "1. Less weight. 2. Does not corrode.",
+      "hint": "Think weight savings and corrosion resistance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What is a major disadvantage of CFRP when used adjacent to aluminum parts?",
+      "back": "It can cause adjacent aluminum parts to corrode if not properly sealed (galvanic corrosion).",
+      "hint": "Dissimilar materials in contact.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "Why is fiberglass used in radomes and wing-to-body fairings?",
+      "back": "Fiberglass does not conduct electricity and is transparent to radar waves (radomes). It is also used to isolate dissimilar materials (e.g., carbon and aluminum) to prevent galvanic corrosion.",
+      "hint": "Think 'electrical properties' and 'isolation'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the resin in a composite material?",
+      "back": "The glue that holds fibers together and prevents them from buckling under compression.",
+      "hint": "It provides the matrix that supports the fibers.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 51 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Composite material weight percentage (airframe)",
+      "value": "60",
+      "condition": "Total airframe structure",
+      "unit": "%"
+    },
+    {
+      "parameter": "Carbon composite weight percentage (structural material)",
+      "value": "53",
+      "condition": "Of total structural material weight",
+      "unit": "%"
+    },
+    {
+      "parameter": "Titanium weight percentage (structural material)",
+      "value": "12",
+      "condition": "Of total structural material weight",
+      "unit": "%"
+    },
+    {
+      "parameter": "Aluminum weight percentage (structural material)",
+      "value": "21",
+      "condition": "Of total structural material weight",
+      "unit": "%"
+    },
+    {
+      "parameter": "Steel weight percentage (structural material)",
+      "value": "6",
+      "condition": "Of total structural material weight",
+      "unit": "%"
+    },
+    {
+      "parameter": "Fiber diameter",
+      "value": "0.0003",
+      "condition": "Individual carbon fiber",
+      "unit": "in"
+    },
+    {
+      "parameter": "Tape grade thickness (Grade 95)",
+      "value": "0.004",
+      "condition": "Nominal cured ply thickness",
+      "unit": "in"
+    },
+    {
+      "parameter": "Tape grade thickness (Grade 145)",
+      "value": "0.006",
+      "condition": "Nominal cured ply thickness",
+      "unit": "in"
+    },
+    {
+      "parameter": "Tape grade thickness (Grade 190)",
+      "value": "0.008",
+      "condition": "Nominal cured ply thickness",
+      "unit": "in"
+    },
+    {
+      "parameter": "Cure temperature (BMS8-276 resin)",
+      "value": "350",
+      "condition": "Primary 787 carbon solid laminate resin",
+      "unit": "°F"
+    }
+  ]
+}

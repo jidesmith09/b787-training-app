@@ -1,0 +1,291 @@
+{
+  "ata": "46",
+  "title": "Information Systems",
+  "pages": 271,
+  "category": "Avionics",
+  "summary": "<h3>ATA 46 - Information Systems (Core Network System) - Training Summary</h3>\n\n<p><strong>System Overview:</strong> The B787 Information Systems, designated ATA 46, are built around the <strong>Core Network System (CNS)</strong>, which is part of the Crew Information System (CIS). The CNS manages all airplane support and operations data for flight and maintenance crews. It provides secure connections between the airplane and ground networks, wireless devices, and onboard systems. The architecture is based on two physically separate Ethernet networks: the <strong>Open Data Network (ODN)</strong> for less trusted systems (e.g., wireless devices, passenger entertainment) and the <strong>Isolated Data Network (IDN)</strong> for more trusted systems (e.g., flight deck printer, EFB, Common Data Network). Network security is achieved through both physical isolation and software-based firewalls.</p>\n\n<h3>Core Network Cabinet Components</h3>\n<ul>\n<li><strong>Network Interface Module (NIM):</strong> The primary interface module hosting the IDN Switch, IDN Boundary Router, Avionics Gateway, EICAS Maintenance Page Plug-In (EMPPI), and Power Management Module (PMM). It provides network security, data distribution, and power management for all cabinet modules.</li>\n<li><strong>Controller Server Module - File Server Module (CSM-FSM):</strong> Hosts the Network Manager, Onboard Authentication Service (OAS), Core Network Application Service (CNAS), and Terminal Cellular Manager.</li>\n<li><strong>Crew Information System - Maintenance System - File Server Module (CIS-MS FSM):</strong> Hosts the File Transfer Service (FTS), Wireless LAN Manager, and Maintenance Virtual Private Network (MVPN). This is the central unit for maintenance applications.</li>\n<li><strong>Ethernet Gateway Module (EGM):</strong> An Ethernet switch/router connecting the ODN to the IDN Boundary Router.</li>\n</ul>\n\n<h3>External System Components</h3>\n<ul>\n<li><strong>Terminal Wireless LAN Unit (TWLU):</strong> Provides wireless connection to airport Gatelink networks post-landing. Uses AES 128-bit encryption and enterprise authentication via OAS.</li>\n<li><strong>Crew Wireless LAN Unit (CWLU):</strong> Provides wireless connection for crew devices (e.g., wireless Maintenance Laptops).</li>\n<li><strong>Terminal Cellular System (TCS) Unit:</strong> Provides cellular-based broadband connection to ground networks using SIM card authentication.</li>\n<li><strong>Ethernet Ports (3):</strong> Located in the flight deck for wired connection of Maintenance Laptops (MLs).</li>\n</ul>\n\n<h3>Operation & Key Functions</h3>\n<ul>\n<li><strong>Data Loading:</strong> All software loading is electronic via the Onboard Data Load Function (ODLF). No physical media (floppy discs, CDs) is used. Loadable Software Airplane Parts (LSAPs) are stored on the CIS-MS FSM mass storage device.</li>\n<li><strong>File Transfer Service (FTS):</strong> Moves, stores, and transfers data between airplane systems, ground networks, and the Flight Deck Printer. Does NOT operate with the cabin printer.</li>\n<li><strong>Wireless Operations:</strong> The WLAN Manager configures and controls TWLU and CWLU. The Ground Test Enable Switch must be in ENABLE or DATA LOAD position for data load operations.</li>\n<li><strong>Network Security:</strong> The IDN Boundary Router contains a firewall preventing connections from ODN to IDN. Only devices on the IDN can initiate connections through the boundary router.</li>\n<li><strong>Maintenance Access:</strong> No traditional Maintenance Access Terminal (MAT) exists. A Maintenance Laptop (ML) or Electronic Flight Bag (EFB) is used instead, connecting via wired Ethernet or wireless (via CWLU and MVPN).</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>NIM Dimensions:</strong> 12.85 in (32.6 cm) high x 6.63 in (16.8 cm) wide x 16.4 in (42 cm) long. Weight: 9.4 lbs (4.2 Kg).</li>\n<li><strong>NIM Interfaces:</strong> 1 ARINC 717 input, 8 ARINC 429 outputs, 26 ARINC 429 inputs, 32 discrete inputs, 32 discrete outputs, 16 external Ethernet ports, 2 ARINC 664 fiber channels.</li>\n<li><strong>EGM Ports:</strong> 24 total (18 front panel, 6 internal), 10/100 Mbps speed.</li>\n<li><strong>TWLU Specs (example):</strong> Radio modulation b/g, AES 128-bit security, transmission rate up to 54 Mbps.</li>\n<li><strong>Power:</strong> Core Network Cabinet receives 115V AC; PMM generates 12.5V DC for all modules.</li>\n<li><strong>Location:</strong> Core Network Cabinet is located in the aft EE bay.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Thermal:</strong> PMM removes power from all cabinet modules at <strong>85°C</strong>. EGM operational limit is more than <strong>57.5°C</strong>.</li>\n<li><strong>Data Management:</strong> Onboard Storage Manager (OSM) cannot move LSAPs or batch files off the airplane. Files cannot be added via OSM; they are added via OBEDS, OHMF, or airplane systems.</li>\n<li><strong>Printer:</strong> FTS only supports the Flight Deck Printer, not the Cabin Printer.</li>\n<li><strong>Wireless:</strong> WLAN Manager must enable TWLU/CWLU, and Ground Test Enable Switch must be in correct position for data loads.</li>\n</ul>\n\n<h3>Interactions with Other Systems</h3>\n<ul>\n<li><strong>Common Data Network (CDN):</strong> The NIM Avionics Gateway routes data between CDN and IDN, converting ARINC 664 to standard Ethernet format.</li>\n<li><strong>Flight Deck Printer & Forward Flight Recorder:</strong> Connected to the IDN.</li>\n<li><strong>Electronic Flight Bag (EFB):</strong> Connected to the IDN, uses maintenance applications hosted on Core Network and CCR cabinets.</li>\n<li><strong>Cabin Services Systems Controller (CSSC):</strong> Interfaces with the Core Network.</li>\n<li><strong>OBEDS:</strong> Main application for sending/receiving data between airplane and airline back office servers, starting connections from the CIS-MS FSM.</li>\n</ul>\n\n<p><strong>Memory Items:</strong> There are <strong>no memory items</strong> associated with ATA 46. This chapter covers system functions and operations, not emergency procedures.</p>",
+  "keyPoints": [
+    {
+      "title": "System Purpose & Architecture",
+      "content": "The Core Network System (CNS) manages airplane support and operations data. It consists of two physically separate Ethernet networks: the Open Data Network (ODN) for less trusted systems (e.g., passenger internet, ground servers) and the Isolated Data Network (IDN) for more trusted systems (e.g., EFB, flight deck printer, CDN). Security is achieved through physical isolation and software firewalls."
+    },
+    {
+      "title": "Core Network Cabinet Components",
+      "content": "Located in the aft EE bay. Contains 6 slots for Line Replaceable Modules (LRMs). Key modules: Network Interface Module (NIM) - the main gateway/router/switch; Controller Server Module - File Server Module (CSM-FSM) - hosts network management software; Crew Information System - Maintenance System - File Server Module (CIS-MS-FSM) - hosts maintenance applications; Ethernet Gateway Module (EGM) - connects ODN to the IDN boundary router. Vacant slots require Air Blocking Modules (ABM) for cooling."
+    },
+    {
+      "title": "Network Interface Module (NIM) - Key Functions",
+      "content": "The NIM is the central brain. It performs: 1) Network security (firewall between IDN & ODN). 2) Data distribution (routes data between CDN, IDN, and ODN). 3) Power management (contains the Power Management Module - PMM). 4) Cabinet temperature monitoring. It converts data between ARINC 664 (CDN) and standard Ethernet. It has 26 ARINC 429 inputs, 8 ARINC 429 outputs, and 32 discrete inputs/outputs."
+    },
+    {
+      "title": "Power Management Module (PMM) - Thermal Limitation",
+      "content": "The PMM is part of the NIM. It receives 115V AC and generates 12.5V DC for all cabinet modules. **Critical Memory Item:** If the internal temperature sensor reaches **85°C (185°F)**, the NIM removes power from ALL modules in the core network cabinet to prevent damage."
+    },
+    {
+      "title": "Ethernet Gateway Module (EGM) - Thermal Limitation",
+      "content": "The EGM is an Ethernet switch/router with 24 ports (18 external, 6 internal). It connects the ODN to the IDN Boundary Router. **Critical Memory Item:** If the internal temperature sensor exceeds **57.5°C (135.5°F)**, the EGM will be affected (implied shutdown or performance limitation)."
+    },
+    {
+      "title": "External System Components",
+      "content": "Terminal Wireless LAN Unit (TWLU): Provides wireless connection to the airline ground network. Crew Wireless LAN Unit (CWLU): Provides wireless connection for crew devices (e.g., wireless Maintenance Laptops). Terminal Cellular System (TCS): Provides cellular-based ground connection. Three Ethernet ports are located in the flight deck for wired connection of Maintenance Laptops (MLs)."
+    },
+    {
+      "title": "CIS-MS FSM & Maintenance Laptop (ML)",
+      "content": "The 787 does NOT have a traditional Maintenance Access Terminal (MAT). The CIS-MS FSM hosts maintenance applications. A Maintenance Laptop (ML) or Electronic Flight Bag (EFB) is used as the interface. The ML connects via the flight deck Ethernet port (IDN) or wirelessly via the CWLU (ODN). The NIM's EMPPI (EICAS Maintenance Page Plug-In) acts as the interface between the ML and CCR-hosted applications."
+    },
+    {
+      "title": "Data Storage & Management",
+      "content": "The system stores Loadable Software Airplane Parts (LSAP), manuals, reports, and airline data. Functions include loading, viewing, and removing airplane system software. Data is moved between the airplane and ground networks via TWLU, TCS, or wired Ethernet."
+    },
+    {
+      "title": "Limitations & Memory Items Summary",
+      "content": "**Memory Items:** 1) NIM/PMM: Cabinet power removed at **85°C**. 2) EGM: Operational limit exceeded at **57.5°C**. **Limitations:** No specific flight crew operational limitations are published for the CNS. The system operates autonomously. Network trust: IDN devices are 'more trusted' than ODN devices."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary system name for ATA 46 on the B787?",
+      "back": "Core Network System (part of the Crew Information System - CIS).",
+      "hint": "Think of the central nervous system for data.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two physically separate Ethernet-based networks in the Core Network System?",
+      "back": "1. Open Data Network (ODN)\n2. Isolated Data Network (IDN)",
+      "hint": "One is for less trusted devices, one is for more trusted devices.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the purpose of the physical separation between the ODN and IDN?",
+      "back": "To achieve network security by isolating less trusted systems (ODN) from more trusted systems (IDN).",
+      "hint": "Security through isolation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "Name the four main modules found in the Core Network Cabinet.",
+      "back": "1. Network Interface Module (NIM)\n2. Controller Server Module - File Server Module (CSM - FSM)\n3. Crew Information System - Maintenance System - File Server Module (CIS-MS - FSM)\n4. Ethernet Gateway Module (EGM)",
+      "hint": "NIM, CSM-FSM, CIS-MS-FSM, EGM.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the Network Interface Module (NIM)?",
+      "back": "Network security, data distribution, power management (via PMM), and cabinet temperature monitoring.",
+      "hint": "It's the main traffic cop and security guard for the network.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the Avionics Gateway within the NIM?",
+      "back": "Routes data between the Common Data Network (CDN) and the Isolated Data Network (IDN), converting data between ARINC 664 and standard Ethernet formats.",
+      "hint": "It translates between avionics and IT languages.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the IDN Boundary Router within the NIM?",
+      "back": "Routes data between the IDN and the Open Data Network (ODN) and supplies a firewall between them.",
+      "hint": "The firewall between the trusted and untrusted networks.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the EMPPI (EICAS Maintenance Page Plug-in) within the NIM?",
+      "back": "Hosts the EMPPI software and acts as the interface between the Maintenance Laptop (ML) and CCR-hosted applications (CBIC, Synoptic Pages, Maintenance Pages).",
+      "hint": "It's the bridge for the maintenance laptop to see system pages.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the power input and output of the Power Management Module (PMM) within the NIM?",
+      "back": "Input: 115V AC, single phase.\nOutput: 12.5V DC for all cabinet modules.",
+      "hint": "Converts aircraft power to cabinet power.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "At what temperature does the NIM remove power from all modules in the core network cabinet?",
+      "back": "85°C (185°F).",
+      "hint": "A critical thermal limit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the Ethernet Gateway Module (EGM)?",
+      "back": "An Ethernet switch/router that connects the Open Data Network (ODN) to the IDN Boundary Router.",
+      "hint": "It's the entry point for the ODN into the core network.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the thermal limitation for the Ethernet Gateway Module (EGM)?",
+      "back": "It is affected at more than 57.5°C (135.5°F).",
+      "hint": "Lower temperature limit than the NIM.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What provides the wireless connection for crew devices (e.g., wireless Maintenance Laptops) on the B787?",
+      "back": "Crew Wireless LAN Unit (CWLU) modules (an airline option).",
+      "hint": "Think 'Crew' for 'Crew' devices.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "What provides the wireless connection to the airline ground-based operations network?",
+      "back": "Terminal Wireless LAN Unit (TWLU) Module.",
+      "hint": "Think 'Terminal' for ground connection.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What provides a cellular-based connection to ground networks?",
+      "back": "Terminal Cellular System (TCS) Unit.",
+      "hint": "Uses cell towers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "Where are the wired Ethernet ports for connecting a Maintenance Laptop (ML) located?",
+      "back": "In the flight deck. There are 3 ports.",
+      "hint": "Pilot's office.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Controller Server Module - File Server Module (CSM - FSM)?",
+      "back": "Hosts the Network Manager, Onboard Authentication Service (OAS), Core Network Application Service (CNAS), Terminal Cellular Manager, and Core Network Software Storage.",
+      "hint": "The brains of the network management.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Crew Information System - Maintenance System - File Server Module (CIS-MS - FSM)?",
+      "back": "Hosts the File Transfer Service (FTS), Wireless LAN Manager, and Maintenance Virtual Private Network (MVPN).",
+      "hint": "Handles file transfers and VPN for maintenance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "Where is the Core Network Cabinet located on the B787?",
+      "back": "In the aft EE bay (Electronic Equipment bay).",
+      "hint": "In the back of the airplane.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc20",
+      "front": "True or False: The B787 has a traditional Maintenance Access Terminal (MAT).",
+      "back": "False. A Maintenance Laptop (ML) or Electronic Flight Bag (EFB) is used instead.",
+      "hint": "No dedicated MAT on the 787.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 46 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Core Network Cabinet Module Power Input Voltage",
+      "value": 115,
+      "condition": "AC, single phase input to Power Management Module (PMM)",
+      "unit": "V"
+    },
+    {
+      "parameter": "Core Network Cabinet Module Power Output Voltage",
+      "value": 12.5,
+      "condition": "DC output from PMM to all cabinet modules",
+      "unit": "V"
+    },
+    {
+      "parameter": "NIM Thermal Shutdown Temperature",
+      "value": 85,
+      "condition": "Internal temperature sensor triggers removal of power from all cabinet modules",
+      "unit": "°C"
+    },
+    {
+      "parameter": "NIM Height",
+      "value": 32.6,
+      "condition": "Physical dimension of the Network Interface Module",
+      "unit": "cm"
+    },
+    {
+      "parameter": "NIM Width",
+      "value": 16.8,
+      "condition": "Physical dimension of the Network Interface Module",
+      "unit": "cm"
+    },
+    {
+      "parameter": "NIM Length",
+      "value": 42,
+      "condition": "Physical dimension of the Network Interface Module",
+      "unit": "cm"
+    },
+    {
+      "parameter": "NIM Weight",
+      "value": 4.2,
+      "condition": "Mass of the Network Interface Module",
+      "unit": "kg"
+    },
+    {
+      "parameter": "NIM ARINC 429 Inputs",
+      "value": 26,
+      "condition": "Number of ARINC 429 receive channels on the NIM",
+      "unit": "channels"
+    },
+    {
+      "parameter": "NIM ARINC 429 Outputs",
+      "value": 8,
+      "condition": "Number of ARINC 429 transmit channels on the NIM",
+      "unit": "channels"
+    },
+    {
+      "parameter": "NIM Discrete Inputs",
+      "value": 32,
+      "condition": "Number of discrete input channels on the NIM",
+      "unit": "channels"
+    },
+    {
+      "parameter": "NIM Discrete Outputs",
+      "value": 32,
+      "condition": "Number of discrete output channels on the NIM",
+      "unit": "channels"
+    },
+    {
+      "parameter": "NIM External Ethernet Ports",
+      "value": 16,
+      "condition": "Number of standard Ethernet ports on the NIM front panel",
+      "unit": "ports"
+    },
+    {
+      "parameter": "NIM ARINC 664 Fiber Channels",
+      "value": 2,
+      "condition": "Number of fiber optic channels for CDN interface",
+      "unit": "channels"
+    },
+    {
+      "parameter": "NIM Internal Ethernet Switch Ports",
+      "value": 16,
+      "condition": "Ports on the internal IDN switch within the NIM",
+      "unit": "ports"
+    },
+    {
+      "parameter": "Flight Deck Ethernet Ports",
+      "value": 3,
+      "condition": "Wired Ethernet ports in the flight deck for Maintenance Laptop connection",
+      "unit": "ports"
+    },
+    {
+      "parameter": "Core Network Cabinet Slots",
+      "value": 6,
+      "condition": "Total number of module slots in the core network cabinet",
+      "unit": "slots"
+    }
+  ]
+}

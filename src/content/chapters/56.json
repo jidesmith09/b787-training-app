@@ -1,0 +1,576 @@
+{
+  "ata": "56",
+  "title": "Windows",
+  "pages": 52,
+  "category": "Structures",
+  "summary": "<h3>B787 ATA 56 – Windows: Training Summary</h3>\n<p>This summary covers the key aspects of the B787 window systems, including flight deck windows, passenger compartment Electrically Dimmable Windows (EDW), and Passenger Entry Door (PED) windows. The information is organized by system overview, components, operation, specifications, limitations, and interactions.</p>\n\n<h3>System Overview</h3>\n<p>The B787 window system provides visibility for crew and passengers while incorporating advanced electrochromic technology for passenger comfort. Flight deck windows are fixed, laminated structures with anti-ice and anti-fog capabilities. Passenger and door windows utilize EDW technology to replace traditional mechanical shades, offering variable light control.</p>\n\n<h3>Components</h3>\n<ul>\n<li><strong>Flight Deck Windows:</strong> No. 1 (forward) and No. 2 (side) windows on left and right. Constructed with laminated stretched acrylic plies and a strengthened glass faceply. Include temperature sensors, anti-ice/defog coatings, and Window Heat Protection Units (WHPU).</li>\n<li><strong>Passenger Compartment EDW:</strong> Consists of a structural plastic outer pane (3 acrylic layers), an electrochromic middle pane (two glass layers with polymer gel), and a plastic inner pane. Retention clips (12 per window) secure the assembly.</li>\n<li><strong>PED EDW:</strong> Similar construction to passenger EDW but with a foam mount assembly and 10 window clips. Includes a dedicated switch/controller above the door window.</li>\n<li><strong>Control Components:</strong> Window Heat Control Panel (P5), EDW Switch/Controller (passenger and door), Cabin Attendants Panel (CAP), Cabin Services System Controller (CSSC), Cabin Zone Unit (CZU), and Remote Power Distribution Unit (RPDU).</li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n<li><strong>Flight Deck Window Heat:</strong> Controlled via switches on the P5 panel. Temperature sensors regulate anti-ice (forward windows) and defog (all flight deck windows) heating automatically.</li>\n<li><strong>Passenger EDW:</strong> Controlled locally by passengers using the switch/controller below the window (5 light levels). Flight attendants can override via the CAP, setting a range or locking windows in a specific state. An automatic function (customer option) makes windows transparent during descent.</li>\n<li><strong>PED EDW:</strong> Controlled only by the local switch/controller above the window. Two states: clear or dark. Not connected to the cabin services system (CAP/CSSC).</li>\n<li><strong>Override Operation:</strong> If one side of the EDW switch fails, push and hold the functioning side for 10 seconds to achieve the opposite effect.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Flight Deck Windows:</strong> Four windows total (2L, 1L, 1R, 2R). Bolted and sealed; cannot be opened. External glass has hydrophobic coating. Forward windows have anti-ice and backup defog coatings; side windows have defog coating only.</li>\n<li><strong>Passenger EDW:</strong> 92 windows on 787-8, 112 on 787-9. 65% larger than conventional windows. Five light levels. Visible Light Transmittance (VLT): 45% transparent, 0.01% fully darkened. Darkening time: less than 60 seconds. Design life: 70,000 cycles. Maximum voltage: 1.2 V. Power failure defaults to transparent.</li>\n<li><strong>PED EDW:</strong> Two states only (clear/dark). Darkening time: less than 60 seconds. Design life: 70,000 cycles. Maximum voltage: 1.2 V. No vent hole. Power failure defaults to transparent.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Handling:</strong> Windows are easy to scratch; treat with care. Do not pull or lift by the wire bundle.</li>\n<li><strong>Electrical Safety:</strong> Always remove power from the window heat system before removing a flight deck window to prevent electrical shock.</li>\n<li><strong>PED Window Control:</strong> Can only be dimmed by the local switch/controller; not from the CAP.</li>\n<li><strong>Passenger EDW:</strong> Passengers cannot override the range set by the crew via the CAP.</li>\n<li><strong>Fire Visibility:</strong> Even in fully darkened state (0.01% VLT), an external fire is easily recognizable.</li>\n<li><strong>Door Window Removal:</strong> Disarm the door and set the EPAS safety switch to <strong>safe</strong> before removal.</li>\n<li><strong>Installation:</strong> All three panes (passenger and door windows) must be removed and installed from inside the airplane.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>Power Failure:</strong> All EDWs (passenger and door) default to transparent state.</li>\n<li><strong>EDW Failure in Flight:</strong> Flight attendants can apply a tinted film over the plastic inner pane.</li>\n<li><strong>CAP Priority:</strong> Cabin crew can override passenger controls, setting a dimming range or locking windows.</li>\n<li><strong>Window Heat System:</strong> WHPU connects to heaters and sensors via wire bundles. Temperature sensors provide feedback for automatic control.</li>\n<li><strong>Crew Escape:</strong> Flight deck windows do not open; crew escape is through the overhead door.</li>\n</ul>\n\n<p><strong>Memory Items:</strong> No specific memory items are listed for ATA 56. However, key operational notes include: power failure = windows transparent; external fire visible even when dark; EDW failure in flight = apply tinted film; door window removal requires EPAS safety switch in safe position.</p>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the two types of flight deck windows on the B787?",
+      "back": "No. 1 Windows (Forward) and No. 2 Windows (Side).",
+      "hint": "There is one left and one right of each type.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two main functions of the No. 1 (Forward) flight deck windows?",
+      "back": "Anti-ice and anti-fog (backup).",
+      "hint": "The No. 2 windows only have one of these functions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the primary function of the No. 2 (Side) flight deck windows?",
+      "back": "Anti-fog only.",
+      "hint": "They do not have an anti-ice function.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the name of the passenger compartment window system on the B787?",
+      "back": "Electrically Dimmable Windows (EDW).",
+      "hint": "It replaces mechanical shades.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "How many light levels can the passenger EDW be set to?",
+      "back": "Five different lighting levels (transparent to opaque with 3 intermediate).",
+      "hint": "It is not just on/off.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "How many states does the Passenger Entry Door (PED) EDW have?",
+      "back": "Two states: darkened and transparent.",
+      "hint": "It is simpler than the passenger cabin windows.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "Where is the control panel for the flight deck window heat located?",
+      "back": "On the Window Heat Control Panel (P5).",
+      "hint": "It is in the overhead panel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What happens to the passenger EDW in the event of a power failure?",
+      "back": "The windows become transparent.",
+      "hint": "This is a safety feature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the maximum voltage applied to the passenger EDW?",
+      "back": "1.2 V.",
+      "hint": "It is a very low voltage for safety.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the design life of the passenger EDW in terms of cycles?",
+      "back": "70,000 opaque/transparent cycles.",
+      "hint": "This is a high number for a passenger aircraft.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the external coating on the flight deck windows for rain protection?",
+      "back": "Hydrophobic coating.",
+      "hint": "It repels water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the visible light transmittance (VLT) of the passenger EDW in the fully darkened state?",
+      "back": "0.01% VLT.",
+      "hint": "It is almost completely opaque.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the visible light transmittance (VLT) of the passenger EDW in the transparent state?",
+      "back": "45% VLT.",
+      "hint": "It is not completely clear.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "How long does it take for the passenger EDW to fully darken?",
+      "back": "Less than 60 seconds.",
+      "hint": "It is not instantaneous.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "How many passenger windows are there on the B787-8 and B787-9?",
+      "back": "92 windows on the 787-8, 112 windows on the 787-9.",
+      "hint": "The 787-9 is longer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What component on the flight deck window frame is called the 'Aerosmoother'?",
+      "back": "A component on the No. 1 window frame.",
+      "hint": "It is related to aerodynamics.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "Can flight deck windows be opened on the B787?",
+      "back": "No, they are bolted and sealed into position.",
+      "hint": "Crew escape is through the overhead door.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the primary control interface for flight attendants to manage passenger EDWs?",
+      "back": "The Cabin Attendants Panel (CAP).",
+      "hint": "It is a centralized panel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the priority of control between the CAP and the passenger switch/controller for the EDW?",
+      "back": "The CAP has priority over the passenger switch/controller.",
+      "hint": "Crew can override passenger settings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What must be done before removing a flight deck window to prevent electrical shock?",
+      "back": "Remove power from the window heat system.",
+      "hint": "This is a critical safety step.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multichoice",
+      "question": "What is the primary function of the No. 1 (forward) flight deck windows?",
+      "options": [
+        "Anti-fog only",
+        "Anti-ice and anti-fog (backup)",
+        "Anti-ice only",
+        "Provide a 180-degree view"
+      ],
+      "correctAnswer": "Anti-ice and anti-fog (backup)",
+      "explanation": "The No. 1 windows have an anti-ice coating on the glass faceply interior and a backup defog coating on the outer acrylic ply interior.",
+      "difficulty": "easy",
+      "realWorldExample": "During flight in icing conditions, the No. 1 window heat system activates to prevent ice buildup on the forward windshield."
+    },
+    {
+      "id": 2,
+      "type": "multichoice",
+      "question": "How many electrically dimmable light levels are available for passenger compartment windows?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "5",
+      "explanation": "Passenger EDWs have five different lighting levels, from transparent to fully darkened, with three intermediate settings.",
+      "difficulty": "easy",
+      "realWorldExample": "A passenger can select from five brightness levels using the switch below the window to adjust cabin lighting comfort."
+    },
+    {
+      "id": 3,
+      "type": "multichoice",
+      "question": "What happens to passenger Electrically Dimmable Windows (EDWs) during a power failure?",
+      "options": [
+        "They remain in their last state",
+        "They become fully darkened",
+        "They become transparent",
+        "They default to the middle setting"
+      ],
+      "correctAnswer": "They become transparent",
+      "explanation": "In the event of a power failure, EDWs default to the transparent state to ensure visibility and safety.",
+      "difficulty": "easy",
+      "realWorldExample": "If the aircraft loses electrical power, passengers will see the window become clear, allowing natural light and external visibility."
+    },
+    {
+      "id": 4,
+      "type": "multichoice",
+      "question": "Which component controls the window heat for flight deck windows?",
+      "options": [
+        "Cabin Attendants Panel (CAP)",
+        "Window Heat Control Panel (P5)",
+        "Cabin Zone Unit (CZU)",
+        "Remote Power Distribution Unit (RPDU)"
+      ],
+      "correctAnswer": "Window Heat Control Panel (P5)",
+      "explanation": "The Window Heat Control Panel on the P5 overhead panel contains switches to control flight deck window heat.",
+      "difficulty": "easy",
+      "realWorldExample": "The pilot selects the window heat switch on the P5 panel to activate anti-ice for the No. 1 windows during flight."
+    },
+    {
+      "id": 5,
+      "type": "multichoice",
+      "question": "How many flight deck windows are installed on the B787?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "4",
+      "explanation": "There are four flight deck windows: No. 1 Left, No. 2 Left, No. 1 Right, and No. 2 Right.",
+      "difficulty": "easy",
+      "realWorldExample": "The flight deck has two forward windows (No. 1) and two side windows (No. 2) for a 180-degree view."
+    },
+    {
+      "id": 6,
+      "type": "multichoice",
+      "question": "What is the maximum voltage applied to the passenger Electrically Dimmable Window (EDW)?",
+      "options": [
+        "1.2 V",
+        "5 V",
+        "28 V",
+        "115 V"
+      ],
+      "correctAnswer": "1.2 V",
+      "explanation": "The maximum voltage to the EDW is 1.2 V, ensuring safety for passengers and crew.",
+      "difficulty": "medium",
+      "realWorldExample": "The low voltage prevents electrical shock risk when passengers touch the window controls or the window itself."
+    },
+    {
+      "id": 7,
+      "type": "multichoice",
+      "question": "How many Passenger Entry Door (PED) Electrically Dimmable Window (EDW) states are available?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "Continuous"
+      ],
+      "correctAnswer": "2",
+      "explanation": "PED EDWs have only two states: darkened and transparent.",
+      "difficulty": "easy",
+      "realWorldExample": "The crew can set the door window to transparent for takeoff and landing, or darkened for passenger comfort during cruise."
+    },
+    {
+      "id": 8,
+      "type": "multichoice",
+      "question": "What is the design life of a passenger Electrically Dimmable Window (EDW) in terms of cycles?",
+      "options": [
+        "10,000 cycles",
+        "50,000 cycles",
+        "70,000 cycles",
+        "100,000 cycles"
+      ],
+      "correctAnswer": "70,000 cycles",
+      "explanation": "The EDW is designed for 70,000 opaque/transparent cycles.",
+      "difficulty": "medium",
+      "realWorldExample": "Over the aircraft's life, the EDW can be dimmed and cleared tens of thousands of times without failure."
+    },
+    {
+      "id": 9,
+      "type": "multichoice",
+      "question": "What coating is applied to the external glass surface of flight deck windows?",
+      "options": [
+        "Anti-ice coating",
+        "Defog coating",
+        "Hydrophobic coating",
+        "UV protection coating"
+      ],
+      "correctAnswer": "Hydrophobic coating",
+      "explanation": "The external glass surface has a hydrophobic coating for rain protection.",
+      "difficulty": "medium",
+      "realWorldExample": "During heavy rain, water beads up and rolls off the windshield, improving pilot visibility."
+    },
+    {
+      "id": 10,
+      "type": "multichoice",
+      "question": "Which component has priority control over passenger EDWs?",
+      "options": [
+        "Passenger switch/controller",
+        "Cabin Attendants Panel (CAP)",
+        "Cabin Zone Unit (CZU)",
+        "Remote Power Distribution Unit (RPDU)"
+      ],
+      "correctAnswer": "Cabin Attendants Panel (CAP)",
+      "explanation": "The CAP has priority over the passenger switch/controller, allowing crew to set a range or lock windows.",
+      "difficulty": "medium",
+      "realWorldExample": "A flight attendant can lock all windows in a section to the darkest setting during a movie presentation."
+    },
+    {
+      "id": 11,
+      "type": "multichoice",
+      "question": "What is the darkening time for a passenger EDW to go from transparent to fully darkened?",
+      "options": [
+        "Less than 30 seconds",
+        "Less than 60 seconds",
+        "Less than 90 seconds",
+        "Less than 120 seconds"
+      ],
+      "correctAnswer": "Less than 60 seconds",
+      "explanation": "The EDW darkens in less than 60 seconds to the fully darkened state.",
+      "difficulty": "medium",
+      "realWorldExample": "When a passenger selects the darkest setting, the window gradually dims over about a minute."
+    },
+    {
+      "id": 12,
+      "type": "multichoice",
+      "question": "How many temperature sensors are installed on each forward (No. 1) flight deck window for anti-ice heating control?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "Each forward window has two temperature sensors for anti-ice heating control: one primary and one backup.",
+      "difficulty": "medium",
+      "realWorldExample": "If the primary sensor fails, the backup sensor ensures continued anti-ice protection."
+    },
+    {
+      "id": 13,
+      "type": "multichoice",
+      "question": "What is the Visible Light Transmittance (VLT) of a passenger EDW in the fully darkened state?",
+      "options": [
+        "45%",
+        "0.01%",
+        "1%",
+        "10%"
+      ],
+      "correctAnswer": "0.01%",
+      "explanation": "In the fully darkened state, VLT is 0.01%, making the window nearly opaque.",
+      "difficulty": "hard",
+      "realWorldExample": "Even at the darkest setting, an external fire can still be recognized through the window for safety."
+    },
+    {
+      "id": 14,
+      "type": "multichoice",
+      "question": "What must be done before removing a flight deck window?",
+      "options": [
+        "Disconnect the wire bundle",
+        "Remove power from the window heat system",
+        "Remove the hydrophobic coating",
+        "Drain the hydraulic system"
+      ],
+      "correctAnswer": "Remove power from the window heat system",
+      "explanation": "Power must be removed to prevent electrical shock when handling the window.",
+      "difficulty": "hard",
+      "realWorldExample": "A maintenance technician ensures the window heat system is de-energized before unbolting a windshield."
+    },
+    {
+      "id": 15,
+      "type": "multichoice",
+      "question": "How many passenger windows are on the B787-8?",
+      "options": [
+        "92",
+        "112",
+        "100",
+        "80"
+      ],
+      "correctAnswer": "92",
+      "explanation": "The B787-8 has 92 passenger windows.",
+      "difficulty": "hard",
+      "realWorldExample": "A B787-8 configuration includes 92 EDWs along the passenger cabin."
+    },
+    {
+      "id": 16,
+      "type": "multichoice",
+      "question": "What is the function of the Aerosmoother on the No. 1 window frame?",
+      "options": [
+        "Heats the window",
+        "Reduces aerodynamic drag",
+        "Provides structural support",
+        "Controls dimming"
+      ],
+      "correctAnswer": "Reduces aerodynamic drag",
+      "explanation": "The Aerosmoother is a component on the No. 1 window frame that reduces drag.",
+      "difficulty": "hard",
+      "realWorldExample": "The Aerosmoother helps streamline airflow over the windshield, improving fuel efficiency."
+    },
+    {
+      "id": 17,
+      "type": "multichoice",
+      "question": "What is the fail-safe pane in the passenger window assembly?",
+      "options": [
+        "The EDW middle pane",
+        "The structural plastic outer pane (inner layer)",
+        "The plastic inner pane",
+        "The glass faceply"
+      ],
+      "correctAnswer": "The structural plastic outer pane (inner layer)",
+      "explanation": "The inner layer of the structural plastic outer pane is the fail-safe pane.",
+      "difficulty": "hard",
+      "realWorldExample": "If the outer layer is damaged, the inner fail-safe layer maintains cabin pressure integrity."
+    },
+    {
+      "id": 18,
+      "type": "multichoice",
+      "question": "Which system processes commands from the Cabin Attendants Panel (CAP) for EDW control?",
+      "options": [
+        "Window Heat Protection Unit (WHPU)",
+        "Cabin Services System Controller (CSSC)",
+        "Remote Power Distribution Unit (RPDU)",
+        "Window Heat Control Function (WHCF)"
+      ],
+      "correctAnswer": "Cabin Services System Controller (CSSC)",
+      "explanation": "The CSSC is the main controller that processes commands from the CAP.",
+      "difficulty": "hard",
+      "realWorldExample": "When a flight attendant selects a window state on the CAP, the CSSC sends the command to the respective EDW."
+    },
+    {
+      "id": 19,
+      "type": "truefalse",
+      "question": "Flight deck windows can be opened for ventilation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Flight deck windows are bolted and sealed into position and cannot be opened.",
+      "difficulty": "easy",
+      "realWorldExample": "Crew escape is accomplished through the flight deck overhead door, not through windows."
+    },
+    {
+      "id": 20,
+      "type": "truefalse",
+      "question": "Passenger Entry Door (PED) EDWs can be dimmed from the Cabin Attendants Panel (CAP).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "PED EDWs can only be dimmed by the switch/controller above the window, not from the CAP.",
+      "difficulty": "medium",
+      "realWorldExample": "A flight attendant must use the local switch above the door to darken the door window."
+    },
+    {
+      "id": 21,
+      "type": "truefalse",
+      "question": "The No. 2 (side) flight deck windows have an anti-ice coating.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "No. 2 windows have a defog coating only, not anti-ice.",
+      "difficulty": "medium",
+      "realWorldExample": "Side windows are only heated to prevent fogging, not ice buildup."
+    },
+    {
+      "id": 22,
+      "type": "truefalse",
+      "question": "Passenger EDWs are 65% larger than conventional airplane windows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The B787 passenger windows are 65% larger than those on conventional airplanes.",
+      "difficulty": "easy",
+      "realWorldExample": "Passengers enjoy a larger view due to the increased window size."
+    },
+    {
+      "id": 23,
+      "type": "fillblank",
+      "question": "The passenger EDW consists of two layers of thin glass with an ________ polymer gel.",
+      "options": [],
+      "correctAnswer": "electrochromic",
+      "explanation": "The EDW uses an electrochromic polymer gel that changes light transmission when voltage is applied.",
+      "difficulty": "medium",
+      "realWorldExample": "The electrochromic gel darkens when a small voltage is applied, dimming the window."
+    },
+    {
+      "id": 24,
+      "type": "fillblank",
+      "question": "The structural plastic outer pane of the passenger window is treated with ________ for hardness and UV protection.",
+      "options": [],
+      "correctAnswer": "polysiloxane",
+      "explanation": "Polysiloxane coating provides hardness and UV protection to the outer pane.",
+      "difficulty": "hard",
+      "realWorldExample": "The polysiloxane coating helps prevent scratches and UV degradation over the aircraft's life."
+    },
+    {
+      "id": 25,
+      "type": "fillblank",
+      "question": "The ________ on the No. 1 window frame reduces aerodynamic drag.",
+      "options": [],
+      "correctAnswer": "Aerosmoother",
+      "explanation": "The Aerosmoother is a component that streamlines airflow over the windshield.",
+      "difficulty": "hard",
+      "realWorldExample": "The Aerosmoother improves fuel efficiency by reducing drag around the forward windows."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 56 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Passenger EDW darken time",
+      "value": 60,
+      "condition": "From transparent to fully opaque",
+      "unit": "seconds"
+    },
+    {
+      "parameter": "Passenger EDW design life",
+      "value": 70000,
+      "condition": "Opaque/transparent cycles",
+      "unit": "cycles"
+    },
+    {
+      "parameter": "Maximum voltage to passenger EDW",
+      "value": 1.2,
+      "condition": "During normal operation",
+      "unit": "V"
+    },
+    {
+      "parameter": "Passenger EDW light levels",
+      "value": 5,
+      "condition": "Transparent to opaque with 3 intermediate settings",
+      "unit": "settings"
+    },
+    {
+      "parameter": "Flight deck window count",
+      "value": 4,
+      "condition": "Total (2L, 1L, 1R, 2R)",
+      "unit": "windows"
+    },
+    {
+      "parameter": "Passenger EDW size increase",
+      "value": 65,
+      "condition": "Compared to conventional airplane windows",
+      "unit": "%"
+    },
+    {
+      "parameter": "Passenger window count",
+      "value": 92,
+      "condition": "Total passenger compartment windows",
+      "unit": "windows"
+    },
+    {
+      "parameter": "Retention clips per passenger window",
+      "value": 12,
+      "condition": "Securing structural outer pane and EDW",
+      "unit": "clips"
+    },
+    {
+      "parameter": "Temperature sensors per forward window (anti-ice)",
+      "value": 2,
+      "condition": "One primary, one backup",
+      "unit": "sensors"
+    },
+    {
+      "parameter": "PED EDW light levels",
+      "value": 2,
+      "condition": "Darkened and transparent only",
+      "unit": "settings"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "ata": "G78",
+  "title": "GEnx Engine - Exhaust",
+  "pages": 97,
+  "category": "Powerplant",
+  "summary": "Based on the provided B787 ATA 78 (GEnx) training document, here is the training summary for ATA G78 (GEnx Engine - Exhaust).\n\n---\n\n<h3>System Overview</h3>\n<p>\nThe GEnx Engine Exhaust System on the B787 is divided into two primary subsystems: the Turbine Exhaust System and the Thrust Reverser (T/R) System. The Turbine Exhaust System directs core engine gases overboard, while the Thrust Reverser System redirects fan air forward to provide deceleration on the ground. The T/R system is a hydraulically actuated, translating sleeve design that uses blocker doors and cascade segments to reverse thrust.\n</p>\n\n<h3>Components</h3>\n<ul>\n    <li><strong>Turbine Exhaust System (78-10):</strong> Primary Nozzle, Forward Center Body, Aft Center Body, Center Vent Tube Extension.</li>\n    <li><strong>Thrust Reverser Assembly (78-31):</strong>\n        <ul>\n            <li><strong>Fixed Structure:</strong> Torque box, Hinge beam, Latch beam, Inner fixed structure, Upper/Lower bifurcation.</li>\n            <li><strong>Translating Structure:</strong> Left and right translating sleeves (C-ducts), Blocker doors (12 total), Drag links, Cascade segments (16 total).</li>\n            <li><strong>Actuation:</strong> Hydraulic Control Unit (HCU), 4 Hydraulic Actuators, Sync Shaft, Feedback Unit, Manual Drive Unit (MDU).</li>\n            <li><strong>Latching:</strong> V-Blade latch, Bifurcation Latch System (BLS), Tension latches (4), Sleeve latches, Bumper latches.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n    <li><strong>Normal (Stowed):</strong> The translating sleeves are in the forward position. Fan air flows through the bypass duct and exits aft through the fan duct nozzle.</li>\n    <li><strong>Deployed:</strong> Hydraulic actuators move the translating sleeves aft. Drag links pull the blocker doors into the bypass duct, blocking the fan airflow. The air is then redirected forward through the cascade segments to produce reverse thrust.</li>\n    <li><strong>Maintenance Opening:</strong> The T/R halves can be opened using the PDOS hydraulic system or a hand pump. A strict latch opening sequence must be followed to prevent structural damage.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n    <li><strong>Center Body Material:</strong> Titanium. Total weight: 106 lb (48 kg).</li>\n    <li><strong>T/R Half Weight:</strong> Left: 1600 lb (726 kg); Right: 1550 lb (703 kg).</li>\n    <li><strong>Cascade Material:</strong> Composite graphite-epoxy.</li>\n    <li><strong>Blocker Door Material:</strong> Epoxy-graphite composite.</li>\n    <li><strong>Hydraulic Pressure:</strong> 5000 psi for T/R operation.</li>\n    <li><strong>Latch Closing Force:</strong> 55 lb (25 kg) for aft cowl tension latches.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n    <li><strong>Thrust Reverser Usage:</strong> The T/R system is used <strong>only on the ground</strong> to slow the airplane after landing.</li>\n    <li><strong>Ground Support Equipment (GSE):</strong> You <strong>must</strong> use GSE to remove the forward center body and to handle the T/R halves due to their weight.</li>\n    <li><strong>Cascade Installation:</strong> Each cascade segment has a specific location. They <strong>must</strong> be installed in the correct position to prevent engine damage.</li>\n    <li><strong>Latch Sequence:</strong> An improper latch open/close sequence can result in damage to the T/R structure. Always refer to the AMM.</li>\n    <li><strong>Track Slider:</strong> When a track slider is missing, the sleeve outer wall is not held in position and could be damaged by airflow.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n    <li><strong>Hydraulic System:</strong> The T/R system is powered by the 5000 psi hydraulic system via the HCU.</li>\n    <li><strong>Electrical System:</strong> The T/R control system receives electrical signals from the FADEC and the T/R control switches in the flight deck.</li>\n    <li><strong>FADEC:</strong> The FADEC controls the T/R deployment and stowage sequence, monitoring actuator position and system health.</li>\n    <li><strong>Airframe:</strong> The T/R system is structurally integrated with the engine fan case and the pylon. Reverse thrust airflow is directed away from the fuselage and engine inlets.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the two main sub-systems of the ATA 78 Exhaust system on the GEnx engine?",
+      "back": "The Turbine Exhaust System (78-10) and the Thrust Reverser System (78-31).",
+      "hint": "Think of the core exhaust and the fan air reverser.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the function of the Turbine Exhaust System?",
+      "back": "It provides an exit duct for turbine exhaust gases and contains/directs the exhaust gas flow during normal (stowed) operation.",
+      "hint": "It's the 'tailpipe' for the core engine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "Name the four main components of the Turbine Exhaust System (78-10).",
+      "back": "Primary Nozzle, Forward Center Body, Aft Center Body, and Center Vent Tube Extension.",
+      "hint": "One makes the outer contour, two make the inner contour, and one vents air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of the Center Vent Tube Extension?",
+      "back": "It sends the oil sump vent air overboard.",
+      "hint": "It's a plumbing component for bearing compartment ventilation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What material are the Forward and Aft Center Bodies made of, and what is their total weight?",
+      "back": "Titanium. Total weight is 106 lb (48 kg).",
+      "hint": "A strong, lightweight metal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "How many bolts attach the Forward Center Body to the turbine rear frame?",
+      "back": "28 bolts.",
+      "hint": "A specific number for a critical structural attachment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the primary function of the Thrust Reverser System?",
+      "back": "To reverse the direction of fan air exhaust to produce reverse thrust, used only on the ground to slow the airplane after landing.",
+      "hint": "It redirects the bypass air, not the core exhaust.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the two main structural halves of the Thrust Reverser called, and what is the approximate weight of each?",
+      "back": "C-ducts (or T/R halves). Left half: 1600 lb (726 kg); Right half: 1550 lb (703 kg).",
+      "hint": "They are heavy and require special GSE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What are the three main components that move or change position to redirect fan air during thrust reverser deployment?",
+      "back": "Translating Sleeves, Blocker Doors, and Cascade Segments.",
+      "hint": "One moves aft, one blocks the duct, and one turns the air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "Describe the sequence of events during Thrust Reverser deployment.",
+      "back": "1. Translating sleeves move aft. 2. Drag links pull the blocker doors into the bypass duct. 3. Blocked fan air is forced forward through the cascade segments.",
+      "hint": "Sleeves move, doors block, cascades redirect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How many cascade segments are there per T/R half?",
+      "back": "8 per half (16 total).",
+      "hint": "A specific quantity for the airflow turning vanes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What material are the cascade segments made of?",
+      "back": "Composite graphite-epoxy.",
+      "hint": "A lightweight, strong composite material.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What component connects the translating sleeve to the blocker door and pulls it into position?",
+      "back": "The Blocker Door Drag Link.",
+      "hint": "A mechanical linkage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "How many hydraulic actuators operate the translating sleeves, and how is their movement synchronized?",
+      "back": "4 total (2 per T/R half). Synchronized by a flex-shaft running over the top between the two T/R halves.",
+      "hint": "Ensures even and symmetrical movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the hydraulic system pressure used for Thrust Reverser operation?",
+      "back": "5000 psi.",
+      "hint": "A high-pressure system specific to the 787.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the Test Enable Switch (TES) and Manual Drive Unit (MDU)?",
+      "back": "They allow maintenance personnel to operate the T/R when the engine is not operating.",
+      "hint": "Used for ground testing and maintenance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the purpose of the Inhibit Pins located inside the 6:00 position panel?",
+      "back": "To stop sleeve movement during maintenance or when the T/R is locked out for dispatch.",
+      "hint": "A safety lockout device.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is a critical limitation regarding the use of the Thrust Reverser?",
+      "back": "The T/R system is used ONLY on the ground to slow the airplane after landing.",
+      "hint": "It is not certified for in-flight use.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc19",
+      "front": "What special equipment is required to remove the Forward Center Body?",
+      "back": "Ground service equipment (GSE) must be used.",
+      "hint": "It is a specific maintenance requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the closing force required for the aft cowl tension latches?",
+      "back": "55 lb (25 kg).",
+      "hint": "A specific force value for proper latching.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G78 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Thrust Reverser Deployment",
+      "value": "Ground Only",
+      "condition": "Operational Limitation",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Center Body Total Weight",
+      "value": 106,
+      "condition": "Forward and Aft Center Body Combined",
+      "unit": "lb"
+    },
+    {
+      "parameter": "Center Body Total Weight",
+      "value": 48,
+      "condition": "Forward and Aft Center Body Combined",
+      "unit": "kg"
+    },
+    {
+      "parameter": "Forward Center Body Attachment Bolts",
+      "value": 28,
+      "condition": "Attaches to Turbine Rear Frame",
+      "unit": "bolts"
+    },
+    {
+      "parameter": "Aft Center Body Attachment Bolts",
+      "value": 18,
+      "condition": "Attaches to Forward Center Body Flange",
+      "unit": "bolts"
+    },
+    {
+      "parameter": "T/R Half Weight (Left)",
+      "value": 1600,
+      "condition": "Requires Special GSE for Handling",
+      "unit": "lb"
+    },
+    {
+      "parameter": "T/R Half Weight (Right)",
+      "value": 1550,
+      "condition": "Requires Special GSE for Handling",
+      "unit": "lb"
+    },
+    {
+      "parameter": "T/R Half Weight (Left)",
+      "value": 726,
+      "condition": "Requires Special GSE for Handling",
+      "unit": "kg"
+    },
+    {
+      "parameter": "T/R Half Weight (Right)",
+      "value": 703,
+      "condition": "Requires Special GSE for Handling",
+      "unit": "kg"
+    },
+    {
+      "parameter": "Cascade Segments per T/R Half",
+      "value": 8,
+      "condition": "Total 16 per Engine",
+      "unit": "segments"
+    },
+    {
+      "parameter": "Blocker Doors Total",
+      "value": 12,
+      "condition": "Per Engine",
+      "unit": "doors"
+    },
+    {
+      "parameter": "T/R Hydraulic Actuators",
+      "value": 2,
+      "condition": "Per T/R Half (4 Total per Engine)",
+      "unit": "actuators"
+    },
+    {
+      "parameter": "Aft Cowl Tension Latch Closing Force",
+      "value": 55,
+      "condition": "Maximum Required Force",
+      "unit": "lb"
+    },
+    {
+      "parameter": "Aft Cowl Tension Latch Closing Force",
+      "value": 25,
+      "condition": "Maximum Required Force",
+      "unit": "kg"
+    }
+  ]
+}

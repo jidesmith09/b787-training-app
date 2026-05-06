@@ -1,0 +1,359 @@
+{
+  "ata": "G80",
+  "title": "GEnx Engine - Starting",
+  "pages": 18,
+  "category": "Powerplant",
+  "summary": "<h3>B787 ATA G80 (GEnx) Engine Starting System – Training Summary</h3>\n<p>This summary covers the GEnx engine starting system on the Boeing 787, focusing on the autostart architecture, key components, operational sequence, specifications, and critical limitations. The system is fully automatic with no manual start mode.</p>\n\n<h3>System Overview</h3>\n<p>The engine start system uses the Variable Frequency Starter Generators (VFSGs) to rotate the N2 rotor via the Accessory Gearbox (ASG). The start sequence is controlled by the Electronic Engine Control (EEC) and powered through the Common Motor Start Controllers (CMSCs). The system supports ground autostart, in-flight starter-assisted start (X-START), and windmill start.</p>\n\n<h3>Components</h3>\n<ul>\n<li><strong>Start Switch (P5 panel):</strong> Sends start initiation command via the Common Data Network (CDN).</li>\n<li><strong>Fuel Control Switch (P10 panel):</strong> Positions RUN and CUTOFF; commands fuel flow and ignition.</li>\n<li><strong>Bus Power Control Unit (BPCU):</strong> Receives start signals and configures CMSCs.</li>\n<li><strong>Common Motor Start Controllers (CMSC):</strong> Located on P700/800 rack; convert 270V DC to 235V AC for VFSGs.</li>\n<li><strong>Variable Frequency Starter Generators (VFSG):</strong> Two per engine; act as motors during start, generators after cutout.</li>\n<li><strong>Electronic Engine Control (EEC):</strong> Controls torque commands, fuel scheduling, ignition, and protective shutdown.</li>\n<li><strong>Autotransformer Rectifier Units (ATRU):</strong> Convert 235V AC (APU) or 115V AC (external) to 270V DC for CMSCs.</li>\n<li><strong>Fuel Metering Unit (FMU):</strong> Controls fuel flow via Fuel Metering Valve (FMV), commanded by EEC.</li>\n<li><strong>Ignition Exciters (2):</strong> Provide ignition; EEC alternates igniters every 2 starts.</li>\n</ul>\n\n<h3>Operation – Ground Autostart Sequence</h3>\n<ol>\n<li>Set start switch to <strong>START</strong>.</li>\n<li>Set fuel control switch to <strong>RUN</strong>.</li>\n<li>EEC commands torque to CMSC; CMSC powers VFSG with 235V AC.</li>\n<li>VFSG rotates N2 via ASG.</li>\n<li>At <strong>15% N2</strong>, EEC energizes one igniter.</li>\n<li>At fuel-on N2 speed, EEC opens FMV; fuel flow begins.</li>\n<li>Igniter de-energizes at <strong>50% N2</strong>.</li>\n<li>VFSG cutout (starter torque removal) at <strong>65% N2</strong>; start switch returns to NORM.</li>\n<li>Engine stabilizes at approximately <strong>66% N2</strong>.</li>\n</ol>\n\n<h3>Power Sources & Specifications</h3>\n<ul>\n<li><strong>Preferred power:</strong> Two APU Starter Generators (ASGs) supplying 235V AC.</li>\n<li><strong>Alternate power:</strong> 115V AC External Power (EP).</li>\n<li><strong>Minimum EP configuration:</strong> 3 receptacles (90 KVA each) preferred; 2 forward receptacles cause significant load shedding.</li>\n<li><strong>1 EP source:</strong> Will not support engine start.</li>\n<li><strong>VFSG torque limit:</strong> 100% torque for 3 minutes; then 50% torque for 30 minutes.</li>\n<li><strong>Warm-up time:</strong> Minimum 2 minutes at or near idle before high thrust.</li>\n<li><strong>Cool-down time:</strong> Minimum 3 minutes at or near idle before shutdown.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>No manual start mode:</strong> System is autostart only.</li>\n<li><strong>Single VFSG start:</strong> Acceptable but extends start time.</li>\n<li><strong>External power start:</strong> Right engine first recommended when using 3 EP sources; left engine first reconfigures as 2 forward sources.</li>\n<li><strong>Load shedding with 2 forward EP:</strong> All non-essential loads shed, including right CCR cabinet; instrument buses powered by main battery.</li>\n<li><strong>Wet motoring:</strong> Requires opening ignition circuit breakers to prevent ignition.</li>\n<li><strong>In-flight start:</strong> If N2 below 20%, starter-assisted start (X-START) required; windmill start requires N2 above 20%.</li>\n</ul>\n\n<h3>Indications (EICAS)</h3>\n<ul>\n<li><strong>Before start:</strong> All engine indications blank except oil quantity.</li>\n<li><strong>At start initiation:</strong> N1, EGT, N2, Fuel Flow, Oil Pressure, Oil Temperature, Engine Vibration appear.</li>\n<li><strong>AUTOSTART:</strong> Displayed above N2 during start sequence.</li>\n<li><strong>RUNNING:</strong> Displayed above N2 when engine exceeds idle speed; extinguishes at stabilization.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "What is the only start mode available for the B787 GEnx engine?",
+      "back": "Autostart. There is no manual start mode.",
+      "hint": "Think about automation level.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "front": "What component converts 270V DC from the ATRU into 235V AC to power the VFSG during engine start?",
+      "back": "Common Motor Start Controller (CMSC), located on the P700/800 rack.",
+      "hint": "Located on the P700/800 rack.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 3,
+      "front": "How many VFSGs are mounted on each engine's Accessory Gearbox (ASG)?",
+      "back": "Two VFSGs.",
+      "hint": "Redundancy for starting and generation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "front": "What is the function of the Bus Power Control Unit (BPCU) during an engine start?",
+      "back": "It receives start signals from the Common Data Network (CDN) and configures the CMSCs for engine start.",
+      "hint": "It acts as an interface between the CDN and the motor controllers.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 5,
+      "front": "What are the two power sources that can supply the ATRU for engine starting?",
+      "back": "APU Starter Generators (ASGs) supplying 235V AC, or 115V AC External Power (EP).",
+      "hint": "One is onboard, one is ground-based.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "front": "At what N2 speed does the starter cutout (VFSG torque removal) automatically occur?",
+      "back": "At N2 > 52.6% (UNLATCH solenoid) or 65% N2 (standard reference).",
+      "hint": "Two values are referenced in the documentation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 7,
+      "front": "What is the minimum external power configuration required to start an engine?",
+      "back": "2 forward EP receptacles (90 KVA each). This causes significant load shedding.",
+      "hint": "1 source is insufficient.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "front": "What happens to non-essential loads when starting an engine using only 2 forward EP receptacles?",
+      "back": "All non-essential loads are shed, including the right Common Computing Resource (CCR) cabinet. Instrument buses are powered by the main battery.",
+      "hint": "Significant electrical shedding occurs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 9,
+      "front": "Can an engine be started with only one VFSG?",
+      "back": "Yes. The start time will be extended but remains within acceptable limits.",
+      "hint": "Consider redundancy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "front": "Which engine is recommended to start first when using 3 EP sources, and why?",
+      "back": "The right engine first, because the aft EP source can only power the right engine start.",
+      "hint": "Consider power source location.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 11,
+      "front": "What component converts incoming 235V AC (from APU) or 115V AC (from external power) into 270V DC for the CMSCs?",
+      "back": "Autotransformer Rectifier Unit (ATRU).",
+      "hint": "The name describes its function.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "front": "What are the two switches that send commands via the Common Data Network (CDN) to initiate the start sequence?",
+      "back": "The Start Switch (P5 panel) and the Fuel Control Switch (P10 panel).",
+      "hint": "One is on the overhead panel, one on the aisle stand.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 13,
+      "front": "What is the function of the Electronic Engine Control (EEC) during the start sequence?",
+      "back": "It provides torque commands to the CMSCs, schedules fuel, controls ignition, monitors engine parameters, performs protective shutdown, and sends data to EICAS.",
+      "hint": "It is the 'brain' of the engine start.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "front": "What is the purpose of 'Dry Motoring'?",
+      "back": "To rotate the engine using the VFSG without fuel or ignition, typically for maintenance or clearing fuel puddles.",
+      "hint": "No fuel, no fire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 15,
+      "front": "What is the minimum N2 speed required for a windmill start in-flight?",
+      "back": "N2 above 20%.",
+      "hint": "Below this, starter assistance is needed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "front": "What is the 'fuel-on N2 speed'?",
+      "back": "The specific N2 speed at which the EEC commands the Fuel Metering Valve (FMV) to open and introduce fuel into the engine.",
+      "hint": "It is a scheduled parameter.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 17,
+      "front": "How many igniters are used for a normal ground start?",
+      "back": "One igniter. The EEC alternates igniters every 2 starts.",
+      "hint": "Dual igniters are used for second/third attempts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "front": "What is the function of the Remote Power Data Unit (RPDU) during the start sequence?",
+      "back": "It releases the start switch to NORM upon EEC command and supplies backup power to the EEC.",
+      "hint": "It controls the switch release and provides backup power.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 19,
+      "front": "What is 'Wet Motoring' and what precaution must be taken?",
+      "back": "Rotating the engine with fuel flow but no ignition. The ignition circuit breakers must be opened to prevent ignition.",
+      "hint": "Used for lubrication and cooling.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 20,
+      "front": "What is the power path from the source to the VFSG during engine start?",
+      "back": "Power Source (APU/EP) → ATRU (270V DC) → CMSC (235V AC) → VFSG (Torque) → Accessory Gearbox → N2 rotation.",
+      "hint": "Follow the voltage conversions.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "What is the only available engine start mode on the B787 GEnx system?",
+      "options": [
+        "Manual start",
+        "Autostart",
+        "Semi-automatic start",
+        "Pneumatic start"
+      ],
+      "correctAnswer": "Autostart",
+      "explanation": "The B787 GEnx engine start system is fully automatic with no manual start mode available.",
+      "difficulty": "easy",
+      "realWorldExample": "During pre-flight, the pilot simply places the start switch to START and the fuel control switch to RUN; the EEC manages the entire sequence automatically."
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "How many VFSGs are installed on each GEnx engine?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Two",
+      "explanation": "Each engine has two Variable Frequency Starter Generators (VFSGs) mounted on the Accessory Gearbox.",
+      "difficulty": "easy",
+      "realWorldExample": "During a normal engine start, both VFSGs are used to provide torque for N2 rotation."
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "What voltage does the CMSC supply to the VFSG during engine start?",
+      "options": [
+        "270V DC",
+        "115V AC",
+        "235V AC",
+        "28V DC"
+      ],
+      "correctAnswer": "235V AC",
+      "explanation": "The Common Motor Start Controller (CMSC) converts 270V DC from the ATRU into 235V AC to power the VFSG as a starter motor.",
+      "difficulty": "medium",
+      "realWorldExample": "When the APU is providing power, the ATRU receives 235V AC and converts it to 270V DC, which the CMSC then converts back to 235V AC for the VFSG."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "What is the minimum external power configuration required to start a B787 GEnx engine?",
+      "options": [
+        "1 EP receptacle (any position)",
+        "2 EP receptacles (forward only)",
+        "2 EP receptacles (one forward, one aft)",
+        "3 EP receptacles"
+      ],
+      "correctAnswer": "2 EP receptacles (forward only)",
+      "explanation": "Using only 2 forward EP receptacles is the minimum configuration, but it causes significant load shedding. A single EP source or one forward + one aft will not support engine start.",
+      "difficulty": "hard",
+      "realWorldExample": "At a remote gate with limited ground power, the crew must ensure at least two forward EP receptacles are connected before attempting an engine start."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "At what N2 speed does the starter cutout occur during a normal ground start?",
+      "options": [
+        "50% N2",
+        "52.6% N2",
+        "65% N2",
+        "80% N2"
+      ],
+      "correctAnswer": "65% N2",
+      "explanation": "The starter automatically cuts out at 65% N2, at which point the VFSG transitions from starter mode to generator mode.",
+      "difficulty": "medium",
+      "realWorldExample": "During engine start, the pilot monitors EICAS and observes the start switch automatically unlatch as N2 passes through 65%."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which component provides torque commands to the CMSC during engine start?",
+      "options": [
+        "BPCU",
+        "EEC",
+        "CCS",
+        "RPDU"
+      ],
+      "correctAnswer": "EEC",
+      "explanation": "The Electronic Engine Control (EEC) provides torque commands to the CMSCs to control the acceleration of the N2 rotor.",
+      "difficulty": "medium",
+      "realWorldExample": "If the EEC detects an abnormal acceleration rate, it can adjust the torque command to the CMSC to prevent a hot start."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "What is the purpose of dry motoring?",
+      "options": [
+        "To lubricate the fuel system",
+        "To rotate the engine without fuel or ignition",
+        "To test the ignition system",
+        "To cool the engine after shutdown"
+      ],
+      "correctAnswer": "To rotate the engine without fuel or ignition",
+      "explanation": "Dry motoring rotates the engine using the VFSG without introducing fuel or ignition, typically for maintenance or clearing a hot start.",
+      "difficulty": "medium",
+      "realWorldExample": "After a failed start attempt, the crew may perform a dry motor cycle to clear any residual fuel from the combustion chamber before attempting another start."
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "How many igniters are used during a normal ground start?",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Depends on ambient temperature"
+      ],
+      "correctAnswer": "One",
+      "explanation": "During a normal ground start, the EEC uses one igniter and alternates between the two igniters every 2 starts.",
+      "difficulty": "medium",
+      "realWorldExample": "The EEC tracks which igniter was used last and automatically selects the other for the next start to ensure even wear."
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "What is the minimum N2 speed required for a windmill in-flight start?",
+      "options": [
+        "10% N2",
+        "15% N2",
+        "20% N2",
+        "33% N2"
+      ],
+      "correctAnswer": "20% N2",
+      "explanation": "A windmill start requires N2 above 20%. If N2 is below 20%, a starter-assisted in-flight start (X-START) is required.",
+      "difficulty": "hard",
+      "realWorldExample": "During an in-flight engine restart, if the N2 is only 15%, the crew must use the starter-assisted start procedure rather than attempting a windmill start."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA G80 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Starter Cutout Speed (N2)",
+      "value": 52.6,
+      "condition": "Automatic unlatch of start switch during ground start",
+      "unit": "%"
+    },
+    {
+      "parameter": "Minimum N2 for Windmill Start",
+      "value": 20,
+      "condition": "In-flight start with start switch in NORM",
+      "unit": "%"
+    },
+    {
+      "parameter": "Minimum N2 for Starter Assisted In-Flight Start",
+      "value": 20,
+      "condition": "In-flight start with start switch in START (X-START)",
+      "unit": "%"
+    },
+    {
+      "parameter": "Number of VFSGs per Engine",
+      "value": 2,
+      "condition": "Normal main engine start configuration",
+      "unit": "each"
+    },
+    {
+      "parameter": "Number of VFSGs Required for Start",
+      "value": 1,
+      "condition": "Minimum configuration; start time extended but acceptable",
+      "unit": "each"
+    },
+    {
+      "parameter": "External Power Receptacles Required for Start",
+      "value": 3,
+      "condition": "Preferred configuration (90 KVA each); no significant load shedding",
+      "unit": "each"
+    },
+    {
+      "parameter": "External Power Receptacles Minimum for Start",
+      "value": 2,
+      "condition": "Forward receptacles only; causes significant load shedding",
+      "unit": "each"
+    },
+    {
+      "parameter": "External Power Sources Insufficient for Start",
+      "value": 1,
+      "condition": "Single EP source or 1 forward + 1 aft combination",
+      "unit": "each"
+    },
+    {
+      "parameter": "CMSC Output Voltage to VFSG",
+      "value": 235,
+      "condition": "During engine start (motor mode)",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "ATRU Output Voltage to CMSC",
+      "value": 270,
+      "condition": "During engine start (converted from 235V AC APU or 115V AC EP)",
+      "unit": "V DC"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "ata": "49",
+  "title": "APU",
+  "pages": 195,
+  "category": "Powerplant",
+  "summary": "# B787 ATA 49 (APU) - Training Summary\n\n## System Overview\n\nThe B787 APU system, powered by the **APS5000A** gas turbine engine, provides electrical power for aircraft systems on the ground and in-flight. Unlike previous Boeing aircraft, the B787 APU **does not supply bleed air** - it exclusively drives two **225 kVA Starter Generators (ASGs)**. The system is controlled by the **APU Controller (APUC)** located in the aft cargo compartment (E12 rack).\n\n---\n\n## Key Components\n\n### APU Engine (APS5000A)\n- **Configuration**: 1-stage centrifugal compressor, reverse-flow annular combustor, 2-stage axial turbine\n- **Single rotor shaft** connecting compressor and turbine\n- **Variable-speed operation** - actual speed varies with inlet temperature to maintain generator frequency (380-440 Hz)\n- **Location**: Most aft section of non-pressurized Section 48 (tail cone)\n\n### APU Starter Generators (ASG) - 2 Units\n- **Rating**: 225 kVA each (450 kVA total at sea level)\n- **Dual function**: Starter motor during start sequence, generator during operation\n- **Type**: Brushless, 3-phase, 235V AC, 360-440 Hz\n- **Cooling/Lubrication**: APU oil supply\n\n### APU Controller (APUC)\n- **Location**: Aft cargo compartment, E12 rack\n- **Power**: 28V DC from APU hot battery bus\n- **Functions**: Controls start logic, ignition, fuel metering, speed regulation, system monitoring, and protection\n- **Data transmission**: Sends speed and EGT data to Common Core System (CCS) for EICAS display\n- **Non-volatile memory**: Stores fault data, operating hours, cycles, and maintenance records\n\n### APU Air Inlet System\n- **Inlet Door**: Top right side of tail cone, opens during APU operation\n- **Silencer Duct**: Composite duct with acoustic lining and internal splitters\n- **Cooling Ducts (2)**: Direct cooling air to APU compartment and oil cooler\n- **Position Switch**: Provides door status to APUC - essential for start/operation\n\n### APU Exhaust System\n- **Exhaust Bellows**: Flexible silicone section for vibration isolation and thermal expansion\n- **Acoustic Liner**: Perforated metal tube, 87 inches (221 cm), 46 lbs (20.9 kg)\n- **Insulation Blankets (4)**: 2 on exhaust duct, 2 on aft bulkhead\n- **Eductor**: Creates venturi effect using exhaust gas to pull cooling air\n\n### Fuel System Components\n- **Fuel Shutoff Valve (SOV)**: Controls fuel supply\n- **Fuel Module**: Contains filtering, metering, and nozzle control\n- **Flow Divider**: Opens at 70 psid for secondary fuel flow\n- **Combustor Drain Valve**: Spring-loaded normally open, closes with compressor discharge pressure\n\n### Sensors\n- **Speed Sensor**: On APU gearbox, provides speed data to APUC\n- **EGT Thermocouples (2)**: K-type (chromel/alumel), 4:00 and 8:00 positions on exhaust flange\n- **Inlet Sensor Module**: Left side of inlet plenum, contains P1/T1 sensors, EGT cold junction, and Data Memory Module\n\n---\n\n## Operation\n\n### Start Sequence\n1. **APU selector to ON** - APUC powers up\n2. **Inlet door opens** - APUC verifies \"door open\" signal\n3. **Start power applied** - ASG acts as starter motor\n4. **3% speed** - Ignition starts\n5. **7% speed** - Fuel flow begins (primary manifold)\n6. **50% speed** - APUC disables ASG start function, de-energizes igniter\n7. **95% target speed** - ASG can operate as generator\n\n### Start Power Sources\n- APU battery (DC)\n- External power (AC)\n- VFSG from operating engine (AC)\n- 235V AC (normal airplane power)\n\n### Power Output Specifications\n- **Sea level**: 450 kVA continuous (2 × 225 kVA)\n- **43,100 ft (13,137 m)**: 100 kVA continuous\n\n---\n\n## Limitations\n\n| Parameter | Limit |\n|-----------|-------|\n| **Ground operation altitude** | Up to 14,000 ft (4,267 m) |\n| **Start altitude** | Up to 43,100 ft (13,137 m) |\n| **In-flight power generation** | Up to 43,100 ft (100 kVA) |\n| **Generator frequency range** | 380 Hz to 440 Hz |\n\n### Maintenance Limitations\n- **Do NOT remove APUC and Inlet Sensor Module simultaneously** - both store maintenance data in NVM\n- **Software**: APUC software is loadable\n- **Data download**: Via Ethernet connection to maintenance laptop\n\n---\n\n## System Interactions\n\n### Electrical System\n- ASGs supply 235V AC to the electrical distribution system\n- **Common Motor Start Controller (CMSC)** supplies power to ASG during start\n- **Bus Power Control Unit (BPCU)** selects start power source and configures relays\n\n### Fire Protection\n- Inlet temperature data used by fire detection system for APU inlet duct\n\n### Display System\n- **Status Page**: Oil temperature, pressure, quantity; APU speed; EGT\n- **Maintenance Page**: Fuel, electrical, and sensor data (when APUC powered)\n- **EICAS**: APU advisory and status messages\n\n### Automatic Shutdown Triggers\n- **Inlet door closed** during operation\n- **Both EGT thermocouples fail** in Unattended Mode (no engines, on ground)\n- APUC sends advisory message and performs shutdown\n\n---\n\n## Memory Items\n\n| Condition | Action |\n|-----------|--------|\n| **APU inlet door closed during operation** | Automatic APU shutdown (APUC initiates) |\n| **Both EGT thermocouples fail (Unattended Mode)** | Automatic APU shutdown |\n\n---\n\n## MMEL Dispatch Provisions\n\n| Inoperative Item | Dispatch Permitted |\n|------------------|-------------------|\n| APU EGT indication | Yes (not required for normal/non-normal procedures) |\n| APU CONTROL status message | Yes (loss of redundancy; APU fully functional) |\n| APU FAULT light | Yes (auto shutdown function still operates) |\n| Inlet door position switch | Yes (verify door operates normally before each departure) |",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What type of engine is the B787 APU (APS5000A)?",
+      "back": "A variable-speed, continuous cycle gas turbine engine.",
+      "hint": "Think about the cycle and speed control.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two main functions of the APU Starter Generators (ASGs)?",
+      "back": "During start, one ASG acts as a starter motor. During operation, both act as generators to supply electrical power.",
+      "hint": "Consider the start sequence vs. normal operation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the function of the APU Controller (APUC)?",
+      "back": "It is the interface between the APU and the airplane systems.",
+      "hint": "Think of it as the communication hub.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "Where is the APU located on the B787?",
+      "back": "In the most aft part of the non-pressurized Section 48, in the tail cone.",
+      "hint": "Consider the rear of the aircraft structure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the maximum altitude for ground APU operation?",
+      "back": "14,000 ft (4,267 m).",
+      "hint": "This is a limitation for starting and running on the ground.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the maximum altitude for APU start?",
+      "back": "43,100 ft (13,137 m).",
+      "hint": "This is higher than the ground operation limit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the maximum altitude for in-flight APU power generation?",
+      "back": "43,100 ft (13,137 m), providing 100 kVA at this altitude.",
+      "hint": "This is the same as the start altitude limit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the APU Combustor Drain Valve?",
+      "back": "It is normally open to drain fuel overboard after an aborted start or shutdown. It closes automatically when compressor discharge pressure increases during operation.",
+      "hint": "Think about fuel drainage and pressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the APU Air Inlet Door?",
+      "back": "It opens when the APU operates to allow outside air into the inlet duct. It closes when the APU is shut down.",
+      "hint": "Consider the airflow path for the APU.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc10",
+      "front": "What happens if the APU air inlet door is not fully open during APU operation?",
+      "back": "The APU will automatically shut down. The APUC sends an APU advisory message.",
+      "hint": "This is a critical safety feature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the APU Exhaust Bellows?",
+      "back": "A flexible silicone section that isolates vibration and movement of the APU from the airplane structure and allows for thermal expansion.",
+      "hint": "Think about flexibility and isolation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Eductor in the APU exhaust system?",
+      "back": "It creates a venturi effect using exhaust gas to pull cooling air into the exhaust duct.",
+      "hint": "Think about how cooling air is moved.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the function of the APU Oil Cooler?",
+      "back": "An air/oil heat exchanger that cools the APU gearbox oil using secondary cooling air.",
+      "hint": "Think about oil temperature management.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "How is the APU mounted to the airplane?",
+      "back": "By 6 struts attaching to the tail cone. There are 3 mount fittings (2 on the gearbox, 1 on the APU case). Struts have elastomeric rod ends to decrease vibration.",
+      "hint": "Consider the number of attachment points and vibration damping.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the APU Plenum Drain Tube?",
+      "back": "It allows moisture (water) that enters through the inlet door to drain into the bottom of the APU compartment and then overboard.",
+      "hint": "Think about water drainage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the APU Air Inlet Silencer Duct?",
+      "back": "A composite duct with acoustic lining and internal splitters that supplies external air to the APU and reduces noise at the inlet door.",
+      "hint": "Think about noise reduction and airflow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the APU Air Inlet Cooling Ducts?",
+      "back": "Two composite ducts that direct cooling air into the APU compartment for general airflow and to cool the oil cooler.",
+      "hint": "Think about cooling airflow distribution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the APU Exhaust Duct Acoustic Liner?",
+      "back": "A perforated metal tube that decreases noise from the APU exhaust. It weighs 46 lbs and is 87 inches long.",
+      "hint": "Think about noise reduction in the exhaust path.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the APU Exhaust Insulation Blankets?",
+      "back": "They protect the exhaust duct and the aft bulkhead from high-temperature damage. There are 4 total.",
+      "hint": "Think about thermal protection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the APU Drain System?",
+      "back": "It collects and drains fluids from the APU compartment.",
+      "hint": "Think about fluid management.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 49 Troubleshooting",
+    "scenarios": [
+      {
+        "action": "Verify APU air inlet door position on external visual inspection (via APU compartment clamshell doors or tail cone view).",
+        "expected": "Door remains closed or only partially open.",
+        "reference": "ATA 49-21-00: APU Air Inlet Door – The door opens when the APU operates to allow outside air into the inlet duct."
+      },
+      {
+        "action": "Check APU air inlet door actuator electrical connector and wiring for damage or loose connection.",
+        "expected": "Connector secure, no corrosion or chafing.",
+        "reference": "ATA 49-21-00: APU Air Inlet Door Actuator & Position Switch – Controls the opening of the inlet door."
+      },
+      {
+        "action": "Check APU air inlet door position switch for proper alignment and continuity.",
+        "expected": "Switch indicates 'closed' when door is closed; no 'open' signal sent to APUC.",
+        "reference": "ATA 49-21-00: APU Air Inlet Door Position Switch – Sends a signal to the APUC indicating whether the door is open or closed."
+      },
+      {
+        "action": "Perform APU BITE test via the APUC (using the CMC or maintenance laptop).",
+        "expected": "Fault code related to inlet door actuator or position switch (e.g., 'DOOR NOT OPEN').",
+        "reference": "ATA 49-00-00: APU Controller (APUC) – The interface between the APU and airplane systems."
+      },
+      {
+        "action": "If actuator or switch is faulty, replace the component per AMM. If wiring is faulty, repair per AMM.",
+        "expected": "After repair, door opens fully during start sequence; APU starts normally.",
+        "reference": "ATA 49-21-00: APU Air Inlet Door Actuator & Position Switch"
+      }
+    ]
+  },
+  "limitations": [
+    {
+      "parameter": "Maximum APU Start Altitude",
+      "value": 43100,
+      "condition": "In-flight or ground start",
+      "unit": "ft"
+    },
+    {
+      "parameter": "Maximum APU Start Altitude",
+      "value": 13137,
+      "condition": "In-flight or ground start",
+      "unit": "m"
+    },
+    {
+      "parameter": "Maximum Ground Operation Altitude",
+      "value": 14000,
+      "condition": "APU running on ground",
+      "unit": "ft"
+    },
+    {
+      "parameter": "Maximum Ground Operation Altitude",
+      "value": 4267,
+      "condition": "APU running on ground",
+      "unit": "m"
+    },
+    {
+      "parameter": "Maximum In-Flight Power Generation Altitude",
+      "value": 43100,
+      "condition": "APU providing electrical power",
+      "unit": "ft"
+    },
+    {
+      "parameter": "Maximum In-Flight Power Generation Altitude",
+      "value": 13137,
+      "condition": "APU providing electrical power",
+      "unit": "m"
+    },
+    {
+      "parameter": "Generator Frequency Range",
+      "value": 380,
+      "condition": "Minimum frequency during APU operation",
+      "unit": "Hz"
+    },
+    {
+      "parameter": "Generator Frequency Range",
+      "value": 440,
+      "condition": "Maximum frequency during APU operation",
+      "unit": "Hz"
+    },
+    {
+      "parameter": "APU Continuous Power Output (Sea Level)",
+      "value": 450,
+      "condition": "Sea level, ISA conditions",
+      "unit": "kVA"
+    },
+    {
+      "parameter": "APU Continuous Power Output (Maximum Altitude)",
+      "value": 100,
+      "condition": "At 43,100 ft (13,137 m)",
+      "unit": "kVA"
+    }
+  ]
+}

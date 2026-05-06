@@ -1,0 +1,223 @@
+{
+  "ata": "G75",
+  "title": "GEnx Engine - Air",
+  "pages": 62,
+  "category": "Powerplant",
+  "summary": "Here is the training summary for B787 ATA G75 (GEnx Engine - Air), formatted in HTML as requested.\n\n```html\n<h3>ATA 75 - ENGINE AIR (GEnx) - Training Summary</h3>\n\n<p>This chapter covers the GEnx engine air systems, which are critical for <strong>booster anti-icing</strong>, <strong>compressor stability</strong>, and <strong>engine compartment & turbine case cooling</strong>. All valves in this system are ultimately commanded by the <strong>Electronic Engine Control (EEC)</strong> via servo fuel pressure from the <strong>Fuel Metering Unit (FMU)</strong>.</p>\n\n<h3>System Overview & Primary Control</h3>\n<ul>\n    <li><strong>Purpose:</strong> Manages bleed air for three main functions: Booster Anti-Ice (BAI), Compressor Control (VSV, VBV, TBV), and Engine Cooling (CCC, HPTACC, LPTACC).</li>\n    <li><strong>Primary Control:</strong> The <strong>EEC</strong> is the sole controller. It commands <strong>Electro-Hydraulic Servo Valves (EHSVs)</strong> within the FMU, which direct servo fuel to actuate the air system valves.</li>\n    <li><strong>Feedback:</strong> All major actuators (VSV, VBV, CCC, HPTACC, LPTACC) have <strong>Linear Variable Differential Transformers (LVDTs)</strong> to provide precise position feedback to the EEC.</li>\n</ul>\n\n<h3>75-11: Booster Anti-Icing (BAI)</h3>\n<ul>\n    <li><strong>Function:</strong> Prevents ice formation on the LPC booster splitter duct inlet to prevent FOD to the engine core.</li>\n    <li><strong>Air Source:</strong> Uses <strong>7th stage bleed air</strong> from the Engine Anti-Ice (EAI) system.</li>\n    <li><strong>Operation & Limitations:</strong>\n        <ul>\n            <li>The <strong>BAI valve</strong> is <strong>energize-to-close</strong> and is controlled automatically by the EEC; there is <strong>no flight deck control</strong>.</li>\n            <li>The EAI valve must be <strong>open</strong> to provide muscle pressure for the BAI valve to operate.</li>\n            <li><strong>Limited to low power operation</strong> (fan speed < 59%). The EEC closes the valve if fan speed exceeds this limit.</li>\n            <li>Two pressure sensors downstream of the valve provide position feedback to the EEC.</li>\n        </ul>\n    </li>\n    <li><strong>Components:</strong> BAI Valve, BAI Pressure Sensors (2), BAI Duct, and BAI Manifold (delivers air to the booster splitter).</li>\n</ul>\n\n<h3>75-20: Engine Cooling</h3>\n<ul>\n    <li><strong>Function:</strong> Cools engine accessories and provides Turbine Case Active Clearance Control (ACC) for improved efficiency.</li>\n    <li><strong>Subsystems & Components:</strong>\n        <ul>\n            <li><strong>Core Compartment Cooling (CCC) Valve:</strong> Controls cooling air to the engine core. It is <strong>spring-loaded open</strong> (fails safe to high flow). Dispatch is permitted with the valve <strong>locked open</strong>.</li>\n            <li><strong>High Pressure Turbine ACC (HPTACC) Valve:</strong> Sends fan air to cool the HPT case. <strong>Spring-loaded closed</strong>. Dispatch permitted with the valve <strong>locked closed</strong>.</li>\n            <li><strong>Low Pressure Turbine ACC (LPTACC) Valve:</strong> Sends fan air to cool the LPT case. <strong>Spring-loaded closed</strong>. Dispatch permitted with the valve <strong>locked closed</strong>.</li>\n        </ul>\n    </li>\n    <li><strong>Operation:</strong> The EEC commands the valves via EHSVs in the FMU. Valve position is shown on the EPCS maintenance page.</li>\n</ul>\n\n<h3>75-30: Compressor Control</h3>\n<ul>\n    <li><strong>Function:</strong> Keeps LPC and HPC airflow matched to prevent engine stall during steady-state and transient conditions.</li>\n    <li><strong>Subsystems & Components:</strong>\n        <ul>\n            <li><strong>Variable Bypass Valve (VBV) System:</strong> Dumps air from the LPC exit into the fan duct to prevent HPC stall. Uses <strong>10 bypass valves</strong> operated by <strong>2 VBV actuators</strong>.</li>\n            <li><strong>Variable Stator Vane (VSV) System:</strong> Moves HPC stator vanes (IGV and stages 1-4) to control airflow. Operated by <strong>2 VSV actuators</strong>.</li>\n            <li><strong>Transient Bleed Valve (TBV):</strong> Bleeds <strong>HPC 10th stage air</strong> overboard during engine start and fast deceleration to prevent stall and reduce noise.</li>\n        </ul>\n    </li>\n    <li><strong>Control:</strong> All three systems are controlled by EHSVs in the FMU, commanded by the EEC.</li>\n</ul>\n\n<h3>Limitations & Memory Items</h3>\n<ul>\n    <li><strong>BAI Valve:</strong> Limited to low power operation. Requires EAI valve open for muscle pressure.</li>\n    <li><strong>CCC Valve:</strong> MMEL dispatch permitted with valve <strong>locked open</strong>.</li>\n    <li><strong>HPTACC & LPTACC Valves:</strong> MMEL dispatch permitted with valve <strong>locked closed</strong>. A fuel penalty applies if <strong>both</strong> are locked closed.</li>\n    <li><strong>Memory Items:</strong> <strong>None</strong> specified for ATA 75 systems. Failures are handled via non-normal checklists.</li>\n</ul>\n\n<h3>System Interactions</h3>\n<ul>\n    <li><strong>EEC ↔ FMU:</strong> The EEC sends electrical signals to EHSVs in the FMU, which then direct servo fuel to actuate the valves.</li>\n    <li><strong>BAI ↔ EAI:</strong> The BAI system is dependent on the EAI system for its air supply and muscle pressure.</li>\n    <li><strong>Cooling ↔ Performance:</strong> The HPTACC and LPTACC systems directly impact engine efficiency (SFC) by controlling blade tip clearances.</li>\n    <li><strong>Compressor Control ↔ Engine Stability:</strong> The VSV, VBV, and TBV systems work together to maintain compressor stability across all power settings and transient conditions.</li>\n</ul>\n```",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary purpose of the ATA 75 Engine Air system on the GEnx?",
+      "back": "To provide booster anti-ice, compressor control (to prevent stall), and engine core compartment cooling.",
+      "hint": "Think of the three main functions: ice protection, airflow matching, and cooling.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What component commands all the valves and actuators in the ATA 75 system?",
+      "back": "The Electronic Engine Control (EEC), which commands the Fuel Metering Unit (FMU) using servo fuel.",
+      "hint": "It's the 'brain' of the engine, controlling fuel and air.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the air source for the Booster Anti-Ice (BAI) system?",
+      "back": "7th stage bleed air from the Engine Anti-Ice (EAI) system.",
+      "hint": "It's the same stage used for wing anti-ice, but downstream of the PRSOV.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "Does the BAI valve have a flight deck control?",
+      "back": "No. The EEC controls the valve automatically based on signals from the Primary Ice Detection System (PIDS).",
+      "hint": "It's a fully automatic system to prevent ice ingestion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What type of valve is the BAI valve (energize-to-open or energize-to-close)?",
+      "back": "Energize-to-close. The EEC energizes a 28v DC solenoid to close the valve.",
+      "hint": "Think about what happens if electrical power is lost.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is a critical operational requirement for the BAI valve to function?",
+      "back": "The EAI valve must be open to provide muscle pressure for the BAI valve to operate.",
+      "hint": "The BAI valve is pneumatically actuated, not electrically.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the primary limitation of the BAI system?",
+      "back": "It is limited to low power operation (fan speed less than 59%).",
+      "hint": "Using bleed air at high power would reduce engine performance too much.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What provides position feedback for the BAI valve to the EEC?",
+      "back": "Two strain gage type pressure sensors located downstream of the BAI valve on the BAI manifold.",
+      "hint": "It's not a mechanical linkage; it uses pressure sensing.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the Core Compartment Cooling (CCC) Valve?",
+      "back": "It controls the quantity of cooling airflow to the engine under-cowl cavities and components (accessories).",
+      "hint": "It keeps the engine bay from overheating.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the air source for the Turbine Case Cooling (Active Clearance Control) system?",
+      "back": "Fan air.",
+      "hint": "It's cool, low-pressure air from the fan section.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the purpose of the Turbine Case Cooling (ACC) system?",
+      "back": "To cool the turbine case, reducing blade tip clearance for increased efficiency.",
+      "hint": "Tighter clearances mean less air leaks past the blades.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "Name the two ACC valves and what they cool.",
+      "back": "1. High Pressure Turbine ACC Valve (HPTACC) - cools the HPT case. 2. Low Pressure Turbine ACC Valve (LPTACC) - cools the LPT case.",
+      "hint": "One for the high section, one for the low section.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the function of the Variable Bypass Valve (VBV) system?",
+      "back": "It sends air from the LPC exit into the fan duct to decrease airflow into the HPC, preventing a stall.",
+      "hint": "It 'bypasses' air around the core to keep the compressor stable.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "How many VBV valves and actuators are there?",
+      "back": "10 bypass valves operated by 2 VBV actuators.",
+      "hint": "Multiple valves, but only two actuators move them.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the Variable Stator Vane (VSV) system?",
+      "back": "It moves the HPC stator vanes (IGV and stages 1-4) to control the airflow into the HPC.",
+      "hint": "It changes the angle of the vanes to 'swirl' the air for optimal compressor performance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "How many VSV actuators are there?",
+      "back": "2 VSV actuators.",
+      "hint": "Same number as the VBV actuators.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Transient Bleed Valve (TBV)?",
+      "back": "It bleeds HPC 10th stage air overboard during engine start and fast deceleration to prevent a compressor stall.",
+      "hint": "It's a temporary bleed to unload the compressor during rapid throttle movements.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the air source for the Transient Bleed Valve (TBV)?",
+      "back": "HPC 10th stage air.",
+      "hint": "It's high-pressure air from the back of the compressor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What type of feedback do the VBV, VSV, and ACC actuators provide to the EEC?",
+      "back": "LVDT (Linear Variable Differential Transformer) position feedback.",
+      "hint": "It tells the EEC exactly where the actuator is positioned.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "Are there any Memory Items associated with ATA 75 failures?",
+      "back": "No. Engine air system failures are typically handled via non-normal checklists, not memory items.",
+      "hint": "Memory items are reserved for immediate threats to flight safety, like fire or engine failure.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G75 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "BAI Valve Operation - Maximum Fan Speed",
+      "value": "59",
+      "condition": "EEC commands BAI valve closed above this fan speed (N1)",
+      "unit": "%"
+    },
+    {
+      "parameter": "BAI Valve Functional Test - Maximum Fan Speed",
+      "value": "59",
+      "condition": "Functional test stops if fan speed exceeds this value",
+      "unit": "%"
+    },
+    {
+      "parameter": "BAI Valve Functional Test - Initiation Time",
+      "value": "20",
+      "condition": "EEC initiates functional test within this time after power-up reset, when EAI valve is commanded or detected open",
+      "unit": "seconds"
+    },
+    {
+      "parameter": "BAI Valve - Solenoid Voltage",
+      "value": "28",
+      "condition": "DC voltage used to energize the solenoid to close the valve",
+      "unit": "VDC"
+    },
+    {
+      "parameter": "BAI Valve - Bleed Air Stage",
+      "value": "7",
+      "condition": "Air source stage from the HPC for booster anti-ice",
+      "unit": "stage"
+    },
+    {
+      "parameter": "VBV System - Number of Bypass Valves",
+      "value": "10",
+      "condition": "Total variable bypass valves operated by 2 actuators",
+      "unit": "valves"
+    },
+    {
+      "parameter": "VSV System - Stator Vane Stages Controlled",
+      "value": "5",
+      "condition": "IGV plus stages 1 through 4 of the HPC",
+      "unit": "stages"
+    },
+    {
+      "parameter": "Transient Bleed Valve - Bleed Air Stage",
+      "value": "10",
+      "condition": "HPC stage used for transient bleed overboard",
+      "unit": "stage"
+    },
+    {
+      "parameter": "BAI Pressure Sensors - Quantity per Engine",
+      "value": "2",
+      "condition": "Number of strain gage type sensors downstream of BAI valve",
+      "unit": "sensors"
+    },
+    {
+      "parameter": "VBV/VSV Actuators - Quantity per System",
+      "value": "2",
+      "condition": "Number of actuators per VBV or VSV system",
+      "unit": "actuators"
+    }
+  ]
+}

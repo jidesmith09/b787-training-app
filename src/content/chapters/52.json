@@ -1,0 +1,223 @@
+{
+  "ata": "52",
+  "title": "Doors",
+  "pages": 606,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 52 – Doors: Training Summary</h3>\n<p>This summary covers the B787 Door system (ATA 52), including system overview, components, operation, specifications, limitations, and key interactions. The 787 features a unique all-exit slide/raft configuration and advanced electronic control.</p>\n\n<h3>System Overview</h3>\n<p>The B787 has eight Passenger Entry Doors (PEDs): 1L, 1R, 2L, 2R, 3L, 3R, 4L, and 4R. Doors 1L, 1R, 3L, and 3R are Type C (36 x 72 inch clear opening, single-lane slide). Doors 2L, 2R, 4L, and 4R are Type A (42 x 72 inch clear opening, dual-lane slide). All PEDs are carbon fiber reinforced plastic (CFRP) plug-type doors and operate identically. The system also includes cargo doors, service doors (forward/aft EE access, refueling, potable water), and the forward access door.</p>\n\n<h3>Key Components</h3>\n<ul>\n<li><strong>Main Handle (Internal/External):</strong> Used to unlock, unlatch, lower, and lock the door.</li>\n<li><strong>Mode Select Handle:</strong> Selects armed (red) for automatic slide deployment or disarmed for manual operation.</li>\n<li><strong>Hold-Open Mechanism (Gust Lock):</strong> Holds the door in the full open position; released by a dedicated handle.</li>\n<li><strong>Emergency Power Assist System (EPAS):</strong> Rapidly opens the door and deploys the slide when the door is opened in armed mode. Components: pressure bottle, squib (initiator), actuator, safety switch, transducer, module.</li>\n<li><strong>Flight Lock Mechanism:</strong> Prevents door operation at airspeeds above 80 knots. Uses a solenoid actuator and lever engaging the handle cam.</li>\n<li><strong>Vent Flap:</strong> Prevents door opening when differential pressure exceeds 0.3 psid.</li>\n<li><strong>Slide/Raft:</strong> Located on the inboard lower half of the door, covered by the bustle. Deploys automatically in emergency mode. All exits have a slide/raft (unique to the 787).</li>\n<li><strong>Stop Fittings (12):</strong> Transfer pressurization loads from the door to the fuselage.</li>\n<li><strong>Snubber:</strong> Hydraulic flow regulator controlling door opening rate; has low-speed (manual) and high-speed (emergency) modes.</li>\n<li><strong>Proximity Sensors:</strong> Monitor door position for the door warning system and EICAS.</li>\n<li><strong>Girt Bar:</strong> Deploys the slide as the door moves to full open.</li>\n</ul>\n\n<h3>Operation</h3>\n<p><strong>Opening Sequence:</strong> In → Up (clear pressure stops) → Out → Forward.</p>\n<ul>\n<li><strong>Armed Mode (Emergency):</strong> Turning the inside handle triggers EPAS, which rapidly opens the door and deploys the slide. Opening from the outside automatically disarms EPAS and the slide.</li>\n<li><strong>Disarmed Mode (Normal):</strong> Turning the handle manually unlocks, unlatches, and raises the door. The door is then moved forward to the full open position, where the gust lock engages.</li>\n<li><strong>Closing:</strong> Release the gust lock, move the door aft and inboard into the cutout, then turn the handle to lower, latch, and lock. When the handle is fully closed, the vent door closes and the EICAS \"door unlocked\" message clears. Move the mode select handle to armed (red) to re-arm EPAS.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Door Rotation:</strong> 140 degrees from closed to fully open.</li>\n<li><strong>Latch Cam Rotation:</strong> 80 degrees to unlatch.</li>\n<li><strong>Slide Weight:</strong> Type A: 165 lbs (74.8 kg); Type C: 125 lbs (56.7 kg).</li>\n<li><strong>EPAS Bottle Self-Rupture:</strong> Occurs in fire or when internal pressure exceeds 5500 psig.</li>\n<li><strong>Cargo Door:</strong> Hydraulic operation; 140-degree rotation; has latch, lift, and pull-in mechanisms with internal uplocks.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Vent Flap:</strong> Cannot open if differential pressure exceeds <strong>0.3 psid</strong>.</li>\n<li><strong>Flight Lock:</strong> Engages above <strong>80 knots</strong> airspeed (requires 2 of 3 airspeed sources and 1 of 3 engine running signals).</li>\n<li><strong>EPAS Safety:</strong> The safety switch must be in the SAFE position during maintenance. Squib handling requires protective covers; avoid wool, nylon, or synthetic clothing; remove reflective outerwear.</li>\n<li><strong>Cargo Door Interlock:</strong> Cargo handling system can only be energized when at least one uplock is engaged.</li>\n<li><strong>Potable Water Door:</strong> Has 3 quick-release latches; no proximity monitoring.</li>\n</ul>\n\n<h3>System Interactions</h3>\n<ul>\n<li><strong>Door Warning System:</strong> Interfaces with proximity sensors in the Common Computing Resource (CCR) to provide door status on EICAS, Cabin Attendant Panel (CAP), and Master Attendant Switch Panel (ASP).</li>\n<li><strong>Flight Lock Control:</strong> Uses air/ground logic from the Common Core System (CCS) in the General Processing Module (GPM).</li>\n<li><strong>EPAS Firing Conditions:</strong> Squib fires when handle is opened AND: mode select sensor is not disarmed, girt bar engaged sensor is engaged, safety switch is in NORMAL.</li>\n<li><strong>Refueling Door:</strong> When open, the proximity sensor commands power for the refuel panel.</li>\n<li><strong>Aft EE Access:</strong> Requires opening both the aft EE access door and the wing-to-body fairing (WTBF) door.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "How many Passenger Entry Doors (PEDs) are on the B787, and what are the two types?",
+      "back": "There are 8 PEDs total. There are Type C doors (Doors 1L, 1R, 3L, 3R) and Type A doors (Doors 2L, 2R, 4L, 4R).",
+      "hint": "Think of the door locations and their size classifications.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the correct sequence of motion for opening a Passenger Entry Door?",
+      "back": "In → Up (to clear pressure stops) → Out → Forward.",
+      "hint": "Remember the initial movement is inward to clear the plug-type seal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the maximum differential pressure at which the vent flap can be operated?",
+      "back": "0.3 psid.",
+      "hint": "This is a critical safety limitation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "At what airspeed does the flight lock prevent door operation?",
+      "back": "Above 80 knots.",
+      "hint": "This is a key memory item for safety.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the EPAS (Emergency Power Assist System)?",
+      "back": "It provides powered pneumatic assistance to move the door to the full open position during an emergency egress.",
+      "hint": "Think of it as a backup power source for door opening.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What component in the EPAS system breaks the diaphragm in the pressure bottle to release gas?",
+      "back": "The EPAS Squib (a small electro-explosive device).",
+      "hint": "This is the initiator for the pneumatic system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the three conditions that must ALL be true for the EPAS module to fire the squib?",
+      "back": "1. Mode select sensor is NOT disarmed. 2. Girt bar engaged sensor is ENGAGED. 3. Safety switch is in the NORMAL position.",
+      "hint": "Think about the arming logic and the slide connection.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the purpose of the EPAS Safety Switch?",
+      "back": "It deactivates the EPAS system to prevent the squib from firing during maintenance. It has two positions: NORMAL and SAFE.",
+      "hint": "This is a critical maintenance safety device.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What two conditions must be met for the Flight Lock to engage?",
+      "back": "1. 2 out of 3 airspeed sources show 80 knots. 2. 1 out of 3 engine sources show an engine running.",
+      "hint": "It requires both airspeed and engine status.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the Snubber on the PED?",
+      "back": "It controls the door opening rate. In low-speed mode, a flow regulator controls the rate. In high-speed mode, a relief valve activates to limit rod forces and prevent damage.",
+      "hint": "It acts as a hydraulic damper.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is unique about the slide/raft on the B787 compared to other aircraft?",
+      "back": "A slide/raft is provided on ALL exits, including all Passenger Entry Doors.",
+      "hint": "This is a 787 unique feature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What component deploys the slide as the door moves to the full open position?",
+      "back": "The Girt Bar mechanism.",
+      "hint": "This connects the slide to the aircraft structure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the material used for the construction of the Passenger Entry Doors?",
+      "back": "Carbon fiber reinforced plastic (CFRP). They are plug-type doors.",
+      "hint": "Think of the primary structural material of the 787.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "How many stop pins/pads transfer pressurization forces from the door to the fuselage?",
+      "back": "12.",
+      "hint": "This is a specific number related to the door's structural interface.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the Latch Mechanism on the Cargo Door?",
+      "back": "It hydraulically locks the door closed and transfers loads between the door and fuselage. The cams turn 80 degrees to unlatch.",
+      "hint": "Think of the components that secure the door.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What component in the Cargo Door Lift Mechanism holds the door in the fully open position?",
+      "back": "An internal mechanical uplock (pawl) in each of the two hydraulic lift actuators.",
+      "hint": "This is a mechanical backup to the hydraulic system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Pull-In Mechanism on the Cargo Door?",
+      "back": "It assists the lift mechanism during the first and last few inches of door opening and closing. Its retraction pushes the door outward to break ice.",
+      "hint": "Think of it as a fine-tuning mechanism for the final seal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the purpose of the Cargo Door Power Pack?",
+      "back": "It provides hydraulic pressure for door operation. It is controlled by the OPEN/CLOSED switch and contains a motor and a control valve that is spring-loaded to OFF.",
+      "hint": "This is the self-contained hydraulic source for the cargo door.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the critical memory item regarding the EPAS Squib and synthetic clothing?",
+      "back": "Do not wear wool, nylon, or synthetic clothing during removal or installation of the squib.",
+      "hint": "This is related to static electricity and EED safety.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "At what internal pressure will the EPAS pressure bottle disc self-rupture in a fire?",
+      "back": "More than 5500 psig.",
+      "hint": "This is a safety relief feature.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 52 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Vent flap differential pressure limit",
+      "value": 0.3,
+      "condition": "Door cannot be opened if differential pressure exceeds this value",
+      "unit": "psid"
+    },
+    {
+      "parameter": "Flight lock engagement airspeed",
+      "value": 80,
+      "condition": "Prevents door operation above this airspeed",
+      "unit": "knots"
+    },
+    {
+      "parameter": "EPAS pressure bottle self-rupture pressure",
+      "value": 5500,
+      "condition": "Disc self-ruptures in fire or when internal pressure exceeds this value",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Flight lock engage airspeed threshold",
+      "value": 80,
+      "condition": "2 out of 3 airspeed sources must show this value for engagement",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Type C door clear opening width",
+      "value": 35,
+      "condition": "Doors 1L, 1R, 3L, 3R",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Type C door clear opening height",
+      "value": 72,
+      "condition": "Doors 1L, 1R, 3L, 3R",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Type A door clear opening width",
+      "value": 42,
+      "condition": "Doors 2L, 2R, 4L, 4R",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Type A door clear opening height",
+      "value": 72,
+      "condition": "Doors 2L, 2R, 4L, 4R",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Number of stop pins/pads per door",
+      "value": 12,
+      "condition": "Transfer pressurization forces from door to fuselage",
+      "unit": "each"
+    },
+    {
+      "parameter": "Number of gas springs per door",
+      "value": 2,
+      "condition": "Assist door operation",
+      "unit": "each"
+    }
+  ]
+}

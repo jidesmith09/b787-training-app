@@ -1,0 +1,223 @@
+{
+  "ata": "54",
+  "title": "Nacelles / Pylons",
+  "pages": 14,
+  "category": "Structures",
+  "summary": "<h3>ATA 54 - Nacelles / Pylons (B787-8/9/10, GEnx)</h3>\n\n<p>This training summary covers the structural and functional aspects of the B787 nacelle and pylon system. The pylon, or strut assembly, serves as the critical structural bridge between the engine and the wing, transmitting all engine loads and routing system connections. The nacelle encloses the engine and provides aerodynamic efficiency, thrust reversal, and noise attenuation.</p>\n\n<h3>System Overview</h3>\n<p>The pylon assembly is a primary structure that transfers engine thrust, vertical, and side loads to the wing. It also provides the physical pathway for electrical, hydraulic, and fuel connections between the engine and aircraft systems. The nacelle consists of the inlet cowl, fan cowl doors, thrust reverser, and exhaust nozzle, all designed for aerodynamic performance and maintenance access.</p>\n\n<h3>Components &amp; Functions</h3>\n<ul>\n<li><strong>Pylon (Strut) Assembly:</strong> Transfers engine loads to the wing structure. Supports engine weight and provides system connection pathways.</li>\n<li><strong>Torque Box:</strong> Primary structural box transmitting shear and torsion loads from the engine to the wing. Composed of metallic frames, spar webs, spar chords, and side skins bolted together.</li>\n<li><strong>Forward &amp; Aft Engine Mounts:</strong> Primary load transfer points between engine and pylon torque box. Absorb thrust, vertical, and side loads.</li>\n<li><strong>Pylon-to-Wing Fittings:</strong> Three primary fittings attaching the pylon assembly to the wing structure.</li>\n<li><strong>Forward &amp; Aft Pylon Fairings:</strong> Aerodynamic enclosures smoothing airflow along the nacelle and pylon.</li>\n<li><strong>Titanium Heat Shield:</strong> Located in the lower pylon section near the engine aft attachment. Insulates upper pylon structure from hot primary exhaust plume.</li>\n<li><strong>Diagonal Brace:</strong> Provides structural support within the aft fairing.</li>\n<li><strong>Thrust Reverser Hinges:</strong> Attachment points for thrust reverser sleeves to the pylon.</li>\n</ul>\n\n<h3>Operation &amp; System Connections</h3>\n<p><strong>Load Path:</strong> Engine → Forward &amp; Aft Mounts → Torque Box → Pylon-to-Wing Fittings → Wing.</p>\n<p><strong>System Connections (Engine to Pylon):</strong> The pylon allows connection of three primary systems:</p>\n<ul>\n<li><strong>Electrical</strong></li>\n<li><strong>Hydraulic</strong></li>\n<li><strong>Fuel</strong></li>\n</ul>\n\n<h3>Specifications &amp; Materials</h3>\n<ul>\n<li><strong>Torque Box:</strong> Spar webs &amp; side skins: Titanium (Ti-6Al-4V). Frames: Aluminum. Spar chords: Corrosion Resistant Steel (CRES).</li>\n<li><strong>Engine Mount Fittings:</strong> Titanium (Ti-6Al-4V).</li>\n<li><strong>Pylon-to-Wing Fittings:</strong> Titanium (Ti-5Al-5V-5Mo-3Cr) forgings.</li>\n<li><strong>Aft Pylon Fairing Heat Shield:</strong> Titanium (Ti-6Al-4V and Ti-6Al-2Sn-4Zr-2Mo) – super plastic formed diffusion/bonded assembly.</li>\n<li><strong>Aft Pylon Fairing Structure (non-heat shield):</strong> 2219 Aluminum with machined frames and beams.</li>\n<li><strong>Fairing Skin Panels:</strong> Fiberglass or carbon facesheets with Aramid (Nomex) honeycomb core. Specific aft fairing panels: BMS 8-139 fiberglass with BMS 8-124 Nomex core.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>No specific operational limitations (e.g., speed, temperature) are listed in this training extract.</strong> Instructors should note that limitations are found in the Aircraft Flight Manual (AFM) or AMM.</li>\n<li><strong>Structural Note:</strong> The aft fairing is designed to move axially and vertically relative to the pylon torque box but is restrained laterally by two lateral restraints. This accommodates thermal expansion and load deflection.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>Wing Structure:</strong> Pylon-to-wing fittings transfer all engine loads into the wing primary structure.</li>\n<li><strong>Engine Systems:</strong> Electrical, hydraulic, and fuel lines pass through the pylon to connect engine to aircraft systems.</li>\n<li><strong>Thrust Reverser:</strong> Hinges on the pylon support the thrust reverser sleeves during deployment and stowage.</li>\n<li><strong>Fire Protection:</strong> The titanium heat shield and pylon structure provide thermal and fire protection between the engine exhaust and aircraft structure.</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p><strong>None identified in this training document.</strong> ATA 54 is a structural chapter. Memory items are typically associated with system failures (e.g., engine fire, hydraulic failure) found in ATA 71-80 or the AFM.</p>\n\n<h3>Instructor's Summary for the Classroom</h3>\n<ul>\n<li><strong>Primary Function:</strong> The pylon is the structural bridge between the engine and the wing, carrying all engine loads and routing all engine services.</li>\n<li><strong>Key Materials:</strong> Strategic use of Titanium (high strength, heat resistance) for primary structure and mounts, Aluminum for frames, and CRES for chords. The heat shield is a critical titanium component for fire/heat protection.</li>\n<li><strong>Fairings are Aerodynamic:</strong> Non-structural for primary loads but essential for drag reduction. Made of composite/honeycomb materials.</li>\n<li><strong>No Memory Items:</strong> This chapter is purely structural. Emergency procedures related to the engine or pylon (e.g., engine fire) are covered in other ATA chapters.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the pylon (strut) assembly on the B787?",
+      "back": "To transfer engine loads (thrust, vertical, side) to the wing structure, support the engine weight, and provide the physical pathway for system connections (electrical, hydraulic, fuel) between the engine and the aircraft.",
+      "hint": "Think structural bridge and service conduit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the torque box, and what is its function?",
+      "back": "The torque box is the primary structural box of the pylon. It transmits shear and torsion loads from the engine to the wing. It is composed of metallic frames, spar webs, spar chords, and side skins bolted together.",
+      "hint": "It's the main load-bearing structure inside the pylon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Name the two primary engine mount locations on the pylon and their function.",
+      "back": "Forward and Aft Engine Mounts. They are the primary load transfer points between the engine and the pylon torque box, absorbing engine thrust, vertical, and side loads.",
+      "hint": "One is near the fan case, the other near the turbine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of the forward and aft pylon fairings?",
+      "back": "To provide an aerodynamic enclosure for the pylon structure, smoothing airflow along the nacelle and pylon to reduce drag.",
+      "hint": "They are non-structural for primary loads but essential for aerodynamics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the titanium heat shield located on the lower section of the pylon?",
+      "back": "It insulates the upper pylon structure from the hot primary exhaust plume of the engine.",
+      "hint": "Protects against high temperature from the engine exhaust.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "Describe the load path from the engine to the wing.",
+      "back": "Engine → Forward & Aft Mounts → Torque Box → Pylon-to-Wing Fittings → Wing.",
+      "hint": "Think of the chain of structural components.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the three primary system connections that pass through the pylon between the engine and the aircraft?",
+      "back": "Electrical, Hydraulic, and Fuel.",
+      "hint": "The three main utility systems.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "What material is used for the pylon torque box spar webs and side skins?",
+      "back": "Titanium (Ti-6Al-4V).",
+      "hint": "A high-strength, corrosion-resistant metal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What material is used for the pylon torque box frames?",
+      "back": "Aluminum.",
+      "hint": "A lightweight metal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What material is used for the pylon torque box spar chords?",
+      "back": "Corrosion Resistant Steel (CRES).",
+      "hint": "A high-strength steel alloy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What material are the engine mount fittings and pylon-to-wing fittings made of?",
+      "back": "Engine mount fittings: Titanium (Ti-6Al-4V). Pylon-to-wing fittings: Titanium (Ti-5Al-5V-5MO-3CR) forgings.",
+      "hint": "Both are titanium, but different alloys for different load requirements.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What material is the aft pylon fairing heat shield?",
+      "back": "Titanium (Ti-6Al-4V and Ti-6Al-2Sn-4Zr-2Mo) – a super plastic formed diffusion/bonded assembly.",
+      "hint": "A specialized titanium construction for high heat resistance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What material is used for the aft pylon fairing structure (non-heat shield areas)?",
+      "back": "2219 Aluminum structure with machined frames and beams.",
+      "hint": "A common aerospace aluminum alloy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What materials are used for the fairing skin panels?",
+      "back": "Fiberglass or Carbon facesheets with Aramid (Nomex) honeycomb core. Specific aft fairing panels use BMS 8-139 fiberglass with BMS 8-124 Nomex core.",
+      "hint": "Composite sandwich construction for lightweight stiffness.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is a key design feature of the aft fairing regarding movement?",
+      "back": "The aft fairing is designed to move axially and vertically relative to the pylon torque box but is restrained laterally by two lateral restraints. This accommodates thermal expansion and load deflection.",
+      "hint": "It can slide but not sway side-to-side.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "Are there any specific operational limitations (e.g., speed, temperature) listed in the ATA 54 training document?",
+      "back": "No. ATA 54 is a structural description chapter. Operational limitations are found in the Aircraft Flight Manual (AFM) or AMM.",
+      "hint": "Think about where you find V-speeds or EGT limits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "Are there any memory items associated with ATA 54?",
+      "back": "No. Memory items are typically associated with system failures (e.g., engine fire, hydraulic failure) found in ATA 71-80 or the AFM. ATA 54 is purely structural.",
+      "hint": "Memory items are for emergencies, not structure descriptions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the diagonal brace located within the aft fairing?",
+      "back": "It provides structural support within the aft fairing.",
+      "hint": "A secondary structural member for stability.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What are the thrust reverser hinges attached to?",
+      "back": "The pylon.",
+      "hint": "They are the attachment points for the thrust reverser sleeves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "Summarize the primary function of the pylon in one sentence for the classroom.",
+      "back": "The pylon is the structural bridge between the engine and the wing, carrying all engine loads and routing all engine services.",
+      "hint": "Think 'bridge and highway'.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 54 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Torque Box Spar Web Material",
+      "value": "Ti-6Al-4V",
+      "condition": "Primary structural component",
+      "unit": "Titanium alloy"
+    },
+    {
+      "parameter": "Torque Box Frame Material",
+      "value": "Aluminum",
+      "condition": "Primary structural component",
+      "unit": "Material type"
+    },
+    {
+      "parameter": "Torque Box Spar Chord Material",
+      "value": "CRES",
+      "condition": "Primary structural component",
+      "unit": "Corrosion Resistant Steel"
+    },
+    {
+      "parameter": "Engine Mount Fitting Material",
+      "value": "Ti-6Al-4V",
+      "condition": "Forward and aft mounts",
+      "unit": "Titanium alloy"
+    },
+    {
+      "parameter": "Pylon-to-Wing Fitting Material",
+      "value": "Ti-5Al-5V-5MO-3CR",
+      "condition": "Three primary fittings",
+      "unit": "Titanium alloy forging"
+    },
+    {
+      "parameter": "Aft Pylon Fairing Heat Shield Material",
+      "value": "Ti-6Al-4V and Ti-6Al-2Sn-4Zr-2Mo",
+      "condition": "Super plastic formed diffusion/bonded assembly",
+      "unit": "Titanium alloy"
+    },
+    {
+      "parameter": "Aft Pylon Fairing Structure (non-heat shield) Material",
+      "value": "2219 Aluminum",
+      "condition": "Machined frames and beams",
+      "unit": "Aluminum alloy"
+    },
+    {
+      "parameter": "Fairing Skin Panel Core Material",
+      "value": "BMS 8-124 Nomex",
+      "condition": "Aramid honeycomb core",
+      "unit": "Material type"
+    },
+    {
+      "parameter": "Fairing Skin Panel Facesheet Material",
+      "value": "BMS 8-139 Fiberglass",
+      "condition": "Specific aft fairing panels",
+      "unit": "Material type"
+    },
+    {
+      "parameter": "Aft Fairing Lateral Restraint",
+      "value": "2",
+      "condition": "Restrained laterally, allows axial and vertical movement",
+      "unit": "Number of restraints"
+    }
+  ]
+}

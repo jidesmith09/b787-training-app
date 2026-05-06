@@ -1,0 +1,492 @@
+{
+  "ata": "32",
+  "title": "Landing Gear",
+  "pages": 641,
+  "category": "Airframe Systems",
+  "summary": "Here is a comprehensive training summary for B787 ATA 32 (Landing Gear), structured as requested.\n\n---\n\n### B787 ATA 32 Landing Gear: Comprehensive Training Summary\n\nThis summary provides an overview of the B787 Landing Gear system, focusing on key differences from previous Boeing models and critical operational knowledge.\n\n#### System Overview\n\nThe B787 Landing Gear system is a highly integrated, electrically controlled system that relies on the Common Core System (CCS) for all control logic and indications. A fundamental shift from previous aircraft is the elimination of hydraulic brakes and mechanical nose wheel steering (NWS) cables. The system uses **electric brakes** and **steer-by-wire** control. The CCS, via the Common Data Network (CDN), processes data from proximity sensors to manage gear sequencing, door operation, and air/ground status. There are **no sequence valves**; all logic is software-based.\n\n#### Primary Components and Functions\n\n- **Landing Gear Control Lever Module:** The flight crew interface for commanding gear extension and retraction. It communicates via the CDN.\n- **Main & Nose Landing Gear (MLG/NLG):** Absorb landing forces and support the aircraft on the ground. The 787-10 features a unique **Semi-Levered Gear (SLG)** system, similar to the 777-300ER, which includes a tilt actuator and modified strut door to improve load distribution during takeoff.\n- **Landing Gear Actuation and Nose Wheel Steering (LGA/NWS) Control Function:** A hosted application within the CCS that uses sensor data for sequence control. It commands hydraulic valves via Remote Power Distribution Units (RPDUs).\n- **Proximity Sensor Data Concentrators (PSDCs):** Located in the wheel wells, these units process analog signals from proximity sensors and send digital data to the CCS via Remote Data Concentrators (RDCs).\n- **Bypass/Auto-Off Valve Modules:** Control hydraulic pressure from the Center hydraulic system to the gear actuators. Each module has two enable solenoids; only one needs to operate to open the valve.\n- **Bypass/Off Relays:** These relays inhibit normal valve operation during alternate extension or ground door operations to prevent unintended gear movement.\n- **Electric Brake System:** Comprised of Brake System Control Units (BSCUs), Electric Brake Actuator Controllers (EBACs), and Power Supply Units. There is no hydraulic braking system.\n- **Nose Wheel Steering (NWS) System:** A steer-by-wire system using a NWS Valve Module and actuators. Pilots control it via tiller modules (Captain & First Officer) and rudder pedals, with a disconnect switch available.\n- **Tail Strike Module:** A blade-shaped component on the aft fuselage with two internal wire loops. Damage breaks the wires, triggering EICAS messages (status for one wire, alert for two wires). The module is **not interchangeable** between the 787-8 and 787-9/10.\n\n#### Normal Operation\n\n- **Extension/Retraction:** The LGA/NWS function uses control proximity sensors for sequencing. The sequence is: **Doors open → Uplocks release → Gear extends/retracts → Doors close**.\n    - **787-8:** Gear lever UP starts the door sequence.\n    - **787-9/-10:** Doors open automatically when airborne, before the gear lever is moved.\n- **Hydraulic Control:** The Center hydraulic system provides pressure. The bypass/auto-off valve de-energizes and removes pressure **10 seconds** after the gear is up and doors are closed (auto-off function).\n- **Sensor Redundancy:** Control sensors are in pairs. If a pair disagrees with no failures, the system **will not** proceed to the next sequence step. If one sensor fails, the system uses the good sensor data.\n- **Braking:** Fully electric. Autobrake, parking brake, and pedal inputs are processed by the BSCUs.\n- **NWS:** Steer-by-wire. The tiller provides large steering angles, while rudder pedals provide small angles for runway centerline tracking.\n\n#### Key Specifications\n\n- **Hydraulic System:** Center system for gear actuation.\n- **Electrical Power:** 28V DC for control circuits (RPDUs, solenoids, relays).\n- **Brakes:** Electric (no hydraulic system).\n- **NWS Control:** Steer-by-wire (no mechanical cables).\n- **787-10 Specific:** Semi-Levered Gear (SLG) with dedicated maintenance pages (3 pages total vs. 2 on 787-8/9).\n- **Maintenance Pages:**\n    - **Page 1 (All):** System commands and sensor conditions.\n    - **Page 2 (787-8/9):** Relay/valve positions, truck actuator status.\n    - **Page 2 (787-10):** Shows \"SEMI LEVER GEAR\" tilt status instead of truck actuator.\n    - **Page 3 (787-10 only):** SLG hydraulic pressure, gas pressure, temperature, and valve positions.\n\n#### Limitations\n\n- **Maintenance Safety:** Downlock pins **must** be installed on both MLG and NLG before any maintenance to prevent gear retraction.\n- **Sensor Disagreement:** The system will halt sequencing if a healthy sensor pair disagrees, preventing unsafe operation.\n- **787-10 SLG:** The SLG system is unique to the 787-10 and requires specific maintenance procedures and training. Components are not interchangeable with 787-8/9.\n- **Tail Strike Module:** Not interchangeable between 787-8 and 787-9/10 models.\n- **Door Safety Valve:** Must be in **STOW** for normal door operation; the **SAFE** position prevents doors from closing with hydraulic pressure for maintenance.\n\n#### System Interactions\n\n- **Common Core System (CCS):** The central brain. It hosts the LGA/NWS function, processes all sensor data, and generates EICAS messages and synoptic displays.\n- **Common Data Network (CDN):** The data backbone. The landing gear lever, RDCs, and CCS communicate over this network.\n- **Remote Data Concentrators (RDCs):** Interface between the proximity sensing system and the CDN.\n- **Remote Power Distribution Units (RPDUs):** Execute commands from the CCS by switching 28V DC power to solenoids and relays.\n- **Hydraulic Interface Function (HYDIF):** Manages the interface between the landing gear control system and the Center hydraulic system.\n- **Flight Control System:** Provides priority commands for auto-gap operation and interfaces with the air/ground system.",
+  "keyPoints": [
+    {
+      "title": "1. Electric Brakes (No Hydraulics)",
+      "content": "The B787 is unique in that it uses **electric brakes** instead of traditional hydraulic brakes. There is no hydraulic system for braking. The Brake System Control Units (BSCU) and Electric Brake Actuator Controllers manage the braking force. This is a critical system difference from other Boeing aircraft."
+    },
+    {
+      "title": "2. Steer-by-Wire Nose Wheel Steering (No Cables)",
+      "content": "The Nose Wheel Steering (NWS) system uses **steer-by-wire control**. There are no mechanical cables connecting the tillers or rudder pedals to the steering actuators. The system relies on the Common Core System (CCS) and Remote Electronics Units (REUs) for control."
+    },
+    {
+      "title": "3. No Sequence Valves (Proximity Sensors)",
+      "content": "Unlike previous Boeing aircraft, the B787 landing gear system does **not use hydraulic sequence valves**. Instead, it uses **control proximity sensors** for sequence operation. The Common Core System (CCS) processes sensor inputs to control the gear and door actuation logic."
+    },
+    {
+      "title": "4. Semi-Levered Gear (SLG) on 787-10",
+      "content": "The 787-10 is the only variant with a **Semi-Levered Gear (SLG)** system. This includes a new tilt actuator and a modified MLG strut door. The SLG system has its own dedicated maintenance page (Page 3) and specific components like the SLG lockup valve and isolation valve module."
+    },
+    {
+      "title": "5. Tail Strike Module Failure Logic",
+      "content": "The Tail Strike Module has a specific dual-wire failure logic: if **one wire breaks**, it triggers a **status message** (assumes minor contact). If **both wires break**, it triggers an **EICAS alert message** (assumes a pressure bulkhead compromise). This is a key troubleshooting point."
+    },
+    {
+      "title": "6. EICAS Advisory Logic (Lever vs. Door Disagreement)",
+      "content": "EICAS advisory messages for the landing gear are triggered by a **disagreement between the landing gear lever position and the wheel well door position**. Additionally, faults in the normal landing gear control power or its components will also generate an advisory."
+    },
+    {
+      "title": "7. Maintenance Safety: Downlock Pins",
+      "content": "A critical safety limitation is that **downlock pins must be installed on both the Main Landing Gear (MLG) and Nose Landing Gear (NLG)** during maintenance. This is a mandatory step to prevent accidental gear retraction and ensure ground crew safety."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What type of brake system does the B787 use?",
+      "back": "The B787 uses electric brakes. There is no hydraulic system for braking.",
+      "hint": "Think about the power source for the brakes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "How is the Nose Wheel Steering (NWS) controlled on the B787?",
+      "back": "The NWS uses steer-by-wire control. There are no mechanical cables.",
+      "hint": "Consider how the pilot's input is transmitted to the nose wheel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the function of the Landing Gear Control Lever Module?",
+      "back": "It is used by the flight crew to command gear extension and retraction.",
+      "hint": "This is the primary pilot interface for gear operation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the purpose of downlock pins on the MLG and NLG?",
+      "back": "They are safety equipment items installed during maintenance to prevent the landing gear from retracting.",
+      "hint": "Think about ground safety.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What system provides the control and indication functions for the landing gear and NWS?",
+      "back": "The Common Core System (CCS).",
+      "hint": "This is the central computing system on the B787.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is unique about the landing gear control logic regarding sequence valves?",
+      "back": "The system uses control proximity sensors for sequence operation. There are no sequence valves.",
+      "hint": "Compare to traditional hydraulic sequencing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the Proximity Sensor Data Concentrator (PSDC)?",
+      "back": "It is a component in the proximity sensing system that processes data from proximity sensors.",
+      "hint": "It concentrates data from multiple sensors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What does the Alternate Gear Switch command?",
+      "back": "It commands an alternate gear extension.",
+      "hint": "This is a backup method for extending the gear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the Semi-Levered Gear (SLG) and which B787 variant has it?",
+      "back": "The SLG is a new MLG tilt system, similar to the 777-300ER, and is incorporated on the 787-10.",
+      "hint": "This is a model-specific feature.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "How many Landing Gear Control Maintenance pages does the 787-10 have, and why?",
+      "back": "The 787-10 has 3 pages. The third page is new and applicable only to the 787-10 for Semi Lever Gear data.",
+      "hint": "Count the pages and think about the unique system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the failure logic for the Tail Strike Module when one wire is broken?",
+      "back": "If one wire is broken, it triggers a status message on EICAS, assuming one wire was damaged due to contact.",
+      "hint": "Consider the severity of the failure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Brake System Control Unit (L/R)?",
+      "back": "It controls the electric brakes.",
+      "hint": "This is the brain of the brake system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What does the 'Auto-off system conditions' on the Landing Gear Control Maintenance Page 1 show?",
+      "back": "It shows 'ENGAGED' (10 seconds after gear is up and doors are closed) or 'NOT ENGAGED'.",
+      "hint": "Think about when hydraulic power to the gear is automatically turned off.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the purpose of the Rudder Pedal Disconnect Switch?",
+      "back": "It allows for disconnecting the rudder pedals from nose wheel steering.",
+      "hint": "This is used for steering control on the ground.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the difference in the lower section of Landing Gear Control Maintenance Page 2 between the 787-8/9 and the 787-10?",
+      "back": "On the 787-8/9, it shows 'TRUCK ACTUATOR' information. On the 787-10, it shows 'SEMI LEVER GEAR' information.",
+      "hint": "Think about the different MLG systems.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ATA32_Q01",
+      "type": "multiple_choice",
+      "question": "What type of braking system is used on the B787 landing gear?",
+      "options": [
+        "Hydraulic brakes",
+        "Electric brakes",
+        "Pneumatic brakes",
+        "Mechanical brakes"
+      ],
+      "correctAnswer": "Electric brakes",
+      "explanation": "The B787 uses electric brakes, not hydraulic. There is no hydraulic system for braking.",
+      "difficulty": "easy",
+      "realWorldExample": "When a B787 pilot applies the brakes, electric actuators clamp the brake discs, unlike older aircraft that use hydraulic fluid pressure."
+    },
+    {
+      "id": "ATA32_Q02",
+      "type": "multiple_choice",
+      "question": "How is the Nose Wheel Steering (NWS) system controlled on the B787?",
+      "options": [
+        "Mechanical cables",
+        "Hydraulic valves",
+        "Steer-by-wire",
+        "Pneumatic actuators"
+      ],
+      "correctAnswer": "Steer-by-wire",
+      "explanation": "The NWS system uses steer-by-wire control; there are no mechanical cables.",
+      "difficulty": "easy",
+      "realWorldExample": "When the pilot moves the tiller, an electrical signal is sent to the NWS valve module, which then directs hydraulic fluid to the steering actuators."
+    },
+    {
+      "id": "ATA32_Q03",
+      "type": "multiple_choice",
+      "question": "What is the function of the downlock pins on the MLG and NLG?",
+      "options": [
+        "To lock the gear in the up position",
+        "To prevent gear retraction during maintenance",
+        "To indicate gear position on EICAS",
+        "To provide alternate gear extension"
+      ],
+      "correctAnswer": "To prevent gear retraction during maintenance",
+      "explanation": "Downlock pins are safety equipment items installed during maintenance to prevent the landing gear from retracting.",
+      "difficulty": "easy",
+      "realWorldExample": "Before a mechanic works near the landing gear, downlock pins are inserted into the gear to ensure it cannot accidentally retract."
+    },
+    {
+      "id": "ATA32_Q04",
+      "type": "multiple_choice",
+      "question": "Which component provides the control and indication functions for the landing gear and NWS?",
+      "options": [
+        "Proximity Sensor Data Concentrator (PSDC)",
+        "Remote Data Concentrator (RDC)",
+        "Common Core System (CCS)",
+        "Brake System Control Unit (BSCU)"
+      ],
+      "correctAnswer": "Common Core System (CCS)",
+      "explanation": "The Common Core System (CCS) provides functions for landing gear and NWS control and indications.",
+      "difficulty": "medium",
+      "realWorldExample": "When the pilot moves the landing gear lever, the command is sent via the CDN to the CCS, which then controls the gear valves."
+    },
+    {
+      "id": "ATA32_Q05",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the Semi-Levered Gear (SLG) system on the B787-10?",
+      "options": [
+        "To reduce weight",
+        "To allow the gear to tilt during retraction",
+        "To provide a new MLG tilt system",
+        "To improve braking performance"
+      ],
+      "correctAnswer": "To provide a new MLG tilt system",
+      "explanation": "The 787-10 incorporates a Semi-Levered Gear (SLG) system, which is a new MLG tilt system that includes a new tilt actuator and modified MLG strut door.",
+      "difficulty": "medium",
+      "realWorldExample": "The SLG system on the 787-10 allows the main gear to tilt during takeoff, helping to reduce drag and improve fuel efficiency."
+    },
+    {
+      "id": "ATA32_Q06",
+      "type": "multiple_choice",
+      "question": "What triggers an EICAS Advisory message related to the landing gear?",
+      "options": [
+        "Gear is down and locked",
+        "Disagreement between gear lever position and wheel well door position",
+        "Low hydraulic pressure",
+        "Brake temperature high"
+      ],
+      "correctAnswer": "Disagreement between gear lever position and wheel well door position",
+      "explanation": "Advisory messages are triggered by a disagreement between the landing gear lever position and the wheel well door position.",
+      "difficulty": "medium",
+      "realWorldExample": "If the gear lever is selected UP but the main gear doors remain open, an advisory message will appear on EICAS."
+    },
+    {
+      "id": "ATA32_Q07",
+      "type": "multiple_choice",
+      "question": "How many Landing Gear Control Maintenance pages does the B787-10 have?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "explanation": "The 787-10 has 3 Landing Gear Control Maintenance pages, while the 787-8 and 787-9 have 2.",
+      "difficulty": "medium",
+      "realWorldExample": "A technician troubleshooting a semi-levered gear issue on a 787-10 would access page 3 of the Landing Gear Control Maintenance pages."
+    },
+    {
+      "id": "ATA32_Q08",
+      "type": "multiple_choice",
+      "question": "What does the 'TILT' indication on page 2 of the Landing Gear Control Maintenance pages for a 787-10 refer to?",
+      "options": [
+        "Truck actuator tilt",
+        "Semi Lever Gear tilt",
+        "Door tilt",
+        "Strut tilt"
+      ],
+      "correctAnswer": "Semi Lever Gear tilt",
+      "explanation": "On the 787-10, page 2 shows 'Semi lever gear: TILT or NOT TILT' instead of the truck actuator information seen on the 787-8/9.",
+      "difficulty": "hard",
+      "realWorldExample": "During a post-flight check, a mechanic sees 'TILT' on page 2, indicating the semi-levered gear system is in the tilted position."
+    },
+    {
+      "id": "ATA32_Q09",
+      "type": "multiple_choice",
+      "question": "What is the function of the Tail Strike Module?",
+      "options": [
+        "To prevent tail strikes",
+        "To indicate an airplane tail strike",
+        "To activate the autobrake system",
+        "To control the nose wheel steering"
+      ],
+      "correctAnswer": "To indicate an airplane tail strike",
+      "explanation": "The tail strike module indicates an airplane tail strike. It is the only component of the tail strike protection system.",
+      "difficulty": "medium",
+      "realWorldExample": "If the tail of the aircraft contacts the runway during takeoff, the tail strike module will send a signal to the CCS, triggering an EICAS message."
+    },
+    {
+      "id": "ATA32_Q10",
+      "type": "multiple_choice",
+      "question": "What happens if one of the two internal wires in the Tail Strike Module breaks?",
+      "options": [
+        "No indication",
+        "An EICAS alert message is triggered",
+        "A status message is triggered on EICAS",
+        "The landing gear is automatically extended"
+      ],
+      "correctAnswer": "A status message is triggered on EICAS",
+      "explanation": "If one wire breaks, a status message is triggered on EICAS (assumes one wire damaged due to contact). If two wires break, an EICAS alert message is triggered.",
+      "difficulty": "hard",
+      "realWorldExample": "After a suspected tail strike, the flight crew sees a status message on EICAS. Maintenance finds one broken wire in the tail strike module."
+    },
+    {
+      "id": "ATA32_Q11",
+      "type": "multiple_choice",
+      "question": "What type of sensors are used for the landing gear sequence operation?",
+      "options": [
+        "Limit switches",
+        "Proximity sensors",
+        "Pressure switches",
+        "Temperature sensors"
+      ],
+      "correctAnswer": "Proximity sensors",
+      "explanation": "The system uses control proximity sensors for sequence operation. There are no sequence valves.",
+      "difficulty": "medium",
+      "realWorldExample": "When the gear is selected up, proximity sensors detect when the gear is fully retracted and signal the doors to close."
+    },
+    {
+      "id": "ATA32_Q12",
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT a component of the nose wheel steering system?",
+      "options": [
+        "NWS Tiller Module",
+        "NWS REU",
+        "Rudder Pedal Disconnect Switch",
+        "Brake System Control Unit"
+      ],
+      "correctAnswer": "Brake System Control Unit",
+      "explanation": "The Brake System Control Unit is part of the brake system, not the nose wheel steering system.",
+      "difficulty": "easy",
+      "realWorldExample": "When the pilot uses the tiller to steer, the signal goes through the NWS REU, not the Brake System Control Unit."
+    },
+    {
+      "id": "ATA32_Q13",
+      "type": "multiple_choice",
+      "question": "What does the 'AUTO-OFF' condition 'ENGAGED' indicate on the Landing Gear Control Maintenance page?",
+      "options": [
+        "The gear is in transit",
+        "The autobrake is active",
+        "The auto-off system is active 10 seconds after gear is up and doors are closed",
+        "The alternate gear extension is engaged"
+      ],
+      "correctAnswer": "The auto-off system is active 10 seconds after gear is up and doors are closed",
+      "explanation": "The auto-off system conditions show 'ENGAGED' 10 seconds after gear is up and doors are closed, or 'NOT ENGAGED'.",
+      "difficulty": "hard",
+      "realWorldExample": "After takeoff, a mechanic checks the maintenance page and sees 'ENGAGED' under auto-off, confirming the hydraulic system has been depowered."
+    },
+    {
+      "id": "ATA32_Q14",
+      "type": "multiple_choice",
+      "question": "What is the function of the Alternate Gear Switch?",
+      "options": [
+        "To command normal gear retraction",
+        "To command an alternate gear extension",
+        "To test the gear warning system",
+        "To reset the gear control system"
+      ],
+      "correctAnswer": "To command an alternate gear extension",
+      "explanation": "The Alternate Gear Switch is used to command an alternate gear extension.",
+      "difficulty": "easy",
+      "realWorldExample": "If the normal landing gear extension fails, the pilot can use the Alternate Gear Switch to extend the gear using an alternate system."
+    },
+    {
+      "id": "ATA32_Q15",
+      "type": "true_false",
+      "question": "The B787 landing gear system uses sequence valves for gear and door operation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The system uses control proximity sensors for sequence operation. There are no sequence valves.",
+      "difficulty": "medium",
+      "realWorldExample": "Unlike older aircraft that rely on hydraulic sequence valves, the B787 uses electronic proximity sensors to control the gear and door sequencing."
+    },
+    {
+      "id": "ATA32_Q16",
+      "type": "true_false",
+      "question": "The B787-8 and B787-9 have the same number of Landing Gear Control Maintenance pages as the B787-10.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The 787-8 and 787-9 have 2 pages, while the 787-10 has 3 pages.",
+      "difficulty": "easy",
+      "realWorldExample": "A technician working on a 787-8 will only see two pages of landing gear maintenance data, while a 787-10 technician will see three."
+    },
+    {
+      "id": "ATA32_Q17",
+      "type": "true_false",
+      "question": "The Tail Strike Module interfaces with the Common Core System (CCS) through Remote Data Concentrators (RDCs).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The tail strike module interfaces with the CCS through RDCs.",
+      "difficulty": "medium",
+      "realWorldExample": "When a tail strike occurs, the signal from the tail strike module is sent to an RDC, which then communicates the data to the CCS for processing."
+    },
+    {
+      "id": "ATA32_Q18",
+      "type": "fill_blank",
+      "question": "The B787 landing gear system uses ________ power for actuation (extension/retraction).",
+      "options": [],
+      "correctAnswer": "hydraulic",
+      "explanation": "The landing gear system uses hydraulic power for actuation (extension/retraction).",
+      "difficulty": "easy",
+      "realWorldExample": "When the landing gear lever is moved, hydraulic pressure is directed to the gear actuators to extend or retract the gear."
+    },
+    {
+      "id": "ATA32_Q19",
+      "type": "fill_blank",
+      "question": "The landing gear control lever module and other systems communicate via the ________.",
+      "options": [],
+      "correctAnswer": "Common Data Network (CDN)",
+      "explanation": "The landing gear control lever module and other systems communicate via the Common Data Network (CDN).",
+      "difficulty": "medium",
+      "realWorldExample": "When the pilot moves the landing gear lever, the command is sent as a digital signal over the CDN to the CCS."
+    },
+    {
+      "id": "ATA32_Q20",
+      "type": "fill_blank",
+      "question": "The B787-10 incorporates a ________ system, which is a new MLG tilt system.",
+      "options": [],
+      "correctAnswer": "Semi-Levered Gear (SLG)",
+      "explanation": "The 787-10 incorporates a Semi-Levered Gear (SLG) system, which is a new MLG tilt system.",
+      "difficulty": "medium",
+      "realWorldExample": "The SLG system on the 787-10 allows the main gear to tilt during takeoff, reducing drag and improving performance."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 32 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Maximum tire speed",
+      "value": "225",
+      "condition": "Maximum ground speed for tire operation",
+      "unit": "mph"
+    },
+    {
+      "parameter": "Maximum tire speed",
+      "value": "195",
+      "condition": "Maximum ground speed for tire operation (alternate value)",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Maximum crosswind component for landing",
+      "value": "35",
+      "condition": "Dry runway, flaps 30 or 25",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Maximum crosswind component for landing",
+      "value": "25",
+      "condition": "Wet runway, flaps 30 or 25",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Maximum tailwind component for takeoff and landing",
+      "value": "10",
+      "condition": "All runways",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Maximum operating altitude for landing gear extension/retraction",
+      "value": "25000",
+      "condition": "Normal operation",
+      "unit": "feet"
+    },
+    {
+      "parameter": "Maximum airspeed for landing gear extension/retraction",
+      "value": "270",
+      "condition": "Normal operation",
+      "unit": "knots (KIAS)"
+    },
+    {
+      "parameter": "Maximum airspeed for landing gear extended",
+      "value": "320",
+      "condition": "Maximum gear extended speed (VLE)",
+      "unit": "knots (KIAS)"
+    },
+    {
+      "parameter": "Maximum tire inflation pressure",
+      "value": "235",
+      "condition": "Cold tire, maximum",
+      "unit": "psi"
+    },
+    {
+      "parameter": "Minimum brake wear pin length",
+      "value": "0.20",
+      "condition": "Minimum allowable before replacement",
+      "unit": "inches"
+    }
+  ]
+}

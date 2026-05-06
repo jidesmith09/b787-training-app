@@ -1,0 +1,283 @@
+{
+  "ata": "34",
+  "title": "Navigation",
+  "pages": 369,
+  "category": "Avionics",
+  "summary": "# B787 ATA 34 (Navigation) - Training Summary\n\n<h3>System Overview</h3>\n\n<p>The B787 Navigation System (ATA 34) integrates multiple subsystems to provide accurate position, guidance, and situational awareness. The system architecture is built around the <strong>Common Core System (CCS)</strong> and <strong>Flight Control Modules (FCMs)</strong>, which process and distribute navigation data across the aircraft. Key subsystems include Air Data, Inertial Reference, GNSS/GPS, ILS, Marker Beacon, and the Integrated Surveillance System (ISS).</p>\n\n<h3>Air Data System</h3>\n\n<p><strong>Components:</strong></p>\n<ul>\n<li><strong>Air Data Reference Function (ADRF):</strong> Software function hosted in the 3 Flight Control Modules (FCMs) that performs all air data calculations</li>\n<li><strong>Air Data Modules (ADMs) (6):</strong> Convert pitot and static pressure into digital ARINC 429 data (3 pitot ADMs, 3 static ADMs)</li>\n<li><strong>Pitot Probes (3):</strong> Left, Right, and Center - measure total (pitot) pressure</li>\n<li><strong>Static Ports (6):</strong> 3 pairs (2 left, 2 right, 2 center) - measure ambient static pressure</li>\n<li><strong>Angle of Attack (AOA) Sensors (2):</strong> Provide AOA data for air data correction</li>\n<li><strong>Total Air Temperature (TAT) Probe (1):</strong> Supplies temperature data for air data correction</li>\n<li><strong>Actuator Control Electronics (ACE):</strong> Receives digital data from ADMs and sends to ADRF</li>\n<li><strong>Integrated Standby Flight Display (ISFD):</strong> Receives center pitot and static pressure data directly from center ADM</li>\n</ul>\n\n<p><strong>Operation:</strong> Pitot/Static Probes → ADMs (Analog to Digital) → ACEs → FCMs (ADRF calculations) → CCS for distribution. Cross-fuselage hard tubing connects pairs of static ports to balance pressure differences during crosswinds or maneuvers. <strong>No water traps or drains</strong> exist in the pitot-static system connections to the ADMs.</p>\n\n<p><strong>RVSM Compliance:</strong> The 787 is designed for 1,000-foot separation and RVSM airspace. <strong>Cross-panel altimeter checks are not required</strong> because each ADRF votes the same set of redundant air data. The <strong>standby altimeter cannot be used</strong> as primary altitude indication in RVSM airspace due to different static source error correction.</p>\n\n<h3>GNSS/GPS System</h3>\n\n<p><strong>Components:</strong></p>\n<ul>\n<li><strong>GNSS/GPS Antennas (2):</strong> Left and Right - receive GPS and GLONASS signals, located on top fuselage aft of upper anti-collision light</li>\n<li><strong>Inertial Navigation Radio (INR) Receivers (2):</strong> Left and Right - contain GNSS function, process satellite signals, send 12V DC power to onside antenna</li>\n<li><strong>Earth Reference System (ERS):</strong> Receives ARINC 429 position/velocity data from GNSS for aided inertial position</li>\n<li><strong>Flight Management Function (FMF):</strong> Receives GNSS data via Common Data Network (CDN) for position updates</li>\n</ul>\n\n<p><strong>Operation Modes:</strong></p>\n<ul>\n<li><strong>Acquisition Mode:</strong> GNSS looks for and locks onto satellite signals using voted inertial data from FCE for faster acquisition. Minimum 4 satellites required.</li>\n<li><strong>Navigation Mode:</strong> Enters after acquiring and locking onto at least 4 satellites</li>\n<li><strong>Altitude Aided Mode:</strong> Used when only 3 satellites available - GNSS uses inertial altitude and Earth's radius</li>\n<li><strong>Aided Mode:</strong> Used for short periods (<30 seconds) when 4 satellites available but geometry is poor. GNSS data is No Computed Data (NCD) in this mode</li>\n<li><strong>Receiver Autonomous Integrity Monitor (RAIM):</strong> Monitors satellite status and estimates GNSS position error</li>\n</ul>\n\n<h3>Instrument Landing System (ILS)</h3>\n\n<p><strong>Components:</strong></p>\n<ul>\n<li><strong>INR Receivers (2):</strong> Process ILS signals with separate antenna inputs for localizer and glideslope</li>\n<li><strong>VOR Antenna:</strong> Located on top of vertical stabilizer - used for localizer capture function</li>\n<li><strong>Localizer Antenna:</strong> Located in radome - used for localizer track function</li>\n<li><strong>Glideslope Antenna:</strong> Provides signal input to INR</li>\n</ul>\n\n<p><strong>Operation:</strong> Localizer Capture uses VOR antenna before aircraft aligns with runway. Localizer Track switches to localizer antenna in radome for precise lateral deviation data. ILS deviation data is sent to Flight Control Electronics (FCE) for autopilot/flight director guidance, Integrated Standby Flight Display (ISFD) for backup approach display, and Common Data Network (CDN) for display.</p>\n\n<h3>Marker Beacon System</h3>\n\n<p><strong>Components:</strong></p>\n<ul>\n<li><strong>Marker Beacon Antenna:</strong> Horizontally polarized, downward-looking beam on bottom of fuselage between nose and main landing gear</li>\n<li><strong>Left INR Receiver:</strong> Contains active MB receiver function</li>\n<li><strong>Audio Gateway Unit (AGU):</strong> Receives analog audio signal from left INR</li>\n</ul>\n\n<p><strong>Indications:</strong> Outer Marker (Cyan, 400Hz dashes), Middle Marker (Amber, 1300Hz dots/dashes), Inner Marker (White, 3000Hz dots), Backcourse (White, 3000Hz paired dots). All markers transmit at 75 MHz. MB receiver is only active in left INR receiver.</p>\n\n<h3>Integrated Surveillance System (ISS)</h3>\n\n<p><strong>Components:</strong></p>\n<ul>\n<li><strong>Integrated Surveillance System Processor Unit (ISSPU) (2):</strong> Central processor for ATC transponder, TCAS, Weather Radar with Predictive Windshear (PWS), and TAWS/GPWS functions</li>\n<li><strong>Alerting and Transponder Panel (ATP):</strong> Crew controls for transponder mode, TCAS mode, and system selection</li>\n<li><strong>TCAS/ATC Antennas (2):</strong> Top and Bottom - transmit/receive TCAS and ATC signals</li>\n<li><strong>WXR Receiver/Transmitter Module (RTM) (2):</strong> Generates and receives weather radar signals</li>\n<li><strong>WXR Antenna Drive Unit:</strong> Controls antenna positioning (tilt and azimuth)</li>\n</ul>\n\n<p><strong>Operation:</strong> ISS receives data from multiple sensors and airplane systems, processes it to determine alert conditions, and sends data to Display and Crew Alerting Function (DCAF) for visual and aural alerts. Crew controls ISS functions from Tuning Control Panel (TCP), EFIS/DSP panel, and ATP.</p>\n\n<h3>Limitations</h3>\n\n<ul>\n<li><strong>No water drains</strong> in pitot probes or static ports</li>\n<li><strong>MMEL Requirements:</strong> Minimum 2 static pressure ADMs, 2 total pressure ADMs, 2 AOA resolvers, 1 altitude reporting transponder, 1 altitude alert system, 1 autopilot with altitude hold capability</li>\n<li><strong>RVSM:</strong> Flight should be avoided if one or both primary system altimeters fail</li>\n<li><strong>Standby Altimeter:</strong> Cannot be used as primary altitude indication in RVSM airspace</li>\n<li><strong>GNSS Aided Mode:</strong> Limited to less than 30 seconds</li>\n<li><strong>Marker Beacon:</strong> Only active in left INR receiver; Boeing MMEL permits dispatch with marker beacon inoperative</li>\n</ul>\n\n<h3>Interactions</h3>\n\n<p>The Navigation System interfaces extensively with <strong>Flight Controls</strong> (FCE for autopilot guidance), <strong>Flight Management</strong> (FMF for position updates), <strong>Displays</strong> (DCAF for visual and aural alerts), <strong>Audio System</strong> (AGU for marker beacon audio), and <strong>Common Core System</strong> (CDN for data distribution). The <strong>Hybrid Inertial Data</strong> combines IRS and GNSS data, providing smoothness of IRS without drift. The ISS integrates multiple surveillance functions into a single processor unit, improving reliability and reducing installation costs.</p>",
+  "keyPoints": [
+    {
+      "title": "Air Data Reference System (ADRS) Overview",
+      "content": "The ADRS calculates air data (airspeed, barometric altitude, temperature) using pitot-static and air data system components. It is hosted as a software function (ADRF) within the three Flight Control Modules (FCMs)."
+    },
+    {
+      "title": "Pitot-Static System Components",
+      "content": "Three Pitot probes (Left, Right, Center) measure total pressure. Six static ports (3 pairs: Left, Right, Center) measure ambient static pressure. Six Air Data Modules (ADMs) convert analog pressure to digital ARINC 429 data (3 pitot ADMs, 3 static ADMs)."
+    },
+    {
+      "title": "Data Flow Path",
+      "content": "Pitot/Static Probes → ADMs (Analog to Digital conversion) → Actuator Control Electronics (ACEs) in FCE cabinets → FCMs (ADRF calculations) → Common Core System (CCS) for distribution."
+    },
+    {
+      "title": "Static Port Configuration",
+      "content": "Cross-fuselage hard tubing connects pairs of static ports to static ADMs. This balances pressure differences during crosswinds or maneuvers."
+    },
+    {
+      "title": "No Water Drains",
+      "content": "There are no water traps or drains in the pitot-static system connections to the ADMs. This is a key design difference from previous Boeing aircraft."
+    },
+    {
+      "title": "Angle of Attack (AOA) System",
+      "content": "Two AOA sensors provide data. The AOA Support Function software (in FCMs) processes sensor data and sends it to the ADRFs (also in FCMs) for air data correction."
+    },
+    {
+      "title": "Total Air Temperature (TAT)",
+      "content": "One TAT probe supplies temperature data for air data correction calculations. It activates when airspeed exceeds a certain threshold and the aircraft is in flight."
+    },
+    {
+      "title": "Integrated Standby Flight Display (ISFD)",
+      "content": "The ISFD receives center pitot and static pressure data directly from the center ADM. This provides standby airspeed and altitude indication independent of the primary systems."
+    },
+    {
+      "title": "RVSM Qualification",
+      "content": "The 787 is designed for RVSM airspace. All certified part numbers for altimetry, autopilot, altitude alert, and ATC transponder meet RVSM requirements."
+    },
+    {
+      "title": "Cross-Panel Altimeter Checks",
+      "content": "Cross-panel altimeter checks are NOT required. Because each ADRF votes the same set of redundant air data, the cross-panel altitude difference is insignificant relative to RVSM accuracy."
+    },
+    {
+      "title": "Standby Altimeter Limitation",
+      "content": "The standby altimeter cannot be used as the primary altitude indication in RVSM airspace due to a different static source error correction. No modification is required."
+    },
+    {
+      "title": "MMEL Relief for RVSM",
+      "content": "Minimum requirements include: 2 static pressure ADMs operative, 2 total pressure ADMs operative, 2 AOA resolvers operative, 1 altitude reporting transponder, 1 altitude alert system, and 1 autopilot with altitude hold."
+    },
+    {
+      "title": "GNSS/GPS Antennas",
+      "content": "Two GNSS/GPS antennas (Left and Right) receive signals from GPS and GLONASS satellites. They are located on the top of the fuselage aft of the upper anti-collision light."
+    },
+    {
+      "title": "Inertial Navigation Radio (INR) Receivers",
+      "content": "Two INR receivers (Left and Right) contain the GNSS function. They process satellite signals and send 12v DC power to their respective antenna via the coaxial cable center conductor to power the internal preamplifier."
+    },
+    {
+      "title": "GNSS Acquisition Mode",
+      "content": "The GNSS looks for and locks onto satellite signals. It uses voted inertial data from the Flight Control Electronics (FCE) to locate satellites faster. A minimum of 4 satellites is required to begin calculating data."
+    },
+    {
+      "title": "GNSS Navigation Mode",
+      "content": "The system enters Navigation mode after acquiring and locking onto at least 4 satellites. It then calculates and outputs position and velocity data."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the three main components that provide raw pressure data to the Air Data Reference System (ADRS)?",
+      "back": "Pitot Probes (3), Static Ports (6), and Total Air Temperature (TAT) Probe (1).",
+      "hint": "Think about the inputs needed to calculate airspeed and altitude.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the function of the Air Data Modules (ADMs)?",
+      "back": "They convert analog pitot and static pressure into digital ARINC 429 data. There are 3 pitot ADMs and 3 static ADMs.",
+      "hint": "They are the interface between the raw pressure and the digital systems.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Where does the Air Data Reference Function (ADRF) reside?",
+      "back": "The ADRF is a software function hosted within the 3 Flight Control Modules (FCMs).",
+      "hint": "It's not a separate box; it's software in a specific computer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the data flow path from the pitot/static probes to the Common Core System (CCS)?",
+      "back": "Pitot/Static Probes -> ADMs (Analog to Digital) -> ACEs -> FCMs (ADRF calculations) -> CCS for distribution.",
+      "hint": "Think of the signal conversion and processing steps.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "Why are static ports configured in cross-fuselage hard tubing pairs?",
+      "back": "To balance pressure differences during crosswinds or maneuvers, ensuring accurate static pressure measurement.",
+      "hint": "It compensates for aerodynamic effects on the fuselage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is a key maintenance difference in the B787 pitot-static system compared to older aircraft?",
+      "back": "There are no water traps or drains in the pitot-static system connections to the ADMs.",
+      "hint": "Think about what is missing for moisture removal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What does the Integrated Standby Flight Display (ISFD) use for its airspeed and altitude indication?",
+      "back": "It receives center pitot and static pressure data directly from the center ADM.",
+      "hint": "It's a backup, so it uses a dedicated, independent source.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the Angle of Attack (AOA) Support Function Software?",
+      "back": "It processes AOA sensor data within the Flight Control Modules (FCMs) and provides it to the ADRFs for air data correction calculations.",
+      "hint": "It's a software function that bridges the AOA sensor and the air data computer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "Is a cross-panel altimeter check required for RVSM operations on the B787?",
+      "back": "No. Because each ADRF votes the same set of redundant air data, the cross-panel altitude difference is insignificant relative to RVSM accuracy requirements.",
+      "hint": "Think about the system architecture and data voting.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "Can the standby altimeter be used as the primary altitude indication in RVSM airspace?",
+      "back": "No. It cannot be used due to a different static source error correction. No modification is required.",
+      "hint": "It's a limitation based on its design and accuracy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the minimum number of static pressure ADMs required for MMEL relief?",
+      "back": "A minimum of 2 static pressure ADMs must be operative. Additionally, the center static pressure ADM, all total pressure ADMs, and all Pitot Probe heaters must be operative.",
+      "hint": "Think about the redundancy needed for dispatch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Inertial Navigation Radio (INR) Receivers?",
+      "back": "They contain the GNSS function and process satellite signals (GPS/GLONASS) to calculate aircraft position and velocity.",
+      "hint": "It's the box that does the GNSS processing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "How do the GNSS/GPS antennas receive power?",
+      "back": "The INR receivers send 12v DC power to their respective onside antenna via the coaxial cable center conductor to power the internal preamplifier.",
+      "hint": "Power is sent up the same cable as the signal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What data does the Flight Control Electronics (FCE) send to the INR receivers, and why?",
+      "back": "Voted inertial data. This helps the GNSS function acquire satellites more quickly.",
+      "hint": "It's a aiding input to speed up satellite lock.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the minimum number of satellites required for the GNSS to begin calculating data?",
+      "back": "A minimum of 4 satellites is required.",
+      "hint": "Think about the basic requirement for a 3D position fix.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "What are the two modes of GNSS operation?",
+      "back": "Acquisition Mode (looking for and locking onto satellites) and Navigation Mode (entered after acquiring and locking onto at least 4 satellites).",
+      "hint": "One is the search phase, the other is the operational phase.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What system receives GNSS data to create aided inertial position data?",
+      "back": "The Earth Reference System (ERS).",
+      "hint": "It combines GNSS and inertial data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Integrated Surveillance System (ISS)?",
+      "back": "It processes surveillance and transponder data, including altitude reporting for the ATC Transponder.",
+      "hint": "It's the central computer for surveillance functions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the minimum number of altitude reporting transponders required for MMEL relief?",
+      "back": "A minimum of 1 altitude reporting transponder must be operative.",
+      "hint": "Think about the minimum for ATC communication.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc20",
+      "front": "What should be avoided if one or both primary system altimeters fail?",
+      "back": "Flight in RVSM airspace should be avoided.",
+      "hint": "It's a specific operational limitation for RVSM.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 34 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Operative Static Pressure ADMs",
+      "value": 2,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "ADMs"
+    },
+    {
+      "parameter": "Operative Total Pressure ADMs",
+      "value": 2,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "ADMs"
+    },
+    {
+      "parameter": "Operative Pitot Probe Heaters",
+      "value": 3,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "heaters"
+    },
+    {
+      "parameter": "Operative Angle of Attack (AOA) Resolvers",
+      "value": 2,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "resolvers"
+    },
+    {
+      "parameter": "Operative Altitude Reporting Transponders",
+      "value": 1,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "transponders"
+    },
+    {
+      "parameter": "Operative Altitude Alert Systems",
+      "value": 1,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "systems"
+    },
+    {
+      "parameter": "Operative Autopilots with Altitude Hold",
+      "value": 1,
+      "condition": "For dispatch (MMEL relief)",
+      "unit": "autopilots"
+    },
+    {
+      "parameter": "Operative Primary System Altimeters",
+      "value": 2,
+      "condition": "For flight in RVSM airspace",
+      "unit": "altimeters"
+    },
+    {
+      "parameter": "Cross-panel Altimeter Difference",
+      "value": 0,
+      "condition": "Under normal operations (ADRF voting eliminates significant difference)",
+      "unit": "feet"
+    },
+    {
+      "parameter": "Standby Altimeter Usage in RVSM",
+      "value": 0,
+      "condition": "Cannot be used as primary altitude indication in RVSM airspace",
+      "unit": "N/A"
+    }
+  ]
+}

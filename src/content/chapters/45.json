@@ -1,0 +1,217 @@
+{
+  "ata": "45",
+  "title": "Central Maintenance",
+  "pages": 248,
+  "category": "Avionics",
+  "summary": "<h3>B787 ATA 45 – Central Maintenance System (CMS) Training Summary</h3>\n\n<p>This summary covers the key aspects of the B787 Central Maintenance System (CMS), focusing on system overview, components, operation, specifications, limitations, and interactions with other aircraft systems. This information is critical for understanding how the CMS supports maintenance troubleshooting and flight deck effect (FDE) correlation.</p>\n\n<h3>System Overview</h3>\n<p>The Central Maintenance Computing Function (CMCF) is the core of the CMS. It is a hosted software application within the Common Core System (CCS), residing in a General Processing Module (GPM) in both the Left and Right Common Computing Resource (CCR) cabinets. The CMCF collects, correlates, stores, and displays fault data for most airplane systems. It also provides interfaces for ground tests, system configuration checks, engine balancing, and proximity sensor rigging. Only one CMCF operates at a time; the other serves as a backup.</p>\n\n<h3>Key Components and Functions</h3>\n<ul>\n    <li><strong>CMCF (Central Maintenance Computing Function):</strong> The primary function that receives, processes, and displays fault reports (Maintenance Messages, or MMs). It correlates Flight Deck Effects (FDEs) with MMs.</li>\n    <li><strong>FMCF (Flight Management Computer Function):</strong> Provides flight phase data to the CMCF to determine transitions (e.g., Enroute, Descent, Approach).</li>\n    <li><strong>DCAF (Display Crew Alerting Function):</strong> Sends FDE data to the CMCF when a Flight Deck Effect occurs.</li>\n    <li><strong>FDE (Flight Deck Effect):</strong> An alert to the flight crew indicating a condition related to safe operation (e.g., EICAS messages, PFD failure flags).</li>\n    <li><strong>MM (Maintenance Message):</strong> Data sent by airplane systems to the CMCF when a fault is found. Used by ground crew for troubleshooting.</li>\n    <li><strong>MO (Maintenance Memo):</strong> Shows when a fault-tolerant system has a fault but did not cause an FDE. Displayed in EXTENDED MAINTENANCE menus.</li>\n    <li><strong>SMT (Scheduled Maintenance Task):</strong> Shows when a time or cycle limit occurs in a system. Displayed in EXTENDED MAINTENANCE menus.</li>\n    <li><strong>MCDF (Maintenance Control Display Function):</strong> An application on the Maintenance Laptop (ML) that provides access to airplane functions, including CMCF.</li>\n    <li><strong>EFB DU (Electronic Flight Bag Display Unit):</strong> A portable display used to access the CMCF.</li>\n    <li><strong>MFD (Multifunction Display):</strong> A fixed cockpit display used to access a limited set of CMCF functions.</li>\n    <li><strong>ML (Maintenance Laptop):</strong> A portable computer used to access the full CMCF suite.</li>\n</ul>\n\n<h3>Operation and Interfaces</h3>\n<ul>\n    <li><strong>Communication:</strong> The CMCF communicates with airplane systems over the Common Data Network (CDN).</li>\n    <li><strong>Data Correlation:</strong> Correlates system faults with FDEs received from the DCAF. Non-correlated faults (e.g., in fault-tolerant systems) are shown only in EXTENDED MAINTENANCE menus.</li>\n    <li><strong>Display Interfaces:</strong> CMCF data can be shown on MFDs, EFBs, and the ML.</li>\n    <li><strong>Reporting:</strong> Creates and sends reports to the File Server Module (FSM) for storage and to the data communication function for ACARS data reports.</li>\n    <li><strong>Ground Test Prerequisite:</strong> For most CMCF ground tests, the <strong>P5 overhead GND TEST switch</strong> must be in the <strong>ENABLE</strong> or <strong>DATA LOAD/ENABLE</strong> position.</li>\n    <li><strong>Starting CMCF on EFB DU:</strong> Access via the EFB Main Menu, then the EFB System Page, then the CMCF icon.</li>\n    <li><strong>Starting CMCF on ML:</strong> Connect ML to airplane, select the MCDF icon, then AIRPLANE FUNCTIONS, then the CMCF hyperlink.</li>\n    <li><strong>Exiting CMCF on MFD:</strong> Use any top row selection on the MAINT menu (SYS MENU, MAINT DATA PGS, LATCHED MSG ERASE, MAINT CTRL PGS). EXIT MAINTENANCE does not show on the MFD.</li>\n</ul>\n\n<h3>Specifications and Limitations</h3>\n<ul>\n    <li><strong>Simultaneous Sessions:</strong> The CMCF is limited to <strong>4 simultaneous sessions</strong>.</li>\n    <li><strong>FDE Types:</strong> Correlated faults include EICAS messages, PFD failure flags, ND failure flags, PDS maintenance page auto events, and EICAS engine exceedence indications.</li>\n    <li><strong>Data Storage:</strong> Fault data is stored based on flight phases and flight legs.</li>\n    <li><strong>Non-Correlated MMs:</strong> If fault data exists without an FDE, the MM is shown only in <strong>EXTENDED MAINTENANCE</strong> menus.</li>\n    <li><strong>FDEs without System Faults:</strong> Conditions like engine shutdown or low hydraulic pressure can cause an FDE with no corresponding system fault data. The CMCF shows the FDE with the fault code but does not correlate a MM.</li>\n    <li><strong>Ground Test Availability:</strong> Only airplane systems with ground tests are shown in the ATA system list box. Ground tests are inhibited when the ML has a wireless initial or limited connection.</li>\n    <li><strong>HELP and REPORT Selections:</strong> These are <strong>NOT available on the MFD</strong>.</li>\n</ul>\n\n<h3>Interactions with Other Systems</h3>\n<ul>\n    <li><strong>FMCF:</strong> Provides flight phase data for CMCF transitions (e.g., Enroute, Descent, Approach).</li>\n    <li><strong>DCAF:</strong> Sends FDE data to the CMCF for correlation.</li>\n    <li><strong>FSM:</strong> Receives and stores reports from the CMCF.</li>\n    <li><strong>ACMF (Airplane Condition Monitoring Function):</strong> The Data Gathering Application (DGA) collects data for both the CMCF and ACMF.</li>\n    <li><strong>CDN:</strong> The network over which the CMCF communicates with airplane systems.</li>\n</ul>\n\n<h3>Memory Items / Critical Knowledge</h3>\n<ul>\n    <li><strong>No specific Memory Items</strong> are listed for ATA 45. The system is a maintenance tool, not a flight-critical immediate action system.</li>\n    <li><strong>Key Instructor Point:</strong> The CMCF is a software function, not a dedicated LRU. It is hosted in the CCR cabinets.</li>\n    <li><strong>Key Instructor Point:</strong> The GND TEST switch on the P5 overhead must be in ENABLE for ground tests.</li>\n    <li><strong>Key Instructor Point:</strong> Non-correlated MMs (no FDE) are only shown in EXTENDED MAINTENANCE menus.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the CMCF and where is it hosted?",
+      "back": "The Central Maintenance Computing Function (CMCF) is a hosted software application within the Common Core System (CCS). It resides in a General Processing Module (GPM) in both the Left and Right Common Computing Resource (CCR) cabinets.",
+      "hint": "Think software, not a box.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the primary function of the CMCF?",
+      "back": "To collect, correlate, store, and display fault data for most airplane systems.",
+      "hint": "Four key verbs: collect, correlate, store, display.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the function of the Data Gathering Application (DGA)?",
+      "back": "It is software in the CCR cabinets that collects data for both the CMCF and the Airplane Condition Monitoring Function (ACMF).",
+      "hint": "It serves two masters: CMCF and ACMF.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What does the Display Crew Alerting (DCA) function provide to the CMCF?",
+      "back": "The DCA function sends Flight Deck Effect (FDE) data to the CMCF for fault correlation.",
+      "hint": "It tells the CMCF what the pilots saw.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "How many CMCF sessions can operate simultaneously?",
+      "back": "The CMCF is limited to 4 simultaneous sessions.",
+      "hint": "A hard limit for concurrent users.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What switch must be in the ENABLE position for most CMCF ground tests?",
+      "back": "The P5 overhead GND TEST switch must be in the ENABLE or DATA LOAD/ENABLE position.",
+      "hint": "Located on the overhead panel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc7",
+      "front": "What is a Flight Deck Effect (FDE)?",
+      "back": "An alert to the flight crew indicating a condition related to safe operation. The ground crew must find the cause.",
+      "hint": "What the crew sees; the maintenance crew finds the cause.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What is a Maintenance Message (MM)?",
+      "back": "Data sent by airplane systems to the CMCF when a fault is found, used by ground crew for troubleshooting.",
+      "hint": "The system's way of telling maintenance 'I have a problem'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is a Maintenance Memo (MO) and where is it displayed?",
+      "back": "A Maintenance Memo shows when a fault-tolerant system has a fault but did not cause an FDE. It is displayed in EXTENDED MAINTENANCE menus.",
+      "hint": "Not critical enough for the flight deck.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What triggers the CMCF to transition to the Enroute (ER) flight phase without FMCF data?",
+      "back": "When both conditions are true: Airplane is in the air AND climbs or descends at a rate less than 400 feet per minute.",
+      "hint": "Think 'leveling off' or 'cruise' conditions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What triggers the CMCF to transition to the Descent (DC) flight phase without FMCF data?",
+      "back": "When both conditions are true: Airplane is in the air AND descends at more than 400 feet per minute.",
+      "hint": "A significant rate of descent.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What three conditions must be true for the CMCF to transition to the Approach (AP) flight phase?",
+      "back": "1. Airplane is in the air. 2. Flaps are set for landing or have been in landing for 20 seconds. 3. Landing gear is down.",
+      "hint": "Airborne, flaps configured, gear down.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What two conditions can trigger a Go-Around (GA) flight phase transition?",
+      "back": "Condition 1: Airplane is in the air AND the TOGA switch is set. Condition 2: Airplane is in the air AND flaps changed from landing to takeoff AND TRA for both engines is set for takeoff.",
+      "hint": "TOGA switch or flap change with takeoff thrust.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What triggers the Flare (FL) flight phase?",
+      "back": "When all are true: Airplane is in the air, flaps are set for landing or have been in landing for 20 seconds, AND radio altitude is less than 50 feet.",
+      "hint": "Very low to the ground.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What triggers the Rollout (RO) flight phase?",
+      "back": "When both are true: Airplane is on the ground AND ground speed is more than 80 knots.",
+      "hint": "On the ground and fast.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What triggers the Shutdown (SD) flight phase?",
+      "back": "When all are true: Airplane is on the ground, engine start switch is in normal position, AND either engine fuel switch changes from RUN to CUTOFF while the EEC is active.",
+      "hint": "Fuel cutoff is the key event.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What are two ways to enter the Maintenance (MT) flight phase?",
+      "back": "1. Onboard Engine Balancing System (OEBS) application is in progress AND airplane is on the ground. 2. Maintenance phase is selected on the maintenance enable/disable dialog box.",
+      "hint": "Automatic with OEBS, or manual selection.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What happens to a Maintenance Message (MM) if fault data exists without a corresponding FDE?",
+      "back": "The MM is shown only in EXTENDED MAINTENANCE menus. This occurs in fault-tolerant systems or when the failed component is not critical to flight.",
+      "hint": "Hidden from line maintenance view.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What does the CMCF display when an FDE occurs without a corresponding system fault?",
+      "back": "The CMCF shows the FDE with the fault code but does not correlate a Maintenance Message (MM). This is displayed in a LINE MAINTENANCE menu.",
+      "hint": "The effect is seen, but the system didn't log a fault.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the key instructor point regarding the CMCF's physical nature?",
+      "back": "The CMCF is a software function, not a dedicated LRU. It is hosted in the CCR cabinets.",
+      "hint": "Don't look for a box labeled 'CMCF'.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 45 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Simultaneous CMCF Sessions",
+      "value": "4",
+      "condition": "Maximum number of concurrent maintenance laptop or EFB sessions allowed",
+      "unit": "sessions"
+    },
+    {
+      "parameter": "Descent Rate Threshold (No FMCF)",
+      "value": "400",
+      "condition": "Airplane in air, descending more than this rate to transition to Descent (DC) flight phase",
+      "unit": "feet per minute"
+    },
+    {
+      "parameter": "Climb/Descent Rate Threshold (No FMCF)",
+      "value": "400",
+      "condition": "Airplane in air, climbing or descending less than this rate to transition to Enroute (ER) flight phase",
+      "unit": "feet per minute"
+    },
+    {
+      "parameter": "Flap Landing Timer",
+      "value": "20",
+      "condition": "Flaps have been in landing position for this duration (or set for landing) to transition to Approach (AP) flight phase",
+      "unit": "seconds"
+    },
+    {
+      "parameter": "Radio Altitude Threshold (Flare)",
+      "value": "50",
+      "condition": "Radio altitude less than this value to transition to Flare (FL) flight phase",
+      "unit": "feet"
+    },
+    {
+      "parameter": "Ground Speed Threshold (Rollout)",
+      "value": "80",
+      "condition": "Ground speed more than this value to transition to Rollout (RO) flight phase",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Ground Speed Threshold (Taxi In)",
+      "value": "80",
+      "condition": "Ground speed less than this value to transition to Taxi In (TI) flight phase",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Active CMCF Instances",
+      "value": "1",
+      "condition": "Only one CMCF operates at a time; the other serves as backup",
+      "unit": "instance"
+    },
+    {
+      "parameter": "P5 GND TEST Switch Positions",
+      "value": "2",
+      "condition": "Switch must be in ENABLE or DATA LOAD/ENABLE for most CMCF ground tests",
+      "unit": "positions"
+    }
+  ]
+}

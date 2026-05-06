@@ -1,0 +1,229 @@
+{
+  "ata": "23",
+  "title": "Communications",
+  "pages": 188,
+  "category": "Avionics",
+  "summary": "Here is the training summary for B787 ATA 23 (Communications), formatted in HTML as requested.\n\n```html\n<h3>ATA 23 - Communications: System Overview</h3>\n<p>\n    The B787 Communication System provides comprehensive voice and data link capabilities for Air Traffic Control (ATC), Airline Operational Control (AOC), and passenger communications. The system is highly integrated, relying on the Common Data Network (CDN) and Common Computing Resource (CCR) cabinets for core processing. Key subsystems include VHF, HF, SATCOM, SELCAL, interphone systems, and the critical Data Communication Management Function (DCMF).\n</p>\n\n<h3>Key Components & Locations</h3>\n<ul>\n    <li><strong>Common Computing Resource (CCR) Cabinets:</strong> Located in the electronics equipment bay. Host the DCMF software function and Communication Management Function (CMF).</li>\n    <li><strong>Audio Management Units (AMUs) / Audio Gateway Units (AGUs):</strong> Located in the electronics bay. Provide audio processing and interface between the flight deck and radio systems.</li>\n    <li><strong>Audio Control Panels (ACPs):</strong> Located on the aft aisle stand (3 positions). Provide microphone selection, volume control, and audio mixing for the flight crew.</li>\n    <li><strong>Tuning Control Panels (TCPs):</strong> Located on the forward aisle stand (3 positions). Used to tune VHF, HF, and SATCOM radios.</li>\n    <li><strong>VHF Transceivers (3):</strong> Located in the electronics bay. Provide voice and data (VDL Mode 2) communication in the 118.000 – 136.975 MHz range.</li>\n    <li><strong>HF Transceivers (2):</strong> Located in the electronics bay. Provide long-range voice and data (HFDL) communication (2.0000 – 29.9999 MHz).</li>\n    <li><strong>Satellite Data Unit (SDU):</strong> Located in the electronics bay. Manages SATCOM voice and data via Inmarsat or Iridium networks.</li>\n    <li><strong>Emergency Locator Transmitter (ELT):</strong> Typically located in the aft fuselage or tail cone. Transmits on 121.5 MHz and 406 MHz.</li>\n</ul>\n\n<h3>System Operation & Interfaces</h3>\n<ul>\n    <li><strong>DCMF (Data Communication Management Function):</strong> A software function within the CCR that manages all data link communications (ACARS, ATC, AOC). It provides the MFD pages for crew interface.</li>\n    <li><strong>Audio Control Panel (ACP) Operation:</strong> The crew selects the desired transmitter (VHF, HF, SAT) via the ACP. The PTT (Push-to-Talk) switch activates the selected radio. Audio is digitized and routed via the CDN.</li>\n    <li><strong>Tuning Control Panel (TCP) Operation:</strong> Each TCP can tune any radio. The left TCP has a direct backup connection to the left VHF transceiver in case of CDN failure. Tuning data is shared across all TCPs via the CDN.</li>\n    <li><strong>VHF System:</strong> The Left VHF is voice-only. The Center VHF is typically data-only (VDL Mode 2). The Right VHF can be used for voice or data. Supports SELCAL.</li>\n    <li><strong>HF System:</strong> Provides long-range voice and data. Requires SELCAL for crew notification. Susceptible to atmospheric noise and propagation conditions.</li>\n    <li><strong>SATCOM:</strong> Provides global voice and data coverage. Automatically logs onto the satellite network. Supports ATC, AOC, and passenger services.</li>\n    <li><strong>SELCAL (Selective Calling):</strong> Decoded by the AGU. When a ground station calls the aircraft, an aural chime and visual alert are provided on the ACP and PFD.</li>\n    <li><strong>Flight Interphone:</strong> Provides private voice communication between flight crew stations (Captain, First Officer, Observer). Selected via the INT switch on the ACP.</li>\n    <li><strong>Service Interphone:</strong> Enables communication between ground crew and flight deck via jacks located at various stations on the aircraft exterior.</li>\n</ul>\n\n<h3>Specifications & Limitations</h3>\n<ul>\n    <li><strong>DCMF Master/Standby:</strong> The first DCMF to start becomes the master. If the master fails, the standby automatically takes over with the last synchronized data.</li>\n    <li><strong>VHF Limitations:</strong> Standard line-of-sight range. The Left VHF radio is restricted to voice-only operation. The Center VHF is typically dedicated to data link.</li>\n    <li><strong>HF Limitations:</strong> Range and clarity are dependent on atmospheric conditions, time of day, and solar activity. Not reliable for continuous data link in all regions.</li>\n    <li><strong>SATCOM Limitations:</strong> Coverage gaps may exist at extreme polar latitudes (above approximately 82° North/South for geostationary satellites).</li>\n    <li><strong>ELT Battery:</strong> Has a specific shelf life and must be replaced per the maintenance schedule. The 406 MHz signal includes aircraft identification.</li>\n    <li><strong>Static Dischargers:</strong> Must be inspected for damage. Missing or damaged static wicks degrade radio reception, particularly in precipitation (P-static).</li>\n</ul>\n\n<h3>Interactions with Other Systems</h3>\n<ul>\n    <li><strong>Flight Management System (FMS):</strong> The DCMF provides data link for ATC clearances and AOC messages, which can be loaded directly into the FMS flight plan.</li>\n    <li><strong>EICAS:</strong> Communication system faults (e.g., VHF FAIL, HF FAIL) are displayed on the EICAS status page.</li>\n    <li><strong>PFD:</strong> ATC and Flight Information Service (FIS) uplinks are displayed in the auxiliary display area of the PFD.</li>\n    <li><strong>Common Data Network (CDN):</strong> All voice and data communication is routed through the CDN, which provides the backbone for data transfer between systems.</li>\n    <li><strong>Cockpit Voice Recorder (CVR):</strong> Records all flight deck audio, including radio communications and interphone conversations.</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p><strong>None.</strong> There are no Memory Items associated with ATA 23 (Communications) systems. All communication failures are handled via Non-Normal Checklists (NNCs) and do not require immediate action from memory.</p>\n```",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the DCMF and where does it reside?",
+      "back": "The Data Communication Management Function (DCMF) is a software function that controls all data communications between the aircraft and ground stations. It resides in the Left and Right Common Computing Resource (CCR) cabinets.",
+      "hint": "Think software, not hardware.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc2",
+      "front": "What happens if the master DCMF fails?",
+      "back": "The standby DCMF automatically becomes the master and continues operation with the last synchronized data.",
+      "hint": "No pilot action required for the switchover.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the frequency range for the VHF Communication System?",
+      "back": "118.000 to 136.975 MHz.",
+      "hint": "Standard aviation band.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the two data link modes supported by the VHF system?",
+      "back": "ACARS over AVLC (AOA) and Plain Old ACARS (POA).",
+      "hint": "One is newer, one is legacy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the primary limitation of VHF communications?",
+      "back": "Standard line-of-sight range limitations.",
+      "hint": "Think about the curvature of the Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the frequency range for the HF Communication System?",
+      "back": "2.0000 – 29.9999 MHz.",
+      "hint": "High Frequency = long range.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the limitations of HF communications?",
+      "back": "Susceptibility to atmospheric noise and propagation conditions.",
+      "hint": "Can be 'crackly' or unusable.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What satellite constellations does the SATCOM system use?",
+      "back": "Inmarsat or Iridium.",
+      "hint": "One is geostationary, one is LEO.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is a limitation of SATCOM coverage?",
+      "back": "Coverage gaps at extreme polar latitudes, depending on the constellation.",
+      "hint": "Think about satellite orbits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the SELCAL system?",
+      "back": "It decodes ground-to-air selective calling codes to alert the flight crew via an aural chime and visual indication.",
+      "hint": "No need to monitor the radio constantly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "Which communication channels does SELCAL automatically monitor?",
+      "back": "HF and SATCOM channels.",
+      "hint": "Not VHF.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "How is the Flight Interphone system selected?",
+      "back": "Via the INT (Interphone) switch on the Audio Control Panel (ACP).",
+      "hint": "Think about the ACP.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "How does a ground crew member alert the flight deck using the Service Interphone?",
+      "back": "The ground crew plugs a headset into a service interphone jack and presses the call button.",
+      "hint": "It's a two-step process.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "On what frequencies does the ELT transmit?",
+      "back": "121.5 MHz and 406 MHz.",
+      "hint": "One is homing, one is satellite-based.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What information does the 406 MHz ELT signal contain?",
+      "back": "Aircraft identification.",
+      "hint": "More than just a tone.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the Static Dischargers (wicks)?",
+      "back": "To dissipate static electricity buildup from the airframe to reduce radio interference (precipitation static / P-static).",
+      "hint": "They prevent noise in the radios.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is a key maintenance consideration for Static Dischargers?",
+      "back": "They must be inspected for damage or missing units, as this degrades radio reception.",
+      "hint": "A walk-around item.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What frequency does the Underwater Locator Device (ULD) emit?",
+      "back": "37.5 kHz.",
+      "hint": "Ultrasonic frequency.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the typical battery life of the Underwater Locator Device (ULD)?",
+      "back": "30 days.",
+      "hint": "One month.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "Are there any Memory Items for ATA 23 Communications systems?",
+      "back": "No. Communications failures are generally procedural (Non-Normal Checklists) rather than immediate action memory items.",
+      "hint": "Think about the nature of comm failures.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 23 Troubleshooting",
+    "scenarios": [
+      {
+        "action": "Check the Tuning Control Panel (TCP) for VHF 1. Ensure the frequency is correct and the volume knob is not turned fully counter-clockwise.",
+        "expected": "Frequency is correct and volume is set appropriately.",
+        "reference": "23-12 VHF Communication System"
+      }
+    ]
+  },
+  "limitations": [
+    {
+      "parameter": "VHF Communication Frequency Range",
+      "value": "118.000 to 136.975",
+      "condition": "Normal operation (voice and data)",
+      "unit": "MHz"
+    },
+    {
+      "parameter": "VHF Frequency Spacing",
+      "value": "8.33",
+      "condition": "Standard channel spacing (mandatory in European airspace)",
+      "unit": "kHz"
+    },
+    {
+      "parameter": "HF Communication Frequency Range",
+      "value": "2.0000 to 29.9999",
+      "condition": "Normal operation (voice and data)",
+      "unit": "MHz"
+    },
+    {
+      "parameter": "HF Frequency Spacing",
+      "value": "1.0",
+      "condition": "Standard channel spacing",
+      "unit": "kHz"
+    },
+    {
+      "parameter": "SATCOM Voice Channel Bandwidth",
+      "value": "3.1",
+      "condition": "Inmarsat Aero-H/H+ voice service",
+      "unit": "kHz"
+    },
+    {
+      "parameter": "ELT Transmission Frequency (Analog)",
+      "value": "121.5",
+      "condition": "Homing signal (activated on impact or manually)",
+      "unit": "MHz"
+    },
+    {
+      "parameter": "ELT Transmission Frequency (Digital)",
+      "value": "406.0",
+      "condition": "Satellite alerting signal (contains aircraft ID)",
+      "unit": "MHz"
+    },
+    {
+      "parameter": "Underwater Locator Device (ULD) Frequency",
+      "value": "37.5",
+      "condition": "When submerged (CVR and FDR pingers)",
+      "unit": "kHz"
+    },
+    {
+      "parameter": "SELCAL Code Characters",
+      "value": "4",
+      "condition": "Standard aircraft selective calling code (e.g., AB-CD)",
+      "unit": "letters"
+    },
+    {
+      "parameter": "Audio Management Unit (AMU) Input Channels",
+      "value": "6",
+      "condition": "Maximum simultaneous receive audio inputs per crew station",
+      "unit": "channels"
+    }
+  ]
+}

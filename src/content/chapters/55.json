@@ -1,0 +1,243 @@
+{
+  "ata": "55",
+  "title": "Stabilizers",
+  "pages": 10,
+  "category": "Structures",
+  "summary": "<h3>B787 ATA 55 – Stabilizers: Training Summary</h3>\n\n<p>This summary covers the structural design, components, and key specifications of the B787 horizontal and vertical stabilizers, based on the ATA 55 training document. Note that the provided document focuses on structural descriptions and does not include memory items or detailed operational procedures.</p>\n\n<h3>1. Horizontal Stabilizer</h3>\n\n<p><strong>System Overview:</strong> The horizontal stabilizer provides pitch control, stabilization, and aircraft trim adjustment. It rotates about an axis through its pivot fittings to change the aircraft’s pitch attitude.</p>\n\n<p><strong>Components:</strong></p>\n<ul>\n    <li><strong>Removable leading edge assembly</strong></li>\n    <li><strong>Forward box assembly</strong></li>\n    <li><strong>Co-cured main torque box assembly</strong></li>\n    <li><strong>Center box assembly</strong> (triangular-shaped for the 787-8; removed for the 787-9 and 787-10 variants)</li>\n    <li><strong>Fixed trailing edge assembly</strong></li>\n    <li><strong>Tip assembly</strong></li>\n    <li><strong>Blade seals</strong></li>\n    <li><strong>Elevator assembly</strong> (CFRP sandwich structure)</li>\n    <li><strong>Jackscrew actuator fitting</strong></li>\n    <li><strong>Pivot fittings</strong> (2)</li>\n</ul>\n\n<p><strong>Operation & Construction:</strong></p>\n<ul>\n    <li><strong>Structure:</strong> Cantilever, semi-monocoque, cellular structure tapering in planform and depth.</li>\n    <li><strong>Skin:</strong> Carries bending loads. Made from BMS8-276 CFRP tape and fabric.</li>\n    <li><strong>Spars:</strong> Carry vertical loads. Made from BMS8-276 carbon tape and fabric. The 787-9/-10 horizontal stabilizer has 5 spars.</li>\n    <li><strong>Stringers/Ribs:</strong> The horizontal stabilizer has <strong>no stringers or ribs</strong>.</li>\n    <li><strong>Elevator:</strong> Single hinge line, one panel arrangement. CFRP sandwich structure.</li>\n    <li><strong>Attachment:</strong> Attaches to fuselage section 48 via 2 pivot fittings and a jackscrew actuator fitting.</li>\n</ul>\n\n<p><strong>Specifications & Limitations:</strong></p>\n<ul>\n    <li><strong>Stabilizer Trim Limits:</strong> +4° (trailing edge down) / -12.5° (trailing edge up).</li>\n    <li><strong>Elevator Deflection Limits:</strong> +25° (trailing edge down) / -30° (trailing edge up).</li>\n</ul>\n\n<h3>2. Vertical Stabilizer</h3>\n\n<p><strong>System Overview:</strong> The vertical stabilizer carries vertical bending loads and resists side gusts, providing directional stability.</p>\n\n<p><strong>Components:</strong></p>\n<ul>\n    <li><strong>Main Torque Box</strong></li>\n    <li><strong>Front Spar</strong> (carbon epoxy solid laminate)</li>\n    <li><strong>Rear Spar</strong> (carbon epoxy solid laminate)</li>\n    <li><strong>Ribs</strong> (carbon epoxy sandwich)</li>\n    <li><strong>Stringers</strong> (carbon epoxy solid laminate)</li>\n    <li><strong>Rudder</strong> (CFRP honeycomb sandwich)</li>\n    <li><strong>Trailing Edge</strong></li>\n</ul>\n\n<p><strong>Operation & Construction:</strong></p>\n<ul>\n    <li><strong>Skins:</strong> Carry bending loads and resist side gusts. Made from BMS8-276 carbon tape and fabric.</li>\n    <li><strong>Stringers:</strong> Carry vertical stabilizer bending loads and stabilize the skins.</li>\n    <li><strong>Ribs:</strong> Carry air loads to the spars and stabilize the skins and stringers. Made from standard carbon tape and fabric.</li>\n    <li><strong>Rudder:</strong> Carbon fiber reinforced plastic (CFRP) honeycomb sandwich. Made from standard carbon tape and fabric.</li>\n</ul>\n\n<p><strong>Specifications & Limitations:</strong> No specific deflection or trim limits were provided in the document for the vertical stabilizer or rudder.</p>\n\n<h3>3. Key Interactions & Variant Differences</h3>\n\n<ul>\n    <li><strong>787-8 vs 787-9/-10:</strong> The triangular center section of the horizontal stabilizer was removed for the -9/-10 variants, affecting the structural configuration.</li>\n    <li><strong>Interactions:</strong> The horizontal stabilizer interacts with the elevator for pitch control and trim. The vertical stabilizer interacts with the rudder for directional control. Both are attached to the aft fuselage (section 48).</li>\n</ul>\n\n<p><strong>Note:</strong> This summary is based solely on the structural description document provided. No memory items or detailed operational procedures (e.g., system controls, failure modes) were included in the source material.</p>",
+  "keyPoints": [
+    {
+      "title": "Horizontal Stabilizer: Structure & Materials",
+      "content": "Cantilever, semi-monocoque, cellular structure. Skins are BMS8-276 CFRP tape and fabric. No stringers or ribs. The -9/-10 variant has 5 spars and the triangular center box is removed."
+    },
+    {
+      "title": "Horizontal Stabilizer: Trim & Elevator Limits",
+      "content": "Stabilizer Trim Limits: +4° (TED) / -12.5° (TEU). Elevator Deflection Limits: +25° (TED) / -30° (TEU)."
+    },
+    {
+      "title": "Horizontal Stabilizer: Attachment & Actuation",
+      "content": "Attaches to fuselage section 48 via 2 pivot fittings and a jackscrew actuator fitting. Provides pitch trim by rotating about the pivot fitting axis."
+    },
+    {
+      "title": "Vertical Stabilizer: Structure & Materials",
+      "content": "Main torque box with carbon epoxy solid laminate spars and stringers. Ribs are carbon epoxy sandwich. Skins are BMS8-276 carbon tape and fabric, carrying bending loads and resisting side gusts."
+    },
+    {
+      "title": "Vertical Stabilizer: Rudder Construction",
+      "content": "CFRP honeycomb sandwich structure made from standard carbon tape and fabric."
+    },
+    {
+      "title": "787-8 vs 787-9/-10: Horizontal Stabilizer Difference",
+      "content": "The triangular center section of the horizontal stabilizer was removed for the -9 and -10 variants."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the two main components of the B787 empennage covered under ATA 55?",
+      "back": "The Horizontal Stabilizer and the Vertical Stabilizer.",
+      "hint": "Think pitch and yaw control surfaces.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the primary function of the Horizontal Stabilizer?",
+      "back": "Provides pitch control, stabilization, and aircraft trim adjustment by rotating about an axis through the pivot fittings.",
+      "hint": "It moves for trim, not just fixed stability.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the structure type of the B787 Horizontal Stabilizer?",
+      "back": "A cantilever, semi-monocoque, cellular structure tapering in planform and depth.",
+      "hint": "It has no stringers or ribs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the Horizontal Stabilizer trim limits?",
+      "back": "+4º (trailing edge down) to -12.5º (trailing edge up).",
+      "hint": "Remember the nose-up (TED) and nose-down (TEU) convention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What are the Elevator deflection limits?",
+      "back": "+25º (trailing edge down) to -30º (trailing edge up).",
+      "hint": "Elevator authority is asymmetric.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "What is unique about the internal structure of the Horizontal Stabilizer compared to a conventional design?",
+      "back": "It has no stringers or ribs.",
+      "hint": "The document specifically states this.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What material is the Horizontal Stabilizer skin made from?",
+      "back": "BMS8-276 CFRP tape and fabric.",
+      "hint": "Standard Boeing carbon fiber specification.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "How does the Horizontal Stabilizer attach to the fuselage?",
+      "back": "It attaches to fuselage section 48 via 2 pivot fittings and a jackscrew actuator fitting.",
+      "hint": "Two for rotation, one for movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the key structural difference between the 787-8 and the 787-9/-10 Horizontal Stabilizer?",
+      "back": "The triangular center section (center box assembly) was removed for the -9/-10 variants.",
+      "hint": "Think about the center of the stabilizer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What type of structure is the Elevator?",
+      "back": "A CFRP sandwich structure.",
+      "hint": "Lightweight and stiff.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the primary function of the Vertical Stabilizer?",
+      "back": "Carries vertical stabilizer bending loads and resists side gusts.",
+      "hint": "Directional stability.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "What are the main components of the Vertical Stabilizer structure?",
+      "back": "Main Torque Box, Front Spar, Rear Spar, Ribs, Stringers, and Trailing Edge.",
+      "hint": "It has a more conventional layout than the horizontal stab.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What material are the Vertical Stabilizer spars made from?",
+      "back": "Carbon Epoxy Solid Laminate.",
+      "hint": "Not sandwich, solid laminate.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What material are the Vertical Stabilizer ribs made from?",
+      "back": "Carbon Epoxy Sandwich.",
+      "hint": "Different from the spars.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What type of structure is the Rudder?",
+      "back": "Carbon fiber reinforced plastic (CFRP) honeycomb sandwich.",
+      "hint": "Similar to the elevator construction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the Vertical Stabilizer stringers?",
+      "back": "Carry vertical stabilizer bending loads and stabilize the skins.",
+      "hint": "They run spanwise.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Vertical Stabilizer ribs?",
+      "back": "Carry air loads to the spars and stabilize the skins and stringers.",
+      "hint": "They run chordwise.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "Name the sub-assemblies of the Horizontal Stabilizer.",
+      "back": "Removable leading edge, forward box, co-cured main torque box, center box, fixed trailing edge, tip assembly, blade seals, and elevator.",
+      "hint": "Think from front to back.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "How many spars does the 787-9/-10 Horizontal Stabilizer have?",
+      "back": "5 spars.",
+      "hint": "More than the -8.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the material specification for the Horizontal Stabilizer skin?",
+      "back": "BMS8-276 CFRP tape and fabric.",
+      "hint": "This is the Boeing material spec for carbon fiber.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 55 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Horizontal Stabilizer Trim Limit (Trailing Edge Down)",
+      "value": 4,
+      "condition": "Normal Operation",
+      "unit": "degrees"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Trim Limit (Trailing Edge Up)",
+      "value": -12.5,
+      "condition": "Normal Operation",
+      "unit": "degrees"
+    },
+    {
+      "parameter": "Elevator Deflection Limit (Trailing Edge Down)",
+      "value": 25,
+      "condition": "Normal Operation",
+      "unit": "degrees"
+    },
+    {
+      "parameter": "Elevator Deflection Limit (Trailing Edge Up)",
+      "value": -30,
+      "condition": "Normal Operation",
+      "unit": "degrees"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Spar Count",
+      "value": 5,
+      "condition": "B787-9 and -10 Variants",
+      "unit": "spars"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Pivot Fittings",
+      "value": 2,
+      "condition": "Attachment to Fuselage Section 48",
+      "unit": "fittings"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Jackscrew Actuator Fittings",
+      "value": 1,
+      "condition": "Attachment to Fuselage Section 48",
+      "unit": "fittings"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Center Box Assembly",
+      "value": 0,
+      "condition": "Removed on B787-9 and -10 Variants",
+      "unit": "assembly"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Stringers",
+      "value": 0,
+      "condition": "No stringers or ribs in design",
+      "unit": "stringers"
+    },
+    {
+      "parameter": "Horizontal Stabilizer Ribs",
+      "value": 0,
+      "condition": "No stringers or ribs in design",
+      "unit": "ribs"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "ata": "42",
+  "title": "Integrated Modular Avionics",
+  "pages": 102,
+  "category": "Avionics",
+  "summary": "<h3>B787 ATA 42 – Integrated Modular Avionics (Common Core System)</h3>\n\n<p>The B787 Common Core System (CCS) represents a fundamental shift from federated avionics to an Integrated Modular Avionics (IMA) architecture. The CCS provides shared computing, networking, and input/output resources for multiple airplane systems, replacing dedicated Line Replaceable Units (LRUs) with a virtual system architecture hosted on common hardware.</p>\n\n<h3>System Overview</h3>\n<p>The CCS consists of three primary subsystems:</p>\n<ul>\n<li><strong>Common Computing Resource (CCR) cabinets</strong> – Two cabinets (Left and Right) housing processing and network modules</li>\n<li><strong>Common Data Network (CDN)</strong> – The ARINC 664-based data network infrastructure</li>\n<li><strong>Remote Data Concentrators (RDCs)</strong> – 21 units providing I/O interface to sensors, valves, and actuators</li>\n</ul>\n\n<h3>Components</h3>\n<p><strong>CCR Cabinets (2 total):</strong></p>\n<ul>\n<li><strong>General Processor Module (GPM):</strong> 8 per cabinet. Hosts application software for various systems (ECS, Fuel, Hydraulics, etc.) using ARINC 653 partitioning</li>\n<li><strong>Power Conditioning Module (PCM):</strong> 2 per cabinet. Converts 28V DC input to +12.5V DC for all LRMs. One PCM can power the entire cabinet if the other fails</li>\n<li><strong>ARINC 664 Cabinet Switch (ACS):</strong> 2 per cabinet (Channel A and B). Internal network switch for data transfer between GPMs and external systems</li>\n<li><strong>Fiber Optic Translator (FOX):</strong> 2 per cabinet. Converts electrical signals to fiber optic for high-speed (100 Mbps) external communication</li>\n</ul>\n\n<p><strong>Note:</strong> Graphics Generators (GGs) are physically located in CCR cabinets but are <strong>not part of the CCS</strong> – they belong to the display system.</p>\n\n<p><strong>ARINC 664 Network Remote Switches (ARS) – 6 total:</strong></p>\n<ul>\n<li>Left Forward (5) – Left side of E1 rack, forward EE bay</li>\n<li>Right Forward (6) – Right side of nose wheel well, forward EE bay</li>\n<li>Aft Left 1 (3) – Aft cargo compartment left side</li>\n<li>Aft Left 2 (7) – Crown area aft of door 3L</li>\n<li>Aft Right 1 (4) – Crown area aft of door 3R</li>\n<li>Aft Right 2 (8) – Right side of E4 rack, aft EE bay</li>\n</ul>\n\n<p><strong>Remote Data Concentrators (RDCs) – 21 total:</strong></p>\n<ul>\n<li>Flight deck: 11, 12</li>\n<li>Forward EE bay: 1, 2, 3, 4</li>\n<li>Crown areas: 5, 6, 9, 10, 13, 14, 15, 16, 17, 18, 21, 23</li>\n<li>Aft EE bay: 7, 8, 19</li>\n</ul>\n\n<h3>Operation</h3>\n<p><strong>Architecture:</strong></p>\n<ul>\n<li>Uses <strong>ARINC 653</strong> for partitioned computing environment on shared GPMs</li>\n<li>Uses <strong>ARINC 664</strong> for the Common Data Network (CDN)</li>\n<li>Dual redundant network architecture – all systems connect to both Channel A and Channel B</li>\n</ul>\n\n<p><strong>RDC Functions:</strong></p>\n<ul>\n<li>Converts non-ARINC 664 data (ARINC 429, CAN, analog, discrete) to ARINC 664 format</li>\n<li>Each RDC provides: 10 ARINC 429 inputs, 6 ARINC 429 outputs, 10 CAN buses, 120 analog I/O, and discrete I/O</li>\n</ul>\n\n<p><strong>Power Distribution:</strong></p>\n<ul>\n<li>PCMs receive 28V DC from Primary (P300), Secondary (P400), and Hot Battery Bus</li>\n<li>When voltage drops below 18V DC, PCM switches to Hot Battery Bus for 11 seconds to allow critical data save from SDRAM to NVM</li>\n<li>During battery/RAT-only operation, only the left CCR cabinet is powered</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Internal CCR interfaces:</strong> Copper wire at up to 100 Mbps (shielded by cabinet)</li>\n<li><strong>External copper interfaces:</strong> Limited to 10 Mbps to prevent EMI</li>\n<li><strong>External fiber interfaces:</strong> Operate at 100 Mbps (FOX to ARS, ARS to ARS)</li>\n<li><strong>PCM output:</strong> +12.5V DC</li>\n<li><strong>Module numbering:</strong> Modules 1-16 left to right; GPMs numbered 1-8 right to left; AMM designation: 1 = left cabinet, 2 = right cabinet</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Not all systems</strong> are hosted on the CCS – some systems retain dedicated hardware</li>\n<li><strong>Graphics Generators</strong> are physically in CCR cabinets but are <strong>not CCS components</strong></li>\n<li><strong>External copper wiring</strong> is limited to 10 Mbps to decrease electromagnetic interference</li>\n<li><strong>High-speed external connections</strong> (>10 Mbps) must use fiber optic signals</li>\n<li>If one PCM fails, the other supplies all power – no redundancy loss but a single point vulnerability</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>CCS supports:</strong> Avionics, ECS, Electrical, Mechanical (brakes, steering, gear), Hydraulic, APU, Cabin, Maintenance, Fuel, Payloads, and Propulsion systems</li>\n<li><strong>Direct CDN connections:</strong> Some ARINC 664-capable systems connect directly to the CDN</li>\n<li><strong>RDC communication:</strong> Connects to ACS and ARS via electrical ARINC 664 buses; connects to airplane systems via analog, ARINC 429, and CAN buses</li>\n<li><strong>External systems via FOX:</strong> Audio Gateway Units (AGUs), Flight Control Modules (FCMs), and Electronic Engine Controls (EECs) connect through FOX modules</li>\n</ul>\n\n<p><strong>Memory Items:</strong> None identified for ATA 42. The CCS is infrastructure; memory items relate to hosted airplane systems.</p>",
+  "keyPoints": [
+    {
+      "title": "CCS Architecture Overview",
+      "content": "The Common Core System (CCS) is the Integrated Modular Avionics (IMA) system. It consists of three subsystems: Common Computing Resource (CCR) cabinets, Common Data Network (CDN), and Remote Data Concentrators (RDCs). It replaces the federated LRU architecture by providing shared computing resources."
+    },
+    {
+      "title": "CCR Cabinets - Quantity and Location",
+      "content": "There are 2 CCR cabinets. The Left CCR is located in the Forward Electronic Equipment (EE) bay (E1 rack). The Right CCR is located on top of the nose wheel well box."
+    },
+    {
+      "title": "CCR Cabinet Modules - Quantities",
+      "content": "Each CCR cabinet contains 16 modules. This includes: 2 Power Conditioning Modules (PCMs), 8 General Processor Modules (GPMs), 2 ARINC 664 Cabinet Switches (ACSs), and 2 Fiber Optic Translators (FOXs). Note: Graphics Generators (GGs) are physically located in the cabinet but are NOT part of the CCS."
+    },
+    {
+      "title": "General Processor Module (GPM) Function",
+      "content": "The GPM is the main processing module. Each CCR has 8 GPMs. They host the application software for various airplane systems (e.g., ECS, Fuel, Hydraulics) in ARINC 653 partitions, enabling the 'Virtual System' architecture."
+    },
+    {
+      "title": "Power Conditioning Module (PCM) Function",
+      "content": "The PCM supplies power to the CCR cabinet components. Each CCR has 2 PCMs. If one PCM fails, the other PCM can supply power to the entire cabinet."
+    },
+    {
+      "title": "Common Data Network (CDN) Components",
+      "content": "The CDN includes the ACSs (4 total), FOXs (4 total), ARINC 664 Network Remote Switches (ARSs - 6 total), fiber optic cables, and copper wire interfaces. It uses a dual redundant network architecture (Channel A and Channel B)."
+    },
+    {
+      "title": "Remote Data Concentrator (RDC) Function",
+      "content": "The RDC provides the input/output (I/O) interface to sensors, valves, and actuators. It converts non-ARINC 664 data (ARINC 429, CAN, Analog, Discrete) to ARINC 664 for the CDN. There are 21 RDCs total."
+    },
+    {
+      "title": "RDC Locations",
+      "content": "The 21 RDCs are distributed throughout the aircraft: Flight deck (11, 12), Forward EE bay (1-4), Crown areas near doors (5, 6, 9, 10, 13-18, 21, 23), and Aft EE bay (7, 8, 19)."
+    },
+    {
+      "title": "ARINC 664 Network Remote Switch (ARS) Locations",
+      "content": "There are 6 ARS units. Locations include: Left Forward (E1 rack), Right Forward (nose wheel well), Aft Left 1 (aft cargo compartment), Aft Left 2 (crown aft of door 3L), Aft Right 1 (crown aft of door 3R), and Aft Right 2 (aft EE bay)."
+    },
+    {
+      "title": "Key Standards",
+      "content": "The CCS uses ARINC 653 for the shared computing environment (partitioning) and ARINC 664 for the data bus and network (CDN)."
+    },
+    {
+      "title": "Limitations",
+      "content": "The CCS does calculations for many, but not all, airplane systems. Graphics Generators (GGs) are physically in the CCR cabinets but are NOT part of the CCS. The document is for training purposes only."
+    },
+    {
+      "title": "Memory Items",
+      "content": "None identified. The ATA 42 CCS is an infrastructure system; memory items would be associated with hosted airplane systems (e.g., flight controls, displays) rather than the core system itself."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the three subsystems that make up the Common Core System (CCS)?",
+      "back": "Common Computing Resource (CCR) cabinets, Common Data Network (CDN), and Remote Data Concentrators (RDCs).",
+      "hint": "Think of the 'brains', the 'nervous system', and the 'sensory/motor interface'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "How many CCR cabinets are there on the B787, and where are they located?",
+      "back": "Two. The Left CCR is in the E1 rack of the forward EE bay. The Right CCR is on top of the nose wheel well box.",
+      "hint": "One is in a rack, the other is above the landing gear bay.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What are the four types of modules found inside a CCR cabinet?",
+      "back": "Power Conditioning Module (PCM), General Processor Module (GPM), ARINC 664 Cabinet Switch (ACS), and Fiber Optic Translator (FOX).",
+      "hint": "Power, Processing, Switching, and Translation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "How many GPMs are in each CCR cabinet, and what is their primary function?",
+      "back": "8 GPMs per cabinet. They host the application software for various airplane systems (e.g., ECS, Fuel, Hydraulics) using ARINC 653 partitioning.",
+      "hint": "These are the 'brains' that run the virtual systems.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the Power Conditioning Module (PCM) in the CCR?",
+      "back": "It supplies power to the cabinet components and controls the fan/valve assemblies. If one PCM fails, the other can supply all power to the entire cabinet.",
+      "hint": "It manages power and cooling for the cabinet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the ARINC 664 Cabinet Switch (ACS)?",
+      "back": "It transfers data between GPMs within the same CCR cabinet and to other airplane systems via the CDN.",
+      "hint": "It's the internal network switch for the cabinet.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the Fiber Optic Translator (FOX) module?",
+      "back": "It transfers data between CCR cabinets, from ACS to ARS, and interfaces with some airplane systems that use fiber optics.",
+      "hint": "It converts and transmits data over fiber optic cables.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What component is physically located in the CCR cabinet but is NOT part of the CCS?",
+      "back": "The Graphics Generator (GG). It drives the head-up and head-down displays.",
+      "hint": "It's for the display system, not the core avionics processing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "How many ARINC 664 Network Remote Switches (ARS) are there, and what is their function?",
+      "back": "There are 6 ARS units. They are external network switches that form part of the Common Data Network (CDN).",
+      "hint": "These are the 'remote' switches distributed around the aircraft.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of a Remote Data Concentrator (RDC)?",
+      "back": "It provides the input/output (I/O) interface to non-ARINC 664 systems, converting data types like ARINC 429, CAN, analog, and discrete signals to ARINC 664 for the CDN.",
+      "hint": "It's a protocol converter for legacy and simple systems.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "How many RDCs are there on the B787?",
+      "back": "21 RDCs total.",
+      "hint": "A specific number distributed throughout the fuselage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "What data types does an RDC convert to ARINC 664?",
+      "back": "ARINC 429, Controller Area Network (CAN), Analog, and Discrete signals.",
+      "hint": "Four different types of legacy or simple signals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the architecture of the Common Data Network (CDN)?",
+      "back": "A dual redundant network architecture, consisting of Channel A and Channel B. All systems subscribing to CDN data must connect to both channels.",
+      "hint": "Think of two separate, identical paths for data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What are the main benefits of the Integrated Modular Avionics (IMA) architecture over a federated system?",
+      "back": "Improved reliability (fewer parts), lower cost (no dedicated hardware per function), and lower weight (fewer wires and interface components).",
+      "hint": "Think of the advantages of sharing resources instead of having dedicated boxes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What ARINC standards are used for the CCS?",
+      "back": "ARINC 653 for the shared computing environment (partitioning) and ARINC 664 for the data bus and network (CDN).",
+      "hint": "One is for the software environment, the other is for the network.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "How are the modules numbered in a CCR cabinet?",
+      "back": "Modules are numbered 1-16, left to right. GPMs are numbered 1-8, right to left.",
+      "hint": "The numbering direction for the cabinet is opposite to the numbering direction for the GPMs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What does the AMM designation '1M6' refer to?",
+      "back": "Module 6 in the Left CCR cabinet. '1' = left cabinet, 'M6' = module 6. This is GPM 4 in the left cabinet.",
+      "hint": "The first number indicates the cabinet (1=Left, 2=Right).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the power source for the PCMs in the CCR cabinets?",
+      "back": "28V DC from Primary (P300), Secondary (P400), and Battery (P300) power distribution panels.",
+      "hint": "Three different power sources for redundancy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the key limitation regarding the Graphics Generator (GG)?",
+      "back": "Although physically located in the CCR cabinet, the GG is NOT part of the CCS. It is a display system component.",
+      "hint": "Location does not equal system ownership.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the key difference between a federated system and the CCS virtual system?",
+      "back": "In a federated system, each function has its own LRU with a dedicated processor, power supply, and I/O. In the CCS, the application software runs on a shared GPM, and I/O is handled by RDCs over the CDN.",
+      "hint": "Think 'one box per function' vs. 'shared computing resources'.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 42 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "CCR Cabinets",
+      "value": 2,
+      "condition": "Total on airplane (Left and Right)",
+      "unit": "cabinets"
+    },
+    {
+      "parameter": "GPMs per CCR",
+      "value": 8,
+      "condition": "General Processor Modules per cabinet",
+      "unit": "modules"
+    },
+    {
+      "parameter": "PCMs per CCR",
+      "value": 2,
+      "condition": "Power Conditioning Modules per cabinet",
+      "unit": "modules"
+    },
+    {
+      "parameter": "ACSs per CCR",
+      "value": 2,
+      "condition": "ARINC 664 Cabinet Switches per cabinet (Channel A and B)",
+      "unit": "switches"
+    },
+    {
+      "parameter": "Total ARS Units",
+      "value": 6,
+      "condition": "ARINC 664 Network Remote Switches on airplane",
+      "unit": "switches"
+    },
+    {
+      "parameter": "Total RDCs",
+      "value": 21,
+      "condition": "Remote Data Concentrators on airplane",
+      "unit": "concentrators"
+    },
+    {
+      "parameter": "ARINC 429 Inputs per RDC",
+      "value": 10,
+      "condition": "Maximum inputs per RDC",
+      "unit": "inputs"
+    },
+    {
+      "parameter": "ARINC 429 Outputs per RDC",
+      "value": 6,
+      "condition": "Maximum outputs per RDC",
+      "unit": "outputs"
+    },
+    {
+      "parameter": "CAN Buses per RDC",
+      "value": 10,
+      "condition": "Controller Area Network buses per RDC",
+      "unit": "buses"
+    },
+    {
+      "parameter": "Analog I/O per RDC",
+      "value": 120,
+      "condition": "Total analog input/output per RDC",
+      "unit": "I/O"
+    }
+  ]
+}

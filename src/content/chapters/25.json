@@ -1,0 +1,648 @@
+{
+  "ata": "25",
+  "title": "Equipment / Furnishings",
+  "pages": 136,
+  "category": "Airframe Systems",
+  "summary": "Here is a comprehensive training summary for B787 ATA 25 (Equipment / Furnishings), formatted in HTML as requested.\n\n```html\n<h3>ATA 25 - Equipment / Furnishings: System Overview</h3>\n<p>\n    ATA 25 covers all interior equipment and furnishings that provide accommodations for the flight crew, cabin crew, and passengers. This includes seats, stowage, galleys, lavatories, partitions, and passenger service units. The B787 design emphasizes modularity and adaptability, allowing for flexible cabin configurations in designated \"adaptable zones\" while maintaining fixed zones for critical systems.\n</p>\n\n<h3>Flight Compartment Equipment (25-10)</h3>\n<p>\n    The flight deck is designed for a crew of two pilots and two observers. All crew seats are equipped with life vests and harnesses.\n</p>\n<ul>\n    <li><strong>Captain & First Officer Seats:</strong> Electrically and manually adjustable. Each seat weighs <strong>94 lb (43 kg)</strong>.\n        <ul>\n            <li><strong>Power:</strong> Captain seat from RPDU 71, First Officer seat from RPDU 72 (both Right DC Bus).</li>\n            <li><strong>ECU (Electronic Control Unit):</strong> Located below each seat. Controls electrical operation and end stops. A <strong>mandatory calibration</strong> is required after seat replacement.</li>\n            <li><strong>Controls:</strong> Electric (Horizontal/Vertical) and Manual (Recline, Lumbar, Thigh Support, Pan Tilt, Armrest, Headrest).</li>\n        </ul>\n    </li>\n    <li><strong>Observer Seats:</strong>\n        <ul>\n            <li><strong>First Observer Seat:</strong> Manually adjustable (Horizontal, Vertical, Recline, Lumbar). Weight: <strong>63 lb (29 kg)</strong>. Includes a fold-out work table in the right armrest.</li>\n            <li><strong>Second Observer Seat:</strong> Fixed to the aft bulkhead. No adjustments. Seat-bottom folds up for floor stowage of flight kits.</li>\n        </ul>\n    </li>\n    <li><strong>Consoles & Stowage:</strong> Forward and side consoles for each pilot. An observer's console (between observer seats) provides a maintenance laptop connection. A stowage closet and book stowage are also provided.</li>\n</ul>\n\n<h3>Passenger Cabin Equipment (25-20 to 25-28)</h3>\n<p>\n    The passenger cabin is highly configurable. All seats, partitions, and closets attach to floor seat tracks. Seat-to-seat wiring for IFE and power is routed through the seat track covers.\n</p>\n<ul>\n    <li><strong>Passenger Seats:</strong> Attached to floor tracks via locking fittings (RED = unlocked, GREEN = locked). Caution: Some seats weigh nearly <strong>250 lb (113 kg)</strong>.</li>\n    <li><strong>Passenger Service Units (PSUs):</strong> Located above seats. Outboard and inboard PSUs are <strong>not interchangeable</strong>, but components within them are. Outboard PSUs include sidewall wash lights. Medical outlet panels are located at the first PSU forward of doors 2L and 4L (115V AC & 28V DC).</li>\n    <li><strong>Overhead Stowage Bins:</strong> Inboard and outboard. Equipped with snubbers to control opening/closing speed. A red indicator shows when the latch is open. An emergency release tool is available.</li>\n    <li><strong>Closets, Partitions & Class Dividers:</strong> Nonmetallic construction. Full-height partitions use ceiling structure for top support; under-bin partitions use the PSU for support.</li>\n    <li><strong>Flight Attendant Seats:</strong> Fold-up seat pan. Includes Attendant Switch Panel (ASP) and Cabin Attendant Handset (CAH). The attendant pod above stows emergency equipment or a Cabin Attendant Panel (CAP).</li>\n    <li><strong>Stowage Box (25-28-07):</strong> Customer option above the aft galley. Uses spring snubbers for closing assistance and end snubbers to control opening rate. <strong>Not available if an Overhead Flight Attendant Rest (OFAR) is installed.</strong></li>\n</ul>\n\n<h3>Galley Systems (25-30 to 25-31)</h3>\n<p>\n    Galleys are located in both fixed zones (forward/aft) and adaptable zones (center/outboard). Total electrical power available for galleys is <strong>110 kVA</strong> (115V AC, 3-phase, variable frequency; 28V DC from RPDUs). Bar units receive only 28V DC.\n</p>\n<ul>\n    <li><strong>Galley Cooling Units (GCU):</strong> Part of the Integrated Cooling System (ICS, ATA 21). Provides refrigeration to galley carts. Temperature control is automatic, with ON/OFF selection at the CAP or galley panel.</li>\n    <li><strong>Emergency OFF Switch:</strong> Located at each galley panel. <strong>Removes ALL electrical power</strong> to the galley module components. Critical for fire or electrical faults.</li>\n    <li><strong>Standard Inserts (4 Sizes):</strong>\n        <ul>\n            <li><strong>Size 1:</strong> Water boilers, coffee/espresso/beverage makers.</li>\n            <li><strong>Size 2:</strong> Convection/steam/induction ovens, refrigerators, freezers, chillers.</li>\n            <li><strong>Size 3:</strong> Trash compactors.</li>\n            <li><strong>Size 4:</strong> Bun warmers, induction ovens.</li>\n        </ul>\n    </li>\n    <li><strong>Fixed Galleys (25-31-04/05):</strong> Include in-line electrical heaters for warm air supply. The lavatory/galley ventilation system is a draw-through system with two fans in the bulk cargo area.</li>\n    <li><strong>Flexible Galleys (25-31-01/03):</strong> Can be moved forward/aft in adaptable zones. Includes area, call, and emergency lights; information signs; oxygen drops; ECS inlets/outlets; speakers; and task lighting.</li>\n    <li><strong>Bar Unit (25-31-06):</strong> Available in full-height and counter-height configurations for food and beverage service in adaptable zones.</li>\n</ul>\n\n<h3>Limitations & Memory Items</h3>\n<ul>\n    <li><strong>No specific memory items</strong> are identified for ATA 25 in the provided documentation.</li>\n    <li><strong>Key Limitations:</strong>\n        <ul>\n            <li>Seat calibration is <strong>mandatory</strong> after Captain/First Officer seat replacement.</li>\n            <li>Outboard and inboard PSUs are <strong>not interchangeable</strong>.</li>\n            <li>The stowage box is <strong>not available</strong> if an OFAR is installed.</li>\n            <li>Some outboard galley adaptable zones have <strong>no active refrigeration</strong>.</li>\n            <li>Use caution when handling passenger seats due to weight (up to 250 lb).</li>\n            <li>The <strong>Emergency OFF switch</strong> removes all power to galley modules.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>System Interactions</h3>\n<ul>\n    <li><strong>Electrical:</strong> Seats, galleys, and PSUs are powered by RPDUs and distribution panels (115V AC, 28V DC).</li>\n    <li><strong>ECS (ATA 21):</strong> Galley Cooling Units (GCU) are part of the Integrated Cooling System. Lavatory/galley ventilation uses a dedicated draw-through fan system.</li>\n    <li><strong>Water/Waste (ATA 38):</strong> Galleys receive potable water from aft tanks. Liquid and small solid waste is routed to the vacuum waste system.</li>\n    <li><strong>IFE (ATA 44):</strong> Seat-to-seat IFE data and power connections are routed through seat track covers.</li>\n    <li><strong>Fire Protection (ATA 26):</strong> The galley Emergency OFF switch is a critical fire protection action.</li>\n</ul>\n```",
+  "keyPoints": [
+    {
+      "title": "Flight Compartment Seats - General",
+      "content": "The flight compartment provides accommodations for a flight crew of 2 pilots and 2 observers. The main component groups are seats, stowage compartments, and consoles."
+    },
+    {
+      "title": "Captain and First Officer Seats - Weight and Power",
+      "content": "Each seat weighs 94 lb (43 kg). The Captain seat is powered by RPDU 71 (Right DC Bus), and the First Officer seat is powered by RPDU 72 (Right DC Bus)."
+    },
+    {
+      "title": "Captain and First Officer Seats - ECU",
+      "content": "An Electronic Control Unit (ECU) is located below each seat. It controls electrical operation and end stops. The ECU has a Seat Type Switch (PILOT/COPILOT) and a Maintenance Switch (RUN/CALIBRATION/UPLOAD)."
+    },
+    {
+      "title": "Captain and First Officer Seats - Electrical Controls",
+      "content": "Electrical controls include: Horizontal Power Switch, Vertical Power Switch, Fwd/Aft Rocker Switch (top of backrest), and Power Cut Off Switch (right side, near armrest)."
+    },
+    {
+      "title": "Captain and First Officer Seats - Manual Controls (Right Side)",
+      "content": "Manual controls on the right side include: Harness Reel Lock Control, Lumbar In/Out Control (knob), Seat Pan Tilt Control (lever), and Fwd/Aft Lever Control."
+    },
+    {
+      "title": "Captain and First Officer Seats - Manual Controls (Left Side)",
+      "content": "Manual controls on the left side include: Lumbar Up/Down Control (knob), Manual Recline Control (lever), Thigh Support Control (knob), Vertical Manual Control (lever), and Armrest Adjustment Knob."
+    },
+    {
+      "title": "Captain and First Officer Seats - Calibration Requirement",
+      "content": "A calibration procedure using the ECU is mandatory after replacement of a Captain or First Officer seat. Refer to AMM B787-A-25-11-01-00A-720A-A."
+    },
+    {
+      "title": "Observer Seats",
+      "content": "The First Observer Seat can move forward and aft and weighs 63 lb (29 kg). The Second Observer Seat is attached to the aft bulkhead, has no adjustments, and no armrests. Its seat-bottom folds up for floor stowage of large flight kits."
+    },
+    {
+      "title": "First Observer Seat - Controls and Work Table",
+      "content": "Manual adjustments include Horizontal, Vertical, Recline, Lumbar, Armrest, and Headrest. A work table folds out of the right armrest. The left armrest moves out of the usual position for storage."
+    },
+    {
+      "title": "Flight Deck Stowage and Consoles",
+      "content": "The flight deck has a stowage closet for coats and bags, plus book stowage. Consoles include forward and side consoles (Left and Right) and an observer’s console between the observer seats."
+    },
+    {
+      "title": "Passenger Compartment - General Configuration",
+      "content": "Floor reinforcements and system attachments permit the relocation of lavatories and galleys. Some zones only permit a set component configuration. Most items are customer configured or optional."
+    },
+    {
+      "title": "Passenger Seats and IFE Interface",
+      "content": "Passenger seats attach to seat tracks on the floor. In-flight entertainment (IFE) data and electrical power connections between seats are located in the passenger seat track covers. There are 10 seat tracks in a passenger cabin."
+    },
+    {
+      "title": "Passenger Service Units (PSUs) - Types and Functions",
+      "content": "PSUs are located above passenger seats. Types include: Filler panel, Temperature sensor panel, Information sign panel, Oxygen panel, Reading light panel, Passenger air outlet (PAO) panel, Video panel, Passenger service module (PSM) panel, and Medical outlet panel."
+    },
+    {
+      "title": "PSUs - Interchangeability and Medical Outlets",
+      "content": "Outboard and inboard PSUs are not interchangeable, but components are interchangeable between PSUs. Outboard PSUs include sidewall wash lights. Medical outlet panels are located at the first PSU forward of doors 2L and 4L and have a universal AC receptacle and 28v DC receptacle."
+    },
+    {
+      "title": "Overhead Stowage Bins and Closets",
+      "content": "Overhead stowage bins are located inboard and outboard for carry-on baggage. Closets attach to seat tracks, are nonmetallic, and feature LED lighting, coat rods, and adjustable shelves. Types include centerline, outboard, under bin, and centerline lavatory combination closets."
+    },
+    {
+      "title": "Partitions, Class Dividers, and Curtains",
+      "content": "Partitions and class dividers attach to seat tracks and are nonmetallic. Full-height partitions use ceiling structure for top support; under bin partitions and class dividers use the PSU for top support. Curtains can go across an aisle."
+    },
+    {
+      "title": "Flight Attendant Seats and Stowage",
+      "content": "Flight attendant seats attach to the floor. An attendant pod is located above the seat for stowage of emergency equipment. Floor-mounted stowage boxes hold emergency and other equipment."
+    },
+    {
+      "title": "Service Outlets (Option)",
+      "content": "Located adjacent to passenger entry doors (PED), near the floor. They provide electrical connection for cabin servicing equipment on the ground. Supplied by RPDUs with 115v ac, 400 Hz."
+    },
+    {
+      "title": "Memory Items",
+      "content": "No memory items were identified in the provided text for ATA 25."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the crew capacity of the B787 flight compartment?",
+      "back": "2 pilots and 2 observers.",
+      "hint": "Think about the number of seats.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Where is the life vest stowed for the Captain and First Officer seats?",
+      "back": "In the back of each seat.",
+      "hint": "Check behind the pilot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the weight of a Captain or First Officer seat?",
+      "back": "94 lb (43 kg).",
+      "hint": "Nearly 100 pounds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "Which RPDUs supply power to the Captain and First Officer seats?",
+      "back": "Captain seat: RPDU 71 (Right DC Bus). First Officer seat: RPDU 72 (Right DC Bus).",
+      "hint": "Both are on the Right DC Bus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the Electronic Control Unit (ECU) on a pilot seat?",
+      "back": "Controls electrical operation and end stops.",
+      "hint": "It's the brain of the seat's electric movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the mandatory procedure after replacing a Captain or First Officer seat?",
+      "back": "A calibration procedure using the ECU.",
+      "hint": "Refer to AMM B787-A-25-11-01-00A-720A-A.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the two types of observer seats and how do they differ in movement?",
+      "back": "First Observer Seat: can move forward and aft. Second Observer Seat: attached to the aft bulkhead, does not move.",
+      "hint": "One is on tracks, the other is fixed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the weight of the First Observer seat?",
+      "back": "63 lb (29 kg).",
+      "hint": "Lighter than the pilot seats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is located between the two observer seats?",
+      "back": "The Observer’s Console, which contains a maintenance laptop wired connection and a power connection.",
+      "hint": "It's a workstation for observers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "Where are the in-flight entertainment (IFE) connections between passenger seats located?",
+      "back": "In the passenger seat track covers.",
+      "hint": "Look at the floor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How many seat tracks are in a passenger cabin?",
+      "back": "10.",
+      "hint": "A round number.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "Are outboard and inboard Passenger Service Units (PSUs) interchangeable?",
+      "back": "No, they are not interchangeable. However, components are interchangeable between PSUs.",
+      "hint": "Think about sidewall wash lights.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What additional feature do outboard PSUs have that inboard PSUs do not?",
+      "back": "Sidewall wash lights.",
+      "hint": "They illuminate the sidewall.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "Where is the medical outlet panel located in the passenger cabin?",
+      "back": "At the first PSU forward of doors 2L and 4L.",
+      "hint": "Near specific doors.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What receptacles are available at the medical outlet panel?",
+      "back": "A universal AC receptacle and a 28V DC receptacle.",
+      "hint": "Both AC and DC power.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "How are full-height partitions supported at the top?",
+      "back": "They use the ceiling structure for top support.",
+      "hint": "They need a strong anchor above.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "How are under bin partitions and class dividers supported at the top?",
+      "back": "They use the PSU for top support.",
+      "hint": "They attach to the service unit above.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What material are closets, partitions, and class dividers made of?",
+      "back": "Nonmetallic.",
+      "hint": "Lightweight and fire-resistant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "Where are service outlets (option) located and what power do they provide?",
+      "back": "Adjacent to passenger entry doors (PED), near the floor. They provide 115V AC, 400 Hz from RPDUs.",
+      "hint": "Used for ground servicing.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the Attendant Pod?",
+      "back": "Located above the flight attendant seat for stowage of emergency equipment.",
+      "hint": "It's an overhead storage for safety gear.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multichoice",
+      "question": "What is the total flight crew capacity accommodated by the flight compartment equipment?",
+      "options": [
+        "2 pilots",
+        "2 pilots and 1 observer",
+        "2 pilots and 2 observers",
+        "2 pilots, 2 observers, and 1 instructor"
+      ],
+      "correctAnswer": "2 pilots and 2 observers",
+      "explanation": "The flight compartment equipment provides accommodations for a flight crew of 2 pilots and 2 observers.",
+      "difficulty": "easy",
+      "realWorldExample": "During a long-haul flight, the cockpit may have two pilots at the controls and two relief pilots or observers seated behind them."
+    },
+    {
+      "id": 2,
+      "type": "multichoice",
+      "question": "Where is the life vest stowage located for the Captain and First Officer seats?",
+      "options": [
+        "Under the seat pan",
+        "In the overhead console",
+        "In the back of each seat",
+        "In the side console"
+      ],
+      "correctAnswer": "In the back of each seat",
+      "explanation": "The life vest stowage is located in the back of each Captain and First Officer seat.",
+      "difficulty": "easy",
+      "realWorldExample": "In an emergency ditching situation, pilots can quickly reach behind their seat to retrieve their life vest."
+    },
+    {
+      "id": 3,
+      "type": "multichoice",
+      "question": "What is the weight of a Captain or First Officer seat?",
+      "options": [
+        "63 lb (29 kg)",
+        "94 lb (43 kg)",
+        "75 lb (34 kg)",
+        "110 lb (50 kg)"
+      ],
+      "correctAnswer": "94 lb (43 kg)",
+      "explanation": "Each Captain and First Officer seat weighs 94 lb (43 kg).",
+      "difficulty": "medium",
+      "realWorldExample": "When replacing a pilot seat, maintenance personnel must account for the 94 lb weight during handling and installation."
+    },
+    {
+      "id": 4,
+      "type": "multichoice",
+      "question": "Which RPDU supplies power to the Captain seat?",
+      "options": [
+        "RPDU 72 (Right DC Bus)",
+        "RPDU 71 (Right DC Bus)",
+        "RPDU 71 (Left DC Bus)",
+        "RPDU 72 (Left DC Bus)"
+      ],
+      "correctAnswer": "RPDU 71 (Right DC Bus)",
+      "explanation": "The Captain seat is powered by RPDU 71 on the Right DC Bus.",
+      "difficulty": "medium",
+      "realWorldExample": "If the Captain seat loses electrical adjustment, a maintenance technician would check RPDU 71 for faults."
+    },
+    {
+      "id": 5,
+      "type": "multichoice",
+      "question": "What is the function of the Electronic Control Unit (ECU) located below each pilot seat?",
+      "options": [
+        "Provides manual recline control",
+        "Controls the seat heating system",
+        "Controls electrical operation and end stops",
+        "Manages the seat armrest adjustment"
+      ],
+      "correctAnswer": "Controls electrical operation and end stops",
+      "explanation": "The ECU controls the electrical operation of the seat and its end stops.",
+      "difficulty": "medium",
+      "realWorldExample": "If a pilot seat stops moving before reaching its full travel, the ECU end stop settings may need calibration."
+    },
+    {
+      "id": 6,
+      "type": "multichoice",
+      "question": "What is the correct setting for the ECU Maintenance Switch during normal operations?",
+      "options": [
+        "CALIBRATION",
+        "UPLOAD",
+        "RUN",
+        "STANDBY"
+      ],
+      "correctAnswer": "RUN",
+      "explanation": "The Maintenance Switch should be set to RUN for normal operations.",
+      "difficulty": "medium",
+      "realWorldExample": "After completing a seat calibration, the technician must return the ECU Maintenance Switch to RUN before returning the aircraft to service."
+    },
+    {
+      "id": 7,
+      "type": "multichoice",
+      "question": "Which of the following is an electrical control on the Captain/First Officer seat?",
+      "options": [
+        "Lumbar In/Out Control (Knob)",
+        "Manual Recline Control (Lever)",
+        "Horizontal Power Switch",
+        "Seat Pan Tilt Control (Lever)"
+      ],
+      "correctAnswer": "Horizontal Power Switch",
+      "explanation": "The Horizontal Power Switch is an electrical control located on the right side of the seat.",
+      "difficulty": "easy",
+      "realWorldExample": "A pilot uses the Horizontal Power Switch to electrically move the seat forward or aft for optimal rudder pedal reach."
+    },
+    {
+      "id": 8,
+      "type": "multichoice",
+      "question": "After replacement of a Captain or First Officer seat, what procedure is mandatory?",
+      "options": [
+        "A functional test of the manual recline",
+        "A lubrication of the floor tracks",
+        "A calibration procedure using the ECU",
+        "A replacement of the life vest"
+      ],
+      "correctAnswer": "A calibration procedure using the ECU",
+      "explanation": "A calibration procedure using the ECU is mandatory after replacement of a Captain or First Officer seat.",
+      "difficulty": "hard",
+      "realWorldExample": "When a new pilot seat is installed, the maintenance team must perform the ECU calibration per AMM task B787-A-25-11-01-00A-720A-A to ensure correct travel limits."
+    },
+    {
+      "id": 9,
+      "type": "multichoice",
+      "question": "How does the First Observer Seat differ from the Second Observer Seat?",
+      "options": [
+        "The First Observer Seat is heavier",
+        "The First Observer Seat can move forward and aft",
+        "The First Observer Seat has no armrests",
+        "The First Observer Seat is attached to the aft bulkhead"
+      ],
+      "correctAnswer": "The First Observer Seat can move forward and aft",
+      "explanation": "The First Observer Seat can move forward and aft, while the Second Observer Seat is fixed to the aft bulkhead.",
+      "difficulty": "easy",
+      "realWorldExample": "A jumpseat rider in the First Observer position can slide the seat forward to access the forward console or aft for more legroom."
+    },
+    {
+      "id": 10,
+      "type": "multichoice",
+      "question": "What is the weight of the First Observer Seat?",
+      "options": [
+        "94 lb (43 kg)",
+        "45 lb (20 kg)",
+        "63 lb (29 kg)",
+        "75 lb (34 kg)"
+      ],
+      "correctAnswer": "63 lb (29 kg)",
+      "explanation": "The First Observer Seat weighs 63 lb (29 kg).",
+      "difficulty": "medium",
+      "realWorldExample": "When reconfiguring the cockpit for a training flight, the lighter weight of the observer seat makes it easier to remove and install."
+    },
+    {
+      "id": 11,
+      "type": "multichoice",
+      "question": "Where is the First Observer Seat work table located?",
+      "options": [
+        "In the left armrest",
+        "In the right armrest",
+        "In the seat back",
+        "Under the seat pan"
+      ],
+      "correctAnswer": "In the right armrest",
+      "explanation": "The First Observer Seat work table folds out of the right armrest.",
+      "difficulty": "medium",
+      "realWorldExample": "An FAA observer on a certification flight can deploy the work table from the right armrest to hold documents."
+    },
+    {
+      "id": 12,
+      "type": "multichoice",
+      "question": "What is a unique feature of the Second Observer Seat?",
+      "options": [
+        "It has electric recline",
+        "It has a fold-up seat bottom for floor stowage",
+        "It has a work table",
+        "It has adjustable lumbar support"
+      ],
+      "correctAnswer": "It has a fold-up seat bottom for floor stowage",
+      "explanation": "The Second Observer Seat bottom folds up to allow floor stowage of large flight kits.",
+      "difficulty": "medium",
+      "realWorldExample": "A pilot flying as an observer can fold up the seat to store a large flight bag on the floor."
+    },
+    {
+      "id": 13,
+      "type": "multichoice",
+      "question": "What is located in the Observer's Console between the observer seats?",
+      "options": [
+        "A coffee maker",
+        "A maintenance laptop wired connection and power connection",
+        "An extra life vest",
+        "A flight manual stowage"
+      ],
+      "correctAnswer": "A maintenance laptop wired connection and power connection",
+      "explanation": "The Observer's Console contains a maintenance laptop wired connection and a power connection.",
+      "difficulty": "hard",
+      "realWorldExample": "A maintenance engineer can connect a laptop to the aircraft systems from the Observer's Console during troubleshooting."
+    },
+    {
+      "id": 14,
+      "type": "multichoice",
+      "question": "How many seat tracks are typically found in a passenger cabin?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "10",
+      "explanation": "There are 10 seat tracks in a passenger cabin.",
+      "difficulty": "hard",
+      "realWorldExample": "When installing a new seat configuration, the installation team uses the 10 floor tracks to secure the seats."
+    },
+    {
+      "id": 15,
+      "type": "multichoice",
+      "question": "Where are the in-flight entertainment (IFE) connections between seats located?",
+      "options": [
+        "Inside the seat cushion",
+        "In the passenger seat track covers",
+        "In the overhead bins",
+        "In the PSU"
+      ],
+      "correctAnswer": "In the passenger seat track covers",
+      "explanation": "Seat-to-seat wiring for IFE data and electrical power connect through the passenger seat track covers.",
+      "difficulty": "medium",
+      "realWorldExample": "If a row of seats loses IFE power, a technician might inspect the seat track covers for damaged wiring connections."
+    },
+    {
+      "id": 16,
+      "type": "multichoice",
+      "question": "Which PSU component is located at the first PSU forward of doors 2L and 4L?",
+      "options": [
+        "Oxygen panel",
+        "Medical outlet panel",
+        "Video panel",
+        "Temperature sensor panel"
+      ],
+      "correctAnswer": "Medical outlet panel",
+      "explanation": "The medical outlet panel is located at the first PSU forward of doors 2L and 4L.",
+      "difficulty": "hard",
+      "realWorldExample": "In a medical emergency, a flight attendant can use the medical outlet at door 2L to power medical equipment."
+    },
+    {
+      "id": 17,
+      "type": "multichoice",
+      "question": "What type of power does the medical outlet panel provide?",
+      "options": [
+        "115v ac, 400 Hz only",
+        "28v DC only",
+        "Universal AC receptacle and 28v DC receptacle",
+        "12v DC only"
+      ],
+      "correctAnswer": "Universal AC receptacle and 28v DC receptacle",
+      "explanation": "The medical outlet panel has a universal AC receptacle and a 28v DC receptacle.",
+      "difficulty": "hard",
+      "realWorldExample": "A doctor on board can use the universal AC outlet to power a portable defibrillator."
+    },
+    {
+      "id": 18,
+      "type": "multichoice",
+      "question": "What provides top support for full-height partitions?",
+      "options": [
+        "The floor tracks",
+        "The PSU",
+        "The ceiling structure",
+        "The overhead bins"
+      ],
+      "correctAnswer": "The ceiling structure",
+      "explanation": "Full-height partitions use the ceiling structure for top support.",
+      "difficulty": "medium",
+      "realWorldExample": "When installing a full-height class divider, the installation team must ensure it is securely attached to the ceiling structure."
+    },
+    {
+      "id": 19,
+      "type": "truefalse",
+      "question": "Outboard and inboard PSUs are interchangeable.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Outboard and inboard PSUs are not interchangeable, although components within them are.",
+      "difficulty": "medium",
+      "realWorldExample": "A technician cannot swap an outboard PSU with an inboard PSU; they must order the correct part for the specific location."
+    },
+    {
+      "id": 20,
+      "type": "truefalse",
+      "question": "The Second Observer Seat has armrests.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Second Observer Seat has no armrests.",
+      "difficulty": "easy",
+      "realWorldExample": "An observer seated in the second observer position will not have armrests available."
+    },
+    {
+      "id": 21,
+      "type": "truefalse",
+      "question": "Closets in the passenger cabin are made of metallic materials.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Closets are made of nonmetallic materials.",
+      "difficulty": "medium",
+      "realWorldExample": "The nonmetallic construction of closets helps reduce overall aircraft weight."
+    },
+    {
+      "id": 22,
+      "type": "truefalse",
+      "question": "The Captain seat is powered by RPDU 72.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Captain seat is powered by RPDU 71. The First Officer seat is powered by RPDU 72.",
+      "difficulty": "medium",
+      "realWorldExample": "If the Captain seat has no power, the technician should check RPDU 71, not RPDU 72."
+    },
+    {
+      "id": 23,
+      "type": "fillblank",
+      "question": "The ECU Seat Type Switch should be set to ______ for the Captain seat.",
+      "options": [],
+      "correctAnswer": "PILOT",
+      "explanation": "The Seat Type Switch is set to PILOT for the Captain seat and COPILOT for the First Officer seat.",
+      "difficulty": "hard",
+      "realWorldExample": "During seat installation, the technician must set the ECU Seat Type Switch to PILOT for the left seat to ensure correct position mapping."
+    },
+    {
+      "id": 24,
+      "type": "fillblank",
+      "question": "The First Observer Seat work table folds out of the ______ armrest.",
+      "options": [],
+      "correctAnswer": "right",
+      "explanation": "The work table is located in the right armrest of the First Observer Seat.",
+      "difficulty": "medium",
+      "realWorldExample": "An observer can deploy the table from the right armrest to hold a chart or laptop."
+    },
+    {
+      "id": 25,
+      "type": "fillblank",
+      "question": "Outboard PSUs include ______ wash lights.",
+      "options": [],
+      "correctAnswer": "sidewall",
+      "explanation": "Outboard PSUs include sidewall wash lights, which inboard PSUs do not.",
+      "difficulty": "hard",
+      "realWorldExample": "The sidewall wash lights in the outboard PSUs provide ambient lighting along the cabin walls."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 25 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Captain/First Officer Seat Weight",
+      "value": 94,
+      "condition": "Per seat",
+      "unit": "lb"
+    },
+    {
+      "parameter": "Captain/First Officer Seat Weight",
+      "value": 43,
+      "condition": "Per seat",
+      "unit": "kg"
+    },
+    {
+      "parameter": "First Observer Seat Weight",
+      "value": 63,
+      "condition": "Per seat",
+      "unit": "lb"
+    },
+    {
+      "parameter": "First Observer Seat Weight",
+      "value": 29,
+      "condition": "Per seat",
+      "unit": "kg"
+    },
+    {
+      "parameter": "Flight Crew Capacity",
+      "value": 2,
+      "condition": "Pilots",
+      "unit": "persons"
+    },
+    {
+      "parameter": "Flight Crew Capacity",
+      "value": 2,
+      "condition": "Observers",
+      "unit": "persons"
+    },
+    {
+      "parameter": "Passenger Seat Tracks",
+      "value": 10,
+      "condition": "Per passenger cabin",
+      "unit": "tracks"
+    },
+    {
+      "parameter": "Second Observer Seat Adjustments",
+      "value": 0,
+      "condition": "No adjustments available",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Captain Seat Power Supply",
+      "value": "RPDU 71",
+      "condition": "Right DC Bus",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "First Officer Seat Power Supply",
+      "value": "RPDU 72",
+      "condition": "Right DC Bus",
+      "unit": "N/A"
+    }
+  ]
+}

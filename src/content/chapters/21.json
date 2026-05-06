@@ -1,0 +1,444 @@
+{
+  "ata": "21",
+  "title": "Air Conditioning",
+  "pages": 815,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 21 Air Conditioning System – Comprehensive Training Summary</h3>\n\n<p>This summary provides a consolidated overview of the B787 Air Conditioning system, covering the primary air supply, pack conditioning, and temperature control subsystems. The system is designed to provide a comfortable cabin environment by controlling temperature, pressure, and airflow across multiple zones.</p>\n\n<h3>System Overview</h3>\n<p>The B787 air conditioning system is a bleed-less architecture, meaning it does not use engine bleed air for cabin pressurization or air conditioning. Instead, it relies on electrically driven <strong>Cabin Air Compressors (CACs)</strong> to supply fresh, compressed outside air. This air is then conditioned by the <strong>Air Cycle Machine (ACM)</strong> within each pack, cooled, dehumidified, and mixed with recirculated air before being distributed to the cabin and flight deck. The system is controlled by two <strong>Pack Control Units (PCUs)</strong> and interfaces with the <strong>Common Core System (CCS)</strong> for overall management and fault detection.</p>\n\n<h3>Primary Components</h3>\n<ul>\n    <li><strong>Cabin Air Compressor (CAC):</strong> An electric motor-driven compressor using <strong>air bearings</strong> for high-speed operation. It pulls in external air, compresses it, and sends hot, high-pressure air to the ozone converter and the pack. The <strong>Inlet Deflector Door</strong> protects the CAC from Foreign Object Debris (FOD) and water ingestion.</li>\n    <li><strong>Ozone Converter:</strong> Receives hot, high-pressure air from the CAC and removes ozone from the cabin air supply.</li>\n    <li><strong>Pack Control Unit (PCU):</strong> The primary controller for each air conditioning pack. It monitors temperatures, controls ram air flow, and commands the <strong>Common Motor Start Controller (CMSC)</strong> to regulate CAC speed and pack flow.</li>\n    <li><strong>Air Cycle Machine (ACM):</strong> A turbine-driven machine that cools the compressed air. It consists of a compressor, two turbines (T1 and T2), and a shaft. The pressure from the CACs is sufficient to turn the ACM.</li>\n    <li><strong>Condenser &amp; Water Extractor:</strong> The condenser is an air-to-air heat exchanger that removes heat to condense water vapor. The <strong>Water Extractor</strong> collects the liquid water and sends it to a <strong>Water Spray Nozzle</strong> in the ram air duct to improve cooling efficiency.</li>\n    <li><strong>Low Limit Valve (LLV):</strong> Controls the temperature of air entering the condenser’s secondary channel to prevent ice formation. It opens to allow warm air to bypass the T1 turbine.</li>\n    <li><strong>Trim Air System:</strong> Consists of <strong>Trim Air Pressure Regulator Valves</strong> (2), <strong>Trim Valves</strong> (6), and <strong>Zonal Duct Heaters</strong> (2). It mixes hot air from the CAC outlet with cool pack air to achieve precise zone temperatures.</li>\n    <li><strong>Integrated Cooling System (ICS):</strong> A refrigeration system that provides cold cooling fluid to galleys and pack bays to cool moist recirculation air.</li>\n</ul>\n\n<h3>Normal Operation</h3>\n<ul>\n    <li><strong>Air Supply:</strong> The CACs pull external air through a duct system. The ram air scoop is <strong>always open</strong>. On the ground, typically only <strong>one CAC per pack</strong> operates.</li>\n    <li><strong>Pack Air Flow Path:</strong> CAC → Ozone Converter → ACM Compressor → Secondary Heat Exchanger → Condenser (Primary Channel) → Water Extractor → (Split to T1 Turbine Inlet &amp; LLV Inlet). Cold air from T1 outlet flows through the Condenser’s Secondary Channel, then to the T2 turbine, becoming pack discharge air.</li>\n    <li><strong>Temperature Control:</strong> The PCU monitors sensors and commands the LLV to maintain the condenser secondary channel at a low limit of <strong>34°F (1°C)</strong> to prevent ice. The trim air system mixes hot air with cool pack air to achieve selected zone temperatures (range: <strong>65°F to 85°F</strong>).</li>\n    <li><strong>Water Removal:</strong> Condensed water is extracted and sprayed onto the secondary heat exchanger inlet face in the ram air duct to improve cooling efficiency.</li>\n</ul>\n\n<h3>Key Specifications</h3>\n<ul>\n    <li><strong>System Voltage:</strong> Specific to B787-8/9/10 (GEnx) variant.</li>\n    <li><strong>CAC Type:</strong> Motor-driven compressor with <strong>air bearings</strong>.</li>\n    <li><strong>Pack Air Temperature:</strong> Out of secondary heat exchanger is monitored to be <strong>45°F (7°C)</strong>.</li>\n    <li><strong>Condenser Low Limit:</strong> <strong>34°F (1°C)</strong> (controlled by LLV).</li>\n    <li><strong>Trim Air Pressure:</strong> Regulated to be <strong>5 psi more than cabin pressure</strong>, with a range of <strong>2.0 to 9.5 psi</strong> relative to cabin pressure.</li>\n    <li><strong>Temperature Selection Range:</strong> <strong>65°F (18°C) to 85°F (29°C)</strong> for flight deck and passenger master temperature.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n    <li><strong>Dispatch (MMEL):</strong> Permitted with <strong>one CAC per pack inoperative</strong> (deactivated). Also permitted with a <strong>trim air pressure regulator valve inoperative</strong> (deactivated closed) if flight is within <strong>60 minutes of landing</strong>.</li>\n    <li><strong>Altitude &amp; Mode Limitations:</strong>\n        <ul>\n            <li><strong>LLV Full Open:</strong> Above <strong>25,000 feet</strong>, or during economy cooling mode change, or when external air temperature is less than <strong>35°F</strong> with malfunctioning sensors.</li>\n            <li><strong>Condenser Bypass Mode:</strong> Above <strong>29,000 feet</strong> with certain ECV failures.</li>\n        </ul>\n    </li>\n    <li><strong>Maintenance Intervals:</strong> Restore left primary/secondary pack and PECS heat exchangers every <strong>3 years</strong>.</li>\n    <li><strong>Variant Differences:</strong> The <strong>787-10</strong> replaces the Forward Cargo Air Conditioning system with a Forward Cargo Compartment Conditioned Air Distribution System. Changes also exist in pack cooling, recirculation, and cargo heating systems across variants.</li>\n</ul>\n\n<h3>System Interactions</h3>\n<ul>\n    <li><strong>CAC → Ozone Converter → Pack &amp; Trim Air:</strong> The CAC sends hot, high-pressure air through the ozone converter. The output supplies both the pack and the trim air system.</li>\n    <li><strong>PCU → CMSC → CAC:</strong> The PCU controls CAC speed and pack flow by sending data to the CMSC.</li>\n    <li><strong>Pack → Trim Air System:</strong> The pack produces cool, dry air. The trim air system mixes hot air with this cool air for zone temperature control.</li>\n    <li><strong>ICS → Galleys &amp; Pack Bay:</strong> The ICS provides cold cooling fluid to galleys for food preservation and to pack bays to cool moist recirculation air.</li>\n    <li><strong>CAC → Add Heat Valve (AHV):</strong> The AHV controls CAC output temperature and provides backup surge control by sending warm air back to the CAC inlet.</li>\n    <li><strong>Trim Air System → PCU &amp; CCS:</strong> The PCU uses airplane data, zone temperatures, and duct temperatures to control trim valves and pressure regulators. The CCS provides data display and system monitoring.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Cabin Air Compressor (CAC) Air Bearings",
+      "content": "The CAC uses air bearings, not oil, to operate at very high speeds. This is a critical design difference from previous aircraft, requiring specific maintenance and operational awareness."
+    },
+    {
+      "title": "Inlet Deflector Door FOD Protection",
+      "content": "The inlet deflector door protects the CAC from Foreign Object Debris (FOD) and water ingestion on the ground. This door is a critical component for ground operations and must be verified serviceable before dispatch."
+    },
+    {
+      "title": "Pack Control Unit (PCU) to CMSC Interface",
+      "content": "The PCU controls CAC speed and pack flow by sending data to the Common Motor Start Controller (CMSC), not directly to the motor. This interface is a key troubleshooting point for pack flow faults."
+    },
+    {
+      "title": "Condenser Low Limit Temperature (34°F/1°C)",
+      "content": "The condenser secondary channel air temperature is controlled to a minimum of 34°F (1°C) to prevent ice formation. This is a critical limit monitored by the PCU via the Low Limit Valve (LLV)."
+    },
+    {
+      "title": "Water Spray Nozzle Efficiency Improvement",
+      "content": "Water extracted from the condenser is sprayed onto the secondary heat exchanger in the ram air duct to improve cooling efficiency. This water reuse system is essential for pack performance in hot conditions."
+    },
+    {
+      "title": "MMEL Dispatch with One CAC Inoperative",
+      "content": "The Boeing MMEL permits dispatch with one CAC inoperative in each pack, provided the inoperative CAC is deactivated. This is a critical operational limitation for maintenance planning and dispatch decisions."
+    },
+    {
+      "title": "787-10 Forward Cargo System Change",
+      "content": "The 787-10 replaces the Forward Cargo Air Conditioning (FCAC) system with a Forward Cargo Compartment Conditioned Air Distribution System. This is a key variant difference that affects system knowledge and troubleshooting."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What type of bearings does the Cabin Air Compressor (CAC) use, and what is the benefit?",
+      "back": "The CAC uses air bearings. This allows it to operate at very high speeds.",
+      "hint": "Think about lubrication and friction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the function of the Inlet Deflector Door on the CAC?",
+      "back": "It provides FOD (Foreign Object Debris) protection to the CAC inlet, preventing water or debris from being pulled in while on the ground.",
+      "hint": "Protection from ground hazards.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What component controls the efficiency of the CAC and prevents surges?",
+      "back": "The Variable Diffuser.",
+      "hint": "It is part of the CAC inlet and has an external actuator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of the Add Heat Valve (AHV)?",
+      "back": "It controls the CAC output air temperature and supplies backup surge control by sending warm air back to the CAC inlet.",
+      "hint": "It recirculates hot air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "Which component receives data from the Pack Control Unit (PCU) to directly control CAC speed and pack flow?",
+      "back": "The Common Motor Start Controller (CMSC).",
+      "hint": "It's the middleman between the PCU and the CAC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the Ozone Converter in the air conditioning system?",
+      "back": "It removes ozone from the cabin air supply.",
+      "hint": "It treats the air for a specific gas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc7",
+      "front": "How does the Integrated Cooling System (ICS) contribute to the air conditioning system?",
+      "back": "It uses a refrigeration system to make cold cooling fluid. This fluid goes to the galleys for food carts and to each pack bay to cool the moist, lower recirculation air.",
+      "hint": "It provides cold fluid to two different areas.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the MMEL limitation regarding the dispatch of the aircraft with an inoperative CAC?",
+      "back": "The Boeing MMEL permits dispatch with one CAC in each air conditioning pack inoperative, provided the inoperative CAC is deactivated.",
+      "hint": "Think about the number of CACs per pack.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the Low Limit Valve (LLV) in the pack?",
+      "back": "It controls the temperature of the pack air entering the secondary (cooling) channel of the condenser to prevent ice formation.",
+      "hint": "It prevents a specific weather phenomenon.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the low limit temperature for the secondary channel air in the condenser?",
+      "back": "34°F (1°C).",
+      "hint": "This is to prevent ice formation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "Describe the path of the water removed by the Water Extractor.",
+      "back": "The Water Extractor collects liquid water from the condenser and sends it to the ram air heat exchangers via a spray nozzle.",
+      "hint": "The water is reused for cooling.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Water Spray Nozzle?",
+      "back": "It sprays water from the water extractor onto the upstream face of the secondary heat exchanger in the ram air duct to improve its cooling efficiency.",
+      "hint": "It improves the performance of a heat exchanger.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the primary controller for the air conditioning pack?",
+      "back": "The Pack Control Unit (PCU).",
+      "hint": "It monitors pack air temperature and controls ram air flow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the function of the Condenser in the pack?",
+      "back": "It is an air-to-air heat exchanger that removes heat from pack supply air to condense water vapor into liquid for removal.",
+      "hint": "It changes the state of water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the PECS HX (Power Electronics Cooling System Heat Exchanger) Assembly?",
+      "back": "It cools the PECS coolant. The insert is a spacer that allows ram air to flow into the PECS HX.",
+      "hint": "It cools a liquid used for electronics.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What type of bearings does the Cabin Air Compressor (CAC) use to operate at very high speeds?",
+      "options": [
+        "Roller bearings",
+        "Ball bearings",
+        "Air bearings",
+        "Magnetic bearings"
+      ],
+      "correctAnswer": "Air bearings",
+      "explanation": "The CAC uses air bearings, which allow it to operate at very high speeds without physical contact, reducing wear and maintenance.",
+      "difficulty": "easy",
+      "realWorldExample": "When a CAC spools up on the ground, the air bearings provide a frictionless support system, enabling the compressor to reach high RPMs quickly for efficient cabin pressurization."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the primary function of the Inlet Deflector Door on the CAC?",
+      "options": [
+        "To increase airflow to the CAC",
+        "To provide FOD protection to the CAC inlet",
+        "To regulate the temperature of incoming air",
+        "To direct air to the ozone converter"
+      ],
+      "correctAnswer": "To provide FOD protection to the CAC inlet",
+      "explanation": "The Inlet Deflector Door is a special door on the inlet duct that protects the CACs from pulling in water or FOD while on the ground.",
+      "difficulty": "easy",
+      "realWorldExample": "During taxi on a wet runway, the Inlet Deflector Door prevents water from being ingested into the CAC, which could cause damage to the high-speed air bearings."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "question": "Which component controls the CAC output air temperature and supplies backup surge control?",
+      "options": [
+        "Variable Diffuser",
+        "Ozone Converter",
+        "Add Heat Valve (AHV)",
+        "Pack Control Unit (PCU)"
+      ],
+      "correctAnswer": "Add Heat Valve (AHV)",
+      "explanation": "The Add Heat Valve (AHV) controls CAC output air temperature and supplies backup surge control by sending warm air back to the CAC inlet.",
+      "difficulty": "medium",
+      "realWorldExample": "If the CAC outlet temperature is too low for pack demand, the AHV opens to recirculate some hot discharge air back to the inlet, raising the outlet temperature to the required level."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "question": "What is the function of the Ozone Converter in the air conditioning system?",
+      "options": [
+        "To cool the compressed air",
+        "To remove ozone from the cabin air supply",
+        "To control the speed of the CAC",
+        "To condense water vapor from the air"
+      ],
+      "correctAnswer": "To remove ozone from the cabin air supply",
+      "explanation": "The Ozone Converter receives hot, high-pressure air from the CAC and removes ozone from the cabin air supply to ensure air quality.",
+      "difficulty": "easy",
+      "realWorldExample": "At high altitudes, ozone levels in the atmosphere are higher; the ozone converter ensures that the air entering the cabin meets health and safety standards."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "question": "Which unit receives data from the PCU to directly control CAC speed and pack flow?",
+      "options": [
+        "Common Motor Start Controller (CMSC)",
+        "Integrated Cooling System (ICS)",
+        "Air Cycle Machine (ACM)",
+        "Add Heat Valve (AHV)"
+      ],
+      "correctAnswer": "Common Motor Start Controller (CMSC)",
+      "explanation": "The PCU sends data to the CMSC, which directly controls CAC speed and pack flow.",
+      "difficulty": "medium",
+      "realWorldExample": "When the flight deck selects a higher pack flow, the PCU commands the CMSC to increase the CAC motor speed, providing more compressed air to the packs."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "question": "What is the purpose of the Integrated Cooling System (ICS) in relation to the air conditioning packs?",
+      "options": [
+        "To provide cooling for the CAC motors",
+        "To cool the moist, lower recirculation air in each pack bay",
+        "To heat the cabin air during cold weather",
+        "To control the temperature of the trim air"
+      ],
+      "correctAnswer": "To cool the moist, lower recirculation air in each pack bay",
+      "explanation": "The ICS uses a refrigeration system to make cold cooling fluid, which goes to each pack bay to decrease the temperature of the moist, lower recirculation air.",
+      "difficulty": "medium",
+      "realWorldExample": "On a hot day, the ICS provides chilled fluid to the pack bay heat exchangers, helping to condense moisture and cool the recirculated air before it re-enters the cabin."
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "question": "How many CACs typically operate in each pack on the ground?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "None"
+      ],
+      "correctAnswer": "One",
+      "explanation": "Usually, only one CAC in each pack operates on the ground to provide sufficient airflow while conserving electrical power.",
+      "difficulty": "easy",
+      "realWorldExample": "During ground operations with APU bleed air, only one CAC per pack runs to maintain cabin comfort, reducing electrical load on the aircraft systems."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "question": "What is the low limit temperature controlled to in the secondary channel of the condenser to prevent ice formation?",
+      "options": [
+        "32°F (0°C)",
+        "34°F (1°C)",
+        "40°F (4°C)",
+        "28°F (-2°C)"
+      ],
+      "correctAnswer": "34°F (1°C)",
+      "explanation": "The secondary channel air temperature is controlled to a low limit of 34°F (1°C) to prevent ice formation in the condenser.",
+      "difficulty": "medium",
+      "realWorldExample": "In cruise at high altitude, the PCU modulates the Low Limit Valve to ensure the condenser secondary temperature stays at or above 34°F, preventing ice from blocking airflow and reducing pack efficiency."
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "What does the Low Limit Valve (LLV) control to prevent ice formation in the condenser?",
+      "options": [
+        "The flow of ram air to the heat exchangers",
+        "The temperature of pack air entering the secondary channel of the condenser",
+        "The speed of the CAC",
+        "The amount of water sprayed into the heat exchanger"
+      ],
+      "correctAnswer": "The temperature of pack air entering the secondary channel of the condenser",
+      "explanation": "The LLV opens to allow warm air from the water extractor to bypass the T1 turbine and mix with cold T1 outlet air, controlling the condenser temperature to prevent ice.",
+      "difficulty": "hard",
+      "realWorldExample": "If the condenser inlet temperature sensor indicates a risk of icing, the PCU opens the LLV, allowing warmer air to mix with the cold turbine discharge air, raising the temperature above freezing."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "Where does the water from the water extractor get sprayed to improve cooling efficiency?",
+      "options": [
+        "Into the cabin air supply",
+        "Onto the upstream face of the secondary heat exchanger in the ram air duct",
+        "Into the CAC inlet",
+        "Onto the condenser primary channel"
+      ],
+      "correctAnswer": "Onto the upstream face of the secondary heat exchanger in the ram air duct",
+      "explanation": "The water spray nozzle sprays water from the water extractor onto the upstream face of the secondary heat exchanger in the ram air duct to improve its cooling efficiency.",
+      "difficulty": "medium",
+      "realWorldExample": "On a hot day, the water spray nozzle atomizes extracted water onto the secondary heat exchanger, where it evaporates and significantly enhances heat rejection, improving pack cooling capacity."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "What is the function of the Variable Diffuser in the CAC?",
+      "options": [
+        "To control the CAC output air temperature",
+        "To control the efficiency of the CAC and prevent surges",
+        "To remove ozone from the air",
+        "To cool the CAC motor"
+      ],
+      "correctAnswer": "To control the efficiency of the CAC and prevent surges",
+      "explanation": "The Variable Diffuser is part of the CAC inlet and is controlled by an external actuator to control efficiency and prevent surges.",
+      "difficulty": "hard",
+      "realWorldExample": "During rapid changes in pack flow demand, the Variable Diffuser adjusts its position to maintain stable airflow through the CAC compressor, preventing surge conditions that could damage the air bearings."
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "question": "According to the Boeing MMEL, what is the dispatch limitation regarding the CACs?",
+      "options": [
+        "Both CACs must be operative for dispatch",
+        "Dispatch is permitted with one CAC in each air conditioning pack inoperative, provided it is deactivated",
+        "Dispatch is not permitted with any CAC inoperative",
+        "Only the left pack CAC can be inoperative for dispatch"
+      ],
+      "correctAnswer": "Dispatch is permitted with one CAC in each air conditioning pack inoperative, provided it is deactivated",
+      "explanation": "The Boeing MMEL permits dispatch with one CAC in each air conditioning pack inoperative, provided the inoperative CAC is deactivated.",
+      "difficulty": "medium",
+      "realWorldExample": "If a CAC fails on a 787, maintenance can deactivate it, and the aircraft can be dispatched with the remaining CAC in each pack operating, allowing the flight to proceed with reduced redundancy."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "What is the source of air for the CACs?",
+      "options": [
+        "Engine bleed air",
+        "APU bleed air",
+        "External air pulled in through a duct system",
+        "Recirculated cabin air"
+      ],
+      "correctAnswer": "External air pulled in through a duct system",
+      "explanation": "The CACs pull external air in through a special duct system; the ram air scoop (inlet) is always open.",
+      "difficulty": "easy",
+      "realWorldExample": "Unlike traditional bleed air systems, the 787's CACs draw fresh outside air directly, reducing fuel burn and improving cabin air quality."
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "What component provides the cold air that flows through the secondary channel of the condenser?",
+      "options": [
+        "T2 turbine outlet",
+        "T1 turbine outlet",
+        "CAC outlet",
+        "Ram air inlet"
+      ],
+      "correctAnswer": "T1 turbine outlet",
+      "explanation": "Cold air from the T1 turbine outlet flows through the Condenser's Secondary Channel to cool the primary channel air.",
+      "difficulty": "hard",
+      "realWorldExample": "In the air cycle machine, the T1 turbine expands the air, dropping its temperature significantly; this cold air is then used in the condenser to condense water vapor from the pack supply air."
+    },
+    {
+      "id": "q15",
+      "type": "true_false",
+      "question": "The ram air scoop (inlet) for the CACs is only open during flight.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The ram air scoop (inlet) is always open, both on the ground and in flight.",
+      "difficulty": "easy",
+      "realWorldExample": "During ground operations, the ram air inlet remains open to allow the CACs to draw in outside air for cabin pressurization and cooling."
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "question": "The Add Heat Valve (AHV) can send warm air back to the CAC inlet to increase the CAC outlet air temperature.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The AHV can open to send warm air back to the CAC inlet to increase the CAC outlet air temperature as necessary.",
+      "difficulty": "medium",
+      "realWorldExample": "In cold weather, the AHV may open to recirculate some hot discharge air to prevent the CAC from operating in a surge condition and to maintain adequate outlet temperature."
+    },
+    {
+      "id": "q17",
+      "type": "true_false",
+      "question": "The Forward Cargo Air Conditioning (FCAC) system is used on all 787 variants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Forward Cargo Air Conditioning (FCAC) system has been replaced with the Forward Cargo Compartment Conditioned Air Distribution System on the 787-10.",
+      "difficulty": "medium",
+      "realWorldExample": "When working on a 787-10, technicians must refer to the new system (21-28) for cargo compartment conditioning, as the older FCAC system (21-54) is not installed."
+    },
+    {
+      "id": "q18",
+      "type": "fill_blank",
+      "question": "The Pack Control Unit (PCU) sends data to the ________ to control CAC speed and pack flow.",
+      "options": [],
+      "correctAnswer": "Common Motor Start Controller (CMSC)",
+      "explanation": "The PCU sends data to the Common Motor Start Controller (CMSC), which directly controls CAC speed and pack flow.",
+      "difficulty": "medium",
+      "realWorldExample": "When the flight crew selects a higher pack flow setting, the PCU commands the CMSC to increase the CAC motor speed accordingly."
+    },
+    {
+      "id": "q19",
+      "type": "fill_blank",
+      "question": "The ________ uses a refrigeration system to make cold cooling fluid that goes to the galleys and pack bays.",
+      "options": [],
+      "correctAnswer": "Integrated Cooling System (ICS)",
+      "explanation": "The Integrated Cooling System (ICS) uses a refrigeration system to make cold cooling fluid for galleys and pack bays.",
+      "difficulty": "medium",
+      "realWorldExample": "The ICS provides chilled fluid to galley carts to keep food cold and to pack bay heat exchangers to cool recirculated air."
+    },
+    {
+      "id": "q20",
+      "type": "fill_blank",
+      "question": "The Low Limit Valve (LLV) controls the temperature of pack air entering the ________ channel of the condenser to prevent ice formation.",
+      "options": [],
+      "correctAnswer": "secondary",
+      "explanation": "The LLV controls the temperature of pack air entering the secondary (cooling) channel of the condenser to prevent ice formation.",
+      "difficulty": "hard",
+      "realWorldExample": "The PCU monitors the condenser inlet temperature and modulates the LLV to ensure the secondary channel stays above 34°F, preventing ice from forming and blocking airflow."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 21 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Condenser secondary channel air temperature low limit",
+      "value": 34,
+      "condition": "To prevent ice formation",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Condenser secondary channel air temperature low limit",
+      "value": 1,
+      "condition": "To prevent ice formation",
+      "unit": "°C"
+    }
+  ]
+}

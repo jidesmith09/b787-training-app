@@ -1,0 +1,243 @@
+{
+  "ata": "57",
+  "title": "Wings",
+  "pages": 10,
+  "category": "Structures",
+  "summary": "<h3>ATA 57 - WINGS: Training Summary</h3>\n<p>This summary provides a concise overview of the B787 ATA 57 (Wings) system, focusing on structure, components, operation, specifications, limitations, and interactions. Use this for briefing and reference.</p>\n\n<h3>System Overview</h3>\n<p>The B787 wing is a high-aspect-ratio, swept-wing design constructed primarily from Carbon Fiber Reinforced Plastic (CFRP). This composite structure reduces weight and improves fatigue resistance compared to traditional aluminum wings. The wing box—the primary load-bearing structure—consists of front and rear spars, ribs, and one-piece upper and lower skin panels. A distinctive 17-foot raked wingtip is attached outboard to enhance aerodynamic efficiency by increasing effective span without adding high-lift devices.</p>\n\n<h3>Components and Materials</h3>\n<ul>\n<li><strong>Wing Skin Panels:</strong> One-piece upper and lower skins made from <strong>BMS 8-276, form 3, grade 190 tape</strong> (CFRP tape and fabric). They carry wing bending loads.</li>\n<li><strong>Wing Stringers:</strong> CFRP (BMS 8-276) elements bonded to the skin panels. They carry bending loads and stabilize the skin against buckling.</li>\n<li><strong>Wing Spars:</strong> Front and rear spars made from CFRP (BMS 8-276). They carry vertical shear loads and define the wing box boundaries.</li>\n<li><strong>Wing Ribs:</strong> Constructed from <strong>aluminum</strong>. They stabilize stringers, transfer air loads to the spars, and define internal compartments (e.g., fuel tanks, dry bays).</li>\n<li><strong>Raked Wingtip:</strong> A 17-foot long, aerodynamically shaped structure attached to the outboard end of the wing box. It improves lift-to-drag ratio and reduces fuel burn.</li>\n</ul>\n\n<h3>Operation and Fuel Tank Layout</h3>\n<p>The wing structure integrates fuel storage. Key boundaries are defined by rib stations:</p>\n<ul>\n<li><strong>Main Fuel Tanks (Left and Right):</strong> Located between <strong>rib 9</strong> (inboard) and <strong>rib 32</strong> (outboard) in each wing. These are the primary fuel storage areas.</li>\n<li><strong>Dry Bay:</strong> A small, non-fuel area between <strong>ribs 9 and 10</strong>. This is a critical safety feature protecting the main tank from an engine rotor burst event.</li>\n<li><strong>Center Tank:</strong> Extends between the main tanks, from <strong>left-hand rib 9</strong> to <strong>right-hand rib 9</strong>.</li>\n<li><strong>Surge Tanks:</strong> Located outboard of each main tank, between <strong>rib 32</strong> and <strong>rib 35</strong>. They accommodate fuel expansion and venting.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Primary Material:</strong> CFRP (BMS 8-276, form 3, grade 190 tape and fabric) for skins, stringers, and spars.</li>\n<li><strong>Rib Material:</strong> Aluminum.</li>\n<li><strong>Wingtip Length:</strong> 17 feet (raked design).</li>\n<li><strong>Fuel Tank Boundaries:</strong> Defined by rib stations (e.g., rib 9, rib 32, rib 35).</li>\n</ul>\n\n<h3>Limitations</h3>\n<p>No specific structural or operational limitations (e.g., airspeed, weight, or load factor limits) are listed in this training document excerpt. ATA 57 is a structural chapter and does not typically contain procedural limitations. Refer to the Aircraft Flight Manual (AFM) for operational limits.</p>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>Fuel System:</strong> The wing structure houses the main fuel tanks, surge tanks, and dry bay. The dry bay (ribs 9-10) is a critical safety interface with the engine rotor burst zone.</li>\n<li><strong>Flight Controls:</strong> The wing provides attachment points for ailerons, flaperons, and spoilers (not detailed in this excerpt).</li>\n<li><strong>Landing Gear:</strong> The main landing gear is attached to the wing structure (not detailed in this excerpt).</li>\n<li><strong>Engine:</strong> The engine pylon attaches to the wing box, and the dry bay protects the fuel tank from rotor burst debris.</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p>No memory items are associated with ATA 57 (Wings). This chapter covers structural design and does not include procedural or emergency checklist items.</p>\n\n<p><strong>Instructor's Key Points for Briefing:</strong></p>\n<ul>\n<li>The 787 wing is a <strong>CFRP box structure</strong> (skins, stringers, spars) with <strong>aluminum ribs</strong>.</li>\n<li>The <strong>raked wingtip</strong> is a key aerodynamic feature for efficiency.</li>\n<li>Fuel tank boundaries are defined by specific rib stations: <strong>rib 9</strong> (inboard tank end/dry bay), <strong>rib 32</strong> (outboard main tank end), and <strong>rib 35</strong> (surge tank end).</li>\n<li>The <strong>dry bay at ribs 9-10</strong> is a critical safety feature for rotor burst protection.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Primary Structure & Material",
+      "content": "The wing is a CFRP box structure. The upper and lower skin panels, stringers, and spars are made from BMS 8-276, form 3, grade 190 tape (CFRP). The ribs are aluminum."
+    },
+    {
+      "title": "Wing Tip Design",
+      "content": "A 17-foot long raked tip is attached to the outboard end of the wing box. This improves aerodynamic performance by increasing effective span without requiring additional high-lift devices."
+    },
+    {
+      "title": "Component Functions",
+      "content": "Wing Skin & Stringers: Carry wing bending loads. Wing Spars (Front & Rear): Carry wing vertical loads. Wing Ribs: Stabilize stringers and transfer air loads to the spars."
+    },
+    {
+      "title": "Fuel Tank Boundaries (Rib Stations)",
+      "content": "Left & Right Main Tanks: Between rib 9 (STA 285) and rib 32 (STA 872). Center Tank: Between left rib 9 and right rib 9. Surge Tanks: Between rib 32 and rib 35 (STA 944)."
+    },
+    {
+      "title": "Dry Bay Location & Purpose",
+      "content": "A small dry bay exists between ribs 9 and 10. This is a critical safety feature to protect the main fuel tank from an engine rotor burst."
+    },
+    {
+      "title": "Limitations & Memory Items",
+      "content": "No specific airspeed, weight, or structural limitations are listed in this structural overview. No memory items are associated with ATA 57."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary structural component of the B787 wing, and what are its main elements?",
+      "back": "The wing box. It consists of a front and rear spar, ribs perpendicular to stringers, and one-piece upper and lower skin panels.",
+      "hint": "Think of the main load-bearing structure inside the wing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the primary material used for the B787 wing skin panels, stringers, and spars?",
+      "back": "Carbon Fiber Reinforced Plastic (CFRP), specifically BMS 8-276, form 3, grade 190 tape and fabric.",
+      "hint": "It's a composite material specified by a Boeing Material Specification.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What material are the B787 wing ribs made from?",
+      "back": "Aluminum.",
+      "hint": "Unlike the skins and spars, these are not composite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "Describe the B787 wing tip and its primary aerodynamic benefit.",
+      "back": "A 17-foot long raked wingtip. It improves aerodynamic performance by increasing effective wingspan without requiring additional high-lift devices.",
+      "hint": "It's swept back, not a conventional winglet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the primary function of the wing skin on the B787?",
+      "back": "Carries wing bending loads.",
+      "hint": "It's the outer surface of the wing box.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What are the two primary functions of the wing stringers on the B787?",
+      "back": "1. Carry wing bending loads. 2. Stabilize the wing skin.",
+      "hint": "They run spanwise along the wing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the primary function of the wing spars (front and rear) on the B787?",
+      "back": "Carry wing vertical (shear) loads.",
+      "hint": "They form the front and rear boundaries of the wing box.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the two primary functions of the wing ribs on the B787?",
+      "back": "1. Stabilize the stringers. 2. Transfer air loads to the spars.",
+      "hint": "They run chordwise (front to back).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "Between which rib stations is the Left and Right Main Fuel Tank located in the B787 wing?",
+      "back": "Between tank end rib 9 (approximately STA 285) and tank end rib 32 (approximately STA 872).",
+      "hint": "Think inboard and outboard boundaries of the main tank.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the purpose of the dry bay between ribs 9 and 10 in the B787 wing?",
+      "back": "To protect the main fuel tank from an engine rotor burst.",
+      "hint": "It's a safety feature related to engine failure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "Where is the Center Fuel Tank located on the B787?",
+      "back": "Between the main tanks, extending from left-hand rib 9 to right-hand rib 9.",
+      "hint": "It's in the wing center section, connecting both wings.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "Where are the Surge Tanks located on the B787 wing?",
+      "back": "At the outboard ends of each main tank, between rib 32 and rib 35 (approximately STA 944).",
+      "hint": "They are the outermost fuel system compartments.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the approximate station of the outboard end of the main fuel tank (rib 32)?",
+      "back": "Approximately STA 872.",
+      "hint": "This is the boundary between the main tank and the surge tank.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the approximate station of the outboard end of the surge tank (rib 35)?",
+      "back": "Approximately STA 944.",
+      "hint": "This is the very tip of the fuel tank structure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "Are there any specific airspeed or structural limitations listed in the ATA 57 training document for the B787 wing?",
+      "back": "No. The document excerpt is a high-level structural overview and does not list specific limitations.",
+      "hint": "This chapter is about structure, not operational limits.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "Are there any memory items associated with ATA 57 (Wings) on the B787?",
+      "back": "No. ATA 57 is a structural chapter and does not typically contain procedural memory items.",
+      "hint": "Memory items are usually in systems chapters like flight controls or hydraulics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the key aerodynamic feature of the B787 wing that distinguishes it from conventional winglets?",
+      "back": "The 17-foot raked wingtip, which improves efficiency by increasing effective span.",
+      "hint": "It's a swept extension, not a vertical fin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the BMS 8-276 specification associated with on the B787 wing?",
+      "back": "The CFRP material used for the wing skin, stringers, and spars (tape and fabric, form 3, grade 190).",
+      "hint": "It's the material specification for the composite structure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "Why are the wing ribs made of aluminum instead of CFRP on the B787?",
+      "back": "The training document does not specify the reason, but it is typical for ribs to be metallic for reasons including cost, ease of attachment, and specific load paths. The key fact is they are aluminum.",
+      "hint": "Focus on the material difference from the skin/spars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the significance of rib 9 in the B787 wing fuel system?",
+      "back": "It is the inboard boundary of the left and right main fuel tanks and also the outboard boundary of the center tank. The dry bay is between rib 9 and rib 10.",
+      "hint": "It's a key structural and fuel system boundary rib.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 57 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Wing box material tensile strength",
+      "value": "190",
+      "condition": "Grade 190 tape (BMS 8-276, form 3)",
+      "unit": "ksi"
+    },
+    {
+      "parameter": "Wing tip length",
+      "value": "17",
+      "condition": "Raked tip attached outboard of wing box",
+      "unit": "ft"
+    },
+    {
+      "parameter": "Inboard main tank boundary (left wing)",
+      "value": "285",
+      "condition": "Tank end rib 9 station",
+      "unit": "STA (inches)"
+    },
+    {
+      "parameter": "Outboard main tank boundary (left wing)",
+      "value": "872",
+      "condition": "Tank end rib 32 station",
+      "unit": "STA (inches)"
+    },
+    {
+      "parameter": "Outboard surge tank boundary",
+      "value": "944",
+      "condition": "Rib 35 station",
+      "unit": "STA (inches)"
+    },
+    {
+      "parameter": "Dry bay inboard boundary",
+      "value": "9",
+      "condition": "Rib 9 (inboard of dry bay)",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Dry bay outboard boundary",
+      "value": "10",
+      "condition": "Rib 10 (outboard of dry bay)",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Main tank outboard boundary",
+      "value": "32",
+      "condition": "Tank end rib 32",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Surge tank outboard boundary",
+      "value": "35",
+      "condition": "Rib 35",
+      "unit": "rib number"
+    },
+    {
+      "parameter": "Center tank outboard boundary",
+      "value": "9",
+      "condition": "Left-hand rib 9 to right-hand rib 9",
+      "unit": "rib number"
+    }
+  ]
+}

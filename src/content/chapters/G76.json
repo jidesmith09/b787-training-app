@@ -1,0 +1,259 @@
+{
+  "ata": "G76",
+  "title": "GEnx Engine - Engine Controls",
+  "pages": 56,
+  "category": "Powerplant",
+  "summary": "Here is a training summary for B787 ATA G76 (GEnx Engine - Engine Controls), formatted in HTML as requested.\n\n```html\n<h3>B787 ATA G76: GEnx Engine Control System - Training Summary</h3>\n\n<p>This summary covers the primary components, operation, and key specifications of the GEnx Engine Control System on the B787. The system is designed for full-authority digital engine control (FADEC) with high redundancy and fault tolerance.</p>\n\n<h4>System Overview & Primary Components</h4>\n<ul>\n    <li><strong>Electronic Engine Control (EEC):</strong> The central computer for the engine. It is a dual-channel (A & B) microprocessor unit located on the left side fan case. Each channel is fully capable of independent engine control. The EEC manages thrust, monitors faults, and performs maintenance tests.</li>\n    <li><strong>Engine Monitoring Unit (EMU):</strong> Located below the EEC on the fan case. It interfaces with the EEC for engine health monitoring and data recording.</li>\n    <li><strong>Fuel Metering Unit (FMU):</strong> The primary fuel control component. It contains the <strong>Fuel Metering Valve (FMV)</strong>, which regulates fuel flow to the combustor, and the <strong>High Pressure Shutoff Valve (HPSOV)</strong>, which provides fuel shutoff.</li>\n    <li><strong>Thrust Control Module (TCM):</strong> The flight deck interface, located on the center control stand. It houses the forward and reverse thrust levers, the <strong>Fuel Control Switches</strong> (RUN/CUTOFF), and the autothrottle disconnect switches.</li>\n    <li><strong>Thrust Lever Angle (TLA) Resolvers:</strong> Each thrust lever mechanically drives two independent resolvers (one for each EEC channel) to send Thrust Resolver Angle (TRA) data to the EEC.</li>\n</ul>\n\n<h4>Operation & Control Modes</h4>\n<ul>\n    <li><strong>Thrust Control:</strong> The EEC uses <strong>fuel flow</strong> as the primary means to control engine operation. It calculates thrust based on N1 speed and other parameters.</li>\n    <li><strong>Control Modes:</strong>\n        <ul>\n            <li><strong>Normal Mode:</strong> Provides accurate thrust calculations using all available sensor inputs.</li>\n            <li><strong>Soft Alternate (Reversionary) Mode:</strong> Automatically entered upon sensor failure. Provides less accurate thrust calculations.</li>\n            <li><strong>Hard Alternate (Reversionary) Mode:</strong> Manually selected by the pilot via the EEC mode switch. Provides less accurate thrust calculations.</li>\n        </ul>\n    </li>\n    <li><strong>Fuel Shutoff:</strong> The Fuel Control Switch (RUN/CUTOFF) must be pulled out of a detent to change position. Selecting CUTOFF sends signals to close the spar valve and the HPSOV.</li>\n    <li><strong>Reverse Thrust:</strong> The reverse thrust levers are mechanically interlocked. They can only be moved when the forward thrust lever is at idle. A solenoid-operated interlock prevents movement past 45 degrees of reverse lever travel until the thrust reverser sleeves are fully deployed.</li>\n    <li><strong>Autothrottle:</strong> The Thrust Management Function (TMF) in the Common Core System (CCS) sends commands to the Autothrottle Servo Motor (ASM) in the TCM, which moves the thrust levers.</li>\n</ul>\n\n<h4>Key Specifications & Interfaces</h4>\n<ul>\n    <li><strong>Power Supply:</strong> The EEC's primary power is from a Permanent Magnet Alternator (PMA) driven by the accessory gearbox. Backup power is 115V AC from the aircraft electrical system. The system diagram shows 28V DC for control circuits.</li>\n    <li><strong>Data Communication:</strong> The EEC communicates with the aircraft via the <strong>Common Data Network (CDN)</strong> using ARINC 429 protocol. It also interfaces with the Common Core System (CCS) via Remote Data Concentrators (RDCs).</li>\n    <li><strong>Key Sensor Inputs:</strong> The EEC receives data from engine sensors including N1/N2 speed, T12 (inlet temp), T25 (HPC inlet temp), T3 (compressor discharge temp), T48 (EGT), P0 (ambient pressure), and PS3 (compressor discharge pressure).</li>\n    <li><strong>Airflow Control:</strong> The EEC controls the Transient Bleed Valve (TBV), Variable Bleed Valve (VBV), and Variable Stator Vane (VSV) systems to manage engine airflow and prevent surge/stall.</li>\n</ul>\n\n<h4>Limitations</h4>\n<ul>\n    <li><strong>Operational Limits:</strong> The EEC will not permit engine operation that exceeds EGT, N1, or N2 limits.</li>\n    <li><strong>Alternate Mode Accuracy:</strong> When operating in Soft or Hard Alternate (reversionary) mode, thrust calculations are less accurate.</li>\n    <li><strong>Reverse Thrust Interlock:</strong> The reverse thrust lever is blocked when the forward thrust lever is forward of idle by a minimum of 3 degrees. The forward thrust lever is blocked when a reverse thrust lever is moved more than 8.5 degrees.</li>\n    <li><strong>TRA Failure:</strong> If both TLA resolvers fail electrically, the EEC holds the last valid value for 2 seconds, then sets the engine thrust to idle.</li>\n</ul>\n\n<h4>Memory Items</h4>\n<ul>\n    <li><strong>Engine Fire:</strong> The Fuel Control Switch handles have red LEDs that illuminate when there is an engine fire condition. The specific memory item procedure for an engine fire is not detailed in this ATA 76 excerpt, but the LED indication is a key visual cue for the associated procedure.</li>\n    <li><strong>Fuel Shutoff (CUTOFF):</strong> To shut down an engine, pull the fuel control switch out of detent to CUTOFF. This sends signals to close the spar valve and HPSOV.</li>\n</ul>\n```",
+  "keyPoints": [
+    {
+      "title": "Thrust Control Module (TCM) - Location & Components",
+      "content": "The TCM is located on the flight deck center control stand. It houses the forward thrust levers, reverse thrust levers, and the Fuel Control Module (FCM)."
+    },
+    {
+      "title": "Forward Thrust Lever - TLA Resolver Redundancy",
+      "content": "Each forward thrust lever operates two isolated Thrust Lever Angle (TLA) resolvers through a dual gear/linkage drive. This provides redundancy for the Thrust Resolver Angle (TRA) signal sent to the EEC."
+    },
+    {
+      "title": "TRA Signal Disagreement - EEC Selection Logic",
+      "content": "If two TRA signals disagree but pass electrical checks, the EEC selects the higher value to maintain maximum thrust setting capability. For Thrust Control Malfunction Accommodation (TCMA) on the ground, it selects the value closest to idle to protect against uncontrolled high thrust (UHT)."
+    },
+    {
+      "title": "TRA Signal Failure - EEC Reversionary Mode",
+      "content": "If both TRA signals are out of range, the EEC holds the last valid value for 2 seconds, then sets the engine thrust to idle."
+    },
+    {
+      "title": "Autothrottle Servo Motor (ASM) - Speed & Components",
+      "content": "The ASM drives the thrust levers automatically at a speed of 0.5 to 15 degrees per second. It contains 2 Motor Control Units (MCU) and 1 Signal Conversion Unit (SCU). It includes a friction clutch for manual override."
+    },
+    {
+      "title": "Fuel Control Switch - Positions & Detent",
+      "content": "The Fuel Control Switch has two positions: RUN and CUTOFF. It has a detent that requires the switch to be pulled out before moving, preventing inadvertent selection."
+    },
+    {
+      "title": "Fuel Control Switch - RUN Position Functions",
+      "content": "When set to RUN, the switch: (1) Removes power from the FMU shut-off coil, (2) Supplies power to the open winding of the airplane spar valve motor, (3) Supplies power to the engine ignition system, and (4) Supplies power to the EEC until the PMA provides sufficient power."
+    },
+    {
+      "title": "Fuel Control Switch - Fire Indication",
+      "content": "The Fuel Control Switch handle has an internal red LED that illuminates when a related engine fire condition is sensed."
+    },
+    {
+      "title": "Reverse Thrust Lever - Interlock & Travel",
+      "content": "The reverse thrust lever can only be moved at the idle power position. It has 87 degrees of travel from stowed to max reverse. The forward thrust lever is blocked when the reverse lever is moved more than 8.5 degrees."
+    },
+    {
+      "title": "Reverse Thrust Lever - Solenoid Interlock at 45 Degrees",
+      "content": "Reverse thrust lever travel is interrupted at 45 degrees by a solenoid-operated interlock. The interlock releases only when the thrust reverser sleeves are fully deployed, allowing movement to the maximum reverse position."
+    },
+    {
+      "title": "Reverse Thrust Lever - Track Lock & DCV Position",
+      "content": "The Track Lock and Directional Control Valve (DCV) is actuated at 21 degrees of reverse thrust lever angle."
+    },
+    {
+      "title": "TO/GA Switches - Location & Function",
+      "content": "TO/GA switches are located on the forward part of each forward thrust lever knob. They send signals to the autoflight system and Thrust Management Function (TMF) to initiate takeoff/go-around mode."
+    },
+    {
+      "title": "Autothrottle Disconnect Switches - Location & Function",
+      "content": "Autothrottle disconnect switches are located on the outboard side of each throttle knob. They are momentary push-buttons that send signals to the TMF to disengage the autothrottle."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the Thrust Control Module (TCM)?",
+      "back": "The TCM is the primary control interface between the flight crew and the engine. It houses the thrust levers, reverse thrust levers, and the Fuel Control Module (FCM).",
+      "hint": "Think of the physical location on the center control stand.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "How many TLA resolvers are operated by each forward thrust lever, and why?",
+      "back": "Each lever operates 2 isolated resolvers through a dual gear/linkage drive. This provides redundancy for safety.",
+      "hint": "Consider the need for redundancy in critical flight controls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What action must be taken to move a Fuel Control Switch from RUN to CUTOFF?",
+      "back": "The switch must be pulled out of a detent to prevent inadvertent selection.",
+      "hint": "This is a safety feature to prevent accidental engine shutdown.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What does the internal red LED in a Fuel Control Switch indicate?",
+      "back": "The red LED illuminates when a related engine fire condition is sensed.",
+      "hint": "This is a visual cue for a critical memory item.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the Autothrottle Servo Motor (ASM) System?",
+      "back": "The ASM provides automatic thrust lever movement by driving the levers directly through a worm/gear system.",
+      "hint": "It implements commands from the Thrust Management Function (TMF).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the lever speed range of the Autothrottle Servo Motor (ASM)?",
+      "back": "The ASM moves the levers at a speed of 0.5 to 15 degrees per second.",
+      "hint": "This is a specification for the automatic thrust system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What happens if two TRA signals disagree but pass electrical checks?",
+      "back": "The EEC selects the higher value to maintain maximum thrust setting capability. For TCMA on the ground, it selects the value closest to idle.",
+      "hint": "The EEC prioritizes safety differently in flight vs. on the ground.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the EEC's response if both TRA signals are out of range?",
+      "back": "The EEC holds the last valid value for 2 seconds, then sets the engine thrust to idle.",
+      "hint": "This is a fail-safe logic to prevent uncontrolled thrust.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "At what reverse thrust lever angle does the Track Lock and Directional Control Valve (DCV) actuate?",
+      "back": "The Track Lock and DCV actuate at 21 degrees of reverse thrust lever angle.",
+      "hint": "This is a specific angle for the thrust reverser system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What prevents the reverse thrust lever from moving past 45 degrees?",
+      "back": "A solenoid-operated interlock. The interlock releases only when the thrust reverser sleeves are fully deployed.",
+      "hint": "This prevents commanding more reverse thrust before the reverser is ready.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the TO/GA switches on the forward thrust levers?",
+      "back": "They send signals to the autoflight and Thrust Management Function (TMF) to initiate takeoff/go-around mode.",
+      "hint": "These are located on the forward part of each thrust lever knob.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "How many degrees of travel does the reverse thrust lever have from stowed to max?",
+      "back": "87 degrees of travel.",
+      "hint": "This is the total range of motion for the reverse lever.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the detent force for the reverse thrust lever?",
+      "back": "The bidirectional detent force is 6 lbs (2.7 kg).",
+      "hint": "This is a specification for the tactile feel of the lever.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What systems receive power when the Fuel Control Switch is in the RUN position?",
+      "back": "It removes power from the FMU shut-off coil, supplies power to the open winding of the spar valve motor, the engine ignition system, and the EEC (until the PMA provides sufficient power).",
+      "hint": "Think of all the systems needed to start and run the engine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the purpose of the friction clutch in the Autothrottle Servo Motor (ASM) system?",
+      "back": "The friction clutch allows for manual override of the autothrottle system.",
+      "hint": "This allows the pilot to take control if needed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "At what forward thrust lever position can the reverse thrust levers be moved?",
+      "back": "The reverse thrust levers can only be moved at the idle power position.",
+      "hint": "This is a safety interlock to prevent in-flight reverse deployment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the minimum forward lever angle that blocks the reverse thrust lever?",
+      "back": "The reverse thrust lever is blocked when the forward thrust lever is forward of idle by a minimum of 3 degrees.",
+      "hint": "This is a specific angle for the interlock system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the A/T Disconnect Switches?",
+      "back": "They send signals to the TMF to disengage the autothrottle.",
+      "hint": "These are momentary push-buttons on the outboard side of each throttle knob.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the voltage specification for the TO/GA switches and A/T Disconnect switches?",
+      "back": "Both operate with 28V DC.",
+      "hint": "This is a common voltage for aircraft components.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What angle of reverse thrust lever movement blocks the forward thrust lever?",
+      "back": "The forward thrust lever is blocked when a reverse thrust lever is moved more than 8.5 degrees.",
+      "hint": "This prevents simultaneous forward and reverse commands.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G76 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Reverse Thrust Lever Travel",
+      "value": 87,
+      "condition": "From stowed to maximum reverse",
+      "unit": "degrees"
+    },
+    {
+      "parameter": "Reverse Thrust Lever Bidirectional Detent Force",
+      "value": 6,
+      "condition": "At detent position",
+      "unit": "lbs"
+    },
+    {
+      "parameter": "Reverse Thrust Lever Bidirectional Detent Force",
+      "value": 2.7,
+      "condition": "At detent position",
+      "unit": "kg"
+    },
+    {
+      "parameter": "Fuel Control Switch Operating Voltage",
+      "value": 28,
+      "condition": "For internal red LED and switch operation",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "TO/GA Switch Operating Voltage",
+      "value": 28,
+      "condition": "For switch operation",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "Autothrottle Disconnect Switch Operating Voltage",
+      "value": 28,
+      "condition": "For switch operation",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "Number of TLA Resolvers per Engine",
+      "value": 2,
+      "condition": "One per EEC channel (A and B)",
+      "unit": "each"
+    },
+    {
+      "parameter": "Number of TO/GA Switches per Lever",
+      "value": 3,
+      "condition": "Single-pole, single-throw snap action switches",
+      "unit": "each"
+    }
+  ]
+}

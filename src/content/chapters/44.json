@@ -1,0 +1,259 @@
+{
+  "ata": "44",
+  "title": "Cabin Systems",
+  "pages": 91,
+  "category": "Airframe Systems",
+  "summary": "# B787 ATA 44 (Cabin Systems) - Training Summary\n\n## System Overview\n\nThe Cabin Systems (ATA 44) on the B787 provide passenger address, cabin interphone, passenger services, and cabin lighting control. The system is built around a distributed architecture with centralized control through the Cabin Services System Controller (CSSC) and Cabin Zone Units (CZUs).\n\n---\n\n## Major Components\n\n### Cabin Services System Controller (CSSC)\n- **Location**: Forward EE Compartment\n- **Function**: Central control unit for all cabin system functions\n- **Data Storage**: Contains airplane configuration database and control software on mass storage device\n- **Interfaces**: Communicates with CZUs, IFE system, Common Data Network (CDN), and maintenance laptop via core network\n- **Audio**: Receives digital audio (PA, Cabin Interphone, Chimes, Fasten Seat Belts) from flight deck via CDN\n\n### Cabin Zone Unit (CZU)\n- **Quantity**: 3 units (Forward, Mid, Aft)\n- **Location**: Above cabin ceiling\n- **Function**: Distributes control data and audio from CSSC to specific cabin areas\n- **Connections**: Speaker Drive Modules (SDM), Cabin Attendant Panels (CAP), Cabin Attendant Handsets (CAH), Flight Deck Handset (FDH), cabin lights, Electrically Dimmable Windows (EDW), Passenger Service Modules (PSM)\n- **Network**: Connected in loop with CSSC; if one CZU fails, non-failed units continue operation\n\n### Cabin Attendant Panel (CAP)\n- **Quantity**: 3 units\n- **Display**: 10.4 inch touch screen LCD, 1024 x 768 resolution\n- **Functions**: Monitor/control cabin services, passenger services, ECS, door status, water/waste systems\n- **Maintenance**: Access to system health data and maintenance functions\n- **Backup**: Each CAP can store backup copy of CSS software\n\n### Speaker Drive Module (SDM)\n- **Function**: Receives digital audio from CZU, converts to analog, drives cabin speakers\n- **Capabilities**: Controls up to 4 speakers, generates alert/chime tones, manages volume settings\n- **Volume Control**: Automatic adjustment for ground, engines running, and decompression conditions\n\n### Passenger Service Module (PSM)\n- **Quantity**: Up to 48 units (typically 29)\n- **Function**: Controls passenger reading lights, attendant call lights, information signs, smart signs, attendant work lights\n- **Power**: 115V AC from RPDUs\n- **Connections**: 3 Ethernet ports, 22 discrete outputs\n\n### Audio Control Panel (ACP) & Tuning Control Panel (TCP)\n- **Location**: Flight deck (3 units each)\n- **Function**: Interface for PA and cabin interphone calls\n- **PA Priority**: Push and hold PA switch on ACP sends audio to ALL areas\n\n### Handsets\n- **Flight Deck Handset (FDH)**: Connects to forward CZU\n- **Cabin Attendant Handset (CAH)**: Multiple locations throughout cabin\n- **Maximum**: 26 handset locations total\n- **Controls**: 12-digit keypad, PTT switch, LCD display\n\n---\n\n## System Operation\n\n### Data Flow\n- CSSC sends control data and digital audio to CZUs in sequence, looping back to CSSC\n- Passenger service inputs (reading light, attendant call) route through IFE system to CSSC\n- IFE system can supply recorded PA audio through CSSC to cabin\n\n### PA Priorities (Highest to Lowest)\n1. Flight crew announcements (ACP PA button)\n2. Flight crew/attendant announcements (TCP, FDH, CAH)\n3. Passenger call chime / Cabin interphone call chime / Smoke alarm indications\n\n### Cabin Interphone\n- Pre-set location calls: Push CAB MIC switch 2 times quickly\n- Conference modes: Maximum 4 handsets per call\n- Dial codes: Two-digit codes\n- Call indications: Chime and light\n\n---\n\n## Specifications\n\n- **PA Areas**: Maximum 8 configurable zones\n- **Handset Capacity**: 6 handsets per CZU\n- **PSM Configuration**: 1 PSM per 3 seat groups (12 seats)\n- **SDM Audio Outputs**: 4 per module with digital attenuators\n- **CAP USB Ports**: 2 on front for data download\n\n---\n\n## Limitations\n\n### PA Volume\n- Volume can only be decreased by number of steps previously increased from CDB baseline\n- System disregards requests to decrease volume beyond that amount\n- Volume varies automatically based on airplane parameters (ground, engines running, decompression)\n\n### MMEL Dispatch\n- PA system may be inoperative if alternate procedures are in use AND flight attendant chimes and call lights operate normally\n\n### CSSC Failure Effects\n- IFE inputs lost (boarding music, video, prerecorded announcements)\n- CDN data lost (waste/potable water levels show \"INVALID\")\n- Default settings applied (FASTEN SEAT BELTS signs turn ON)\n- Handsets continue normal operation\n\n### CZU Failure Effects\n- Ethernet data passes through to next CZU\n- Discrete control of work lights and small information signs continues in affected zone\n\n---\n\n## Interactions\n\n- **IFE System**: Provides passenger control inputs and recorded audio\n- **CDN**: Supplies flight deck data (TCP, ACP, chime button, fasten seat belt switch)\n- **ECS**: Temperature control accessible via CAP\n- **Water/Waste Systems**: Tank levels displayed on CAP\n- **Emergency Lighting**: Separate system, not controlled by PSM\n- **PRAM**: Receives pause/resume commands during PA announcements\n\n---\n\n## Maintenance\n\n- **Power-Up BITE**: All CSS components perform power-up Built-In Test\n- **Health Data**: Accessible via CAP or maintenance laptop through Open Data Network (ODN)\n- **Software Restoration**: If CSSC replaced, CAP used to restore CSS software to mass storage device\n- **CZU Software**: Loads automatically from CSSC at start-up if necessary",
+  "keyPoints": [
+    {
+      "title": "Cabin Services System Controller (CSSC)",
+      "content": "Central control unit for all cabin system functions. Located in the forward EE compartment. Stores airplane configuration database and control software on a mass storage device. Communicates with CZUs, IFE, CDN, and maintenance laptop via core network. Receives digital audio (PA, Cabin Interphone, Chimes, Fasten Seat Belts) from flight deck via CDN. Acts as Web server and firewall for external systems. Sends cabin service data to first CZU in a loop configuration."
+    },
+    {
+      "title": "Cabin Zone Unit (CZU)",
+      "content": "Three units: Forward, Mid, and Aft. Located above cabin ceiling. Connected in a loop with CSSC. Distributes control data and audio from CSSC to specific cabin areas. Connects to SDMs, CAPs, CAHs, FDH (forward CZU only), cabin lights, EDW, and PSMs. If one CZU fails, Ethernet data passes through to next CZU. Discrete control of work lights and small information signs in zone can continue. Has 8 discrete input lines and 8 discrete output lines."
+    },
+    {
+      "title": "Cabin Attendant Panel (CAP)",
+      "content": "Three units at cabin locations (configuration dependent). Touch screen LCD, 10.4 inch diagonal, 1024x768 resolution. Allows cabin crew to monitor and control cabin functions: cabin services, passenger services, ECS, door status, water/waste systems. Provides system health data and maintenance functions. Can control functions in another zone. Each CAP can store backup copy of CSS software. Failure of one CAP has no effect on others."
+    },
+    {
+      "title": "Speaker Drive Module (SDM)",
+      "content": "Located in cabin ceiling area. Receives digital audio from CZU and drives cabin speakers. Changes digital signal to analog audio. Makes alert and chime tones. Controls volume settings and announcement priority via internal software. Can control audio for up to 4 speakers. Powered by 28V DC from RPDUs. Volume changes automatically for: On Ground, Engines in operation, Decompression."
+    },
+    {
+      "title": "Passenger Service Module (PSM)",
+      "content": "Controls passenger lights and signs. Components controlled: passenger reading lights, attendant call lights, information signs, smart signs, and attendant work lights."
+    },
+    {
+      "title": "Data Flow and IFE Integration",
+      "content": "CSSC sends control data and digital audio to CZUs in sequence, looping back to CSSC. Reading light and attendant call inputs from passenger control unit come to CSSC through IFE system. IFE system can supply recorded PA audio through CSSC to cabin."
+    },
+    {
+      "title": "Power-Up BITE and Maintenance",
+      "content": "All CSS system components perform power-up Built-In Test (BITE) and report health status to CSSC. Health data accessible via CAP or maintenance laptop connected through Open Data Network (ODN) to CSSC."
+    },
+    {
+      "title": "CSSC Failure Effects",
+      "content": "IFE inputs lost: boarding music, video, prerecorded announcements, reading light, and attendant call from passenger control unit fail. CDN data lost: all flight deck data (TCP, ACP, chime button, fasten seat belt switch) fails. Waste and potable water levels on CAP show 'INVALID'. Functions using CDN data go to default settings (e.g., FASTEN SEAT BELTS signs turn ON). All cabin and flight deck handsets operate normally. Most lights and cabin signs operate normally via CZUs."
+    },
+    {
+      "title": "MMEL Limitation - PA System",
+      "content": "Boeing MMEL permits dispatch with no PA system provided: alternate procedures are in use, and flight attendant chimes and call lights operate normally."
+    },
+    {
+      "title": "CZU Failure Effects",
+      "content": "If a CZU fails, Ethernet data passes through to the next CZU. Discrete control of work lights and small information signs in the zone can continue. Some cabin interphone and PA functions operate normally."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the central control unit for all cabin system functions on the B787?",
+      "back": "The Cabin Services System Controller (CSSC).",
+      "hint": "Located in the Forward EE Compartment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What data does the CSSC store on its mass storage device?",
+      "back": "The airplane configuration database and control software.",
+      "hint": "Think about what the system needs to know to operate correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "How does the CSSC receive digital audio from the flight deck?",
+      "back": "Via the Common Data Network (CDN).",
+      "hint": "This audio includes PA, Cabin Interphone, Chimes, and Fasten Seat Belts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of a Cabin Zone Unit (CZU)?",
+      "back": "To distribute control data and audio from the CSSC to a specific cabin area (Forward, Mid, or Aft).",
+      "hint": "There are three units, one for each cabin area.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "How many Cabin Zone Units (CZUs) are on the B787, and what are their areas?",
+      "back": "Three units: Forward, Mid, and Aft.",
+      "hint": "Each unit covers one zone of the cabin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What components does a CZU connect to?",
+      "back": "Speaker Drive Modules (SDM), Cabin Attendant Panels (CAP), Cabin Attendant Handsets (CAH), Flight Deck Handset (FDH), cabin lights, Electrically Dimmable Windows (EDW), and Passenger Service Modules (PSM).",
+      "hint": "Think about all the systems in a cabin zone.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the Cabin Attendant Panel (CAP)?",
+      "back": "Allows cabin crew to monitor and control cabin functions, including cabin services, passenger services, ECS, door status, and water/waste systems. It also provides access to system health data and maintenance functions.",
+      "hint": "It's the main interface for the cabin crew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the Speaker Drive Module (SDM)?",
+      "back": "Receives digital Passenger Address audio from the CZU and drives the cabin speakers.",
+      "hint": "It converts digital to analog.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc9",
+      "front": "What components does the Passenger Service Module (PSM) control?",
+      "back": "Passenger reading lights, attendant call lights, information signs, smart signs, and attendant work lights.",
+      "hint": "Think about the overhead panel above each passenger seat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "How does the data flow between the CSSC and the CZUs?",
+      "back": "The CSSC sends control data and digital audio to the CZUs in sequence, which then loops back to the CSSC.",
+      "hint": "It's a loop topology.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How do passenger service inputs (reading light, attendant call) reach the CSSC?",
+      "back": "Through the In-Flight Entertainment (IFE) system.",
+      "hint": "The passenger control unit connects to the IFE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What happens during a power-up Built-In Test (BITE) for CSS components?",
+      "back": "All CSS system components perform a power-up BITE and report their health status to the CSSC.",
+      "hint": "This happens automatically at power-up.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "Where can health data for the Cabin Services System be accessed?",
+      "back": "Via the Cabin Attendant Panel (CAP) or a maintenance laptop connected through the Open Data Network (ODN) to the CSSC.",
+      "hint": "Two access points: one in the cabin, one for maintenance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the MMEL dispatch condition for the Passenger Address (PA) system?",
+      "back": "Dispatch is permitted with no PA system, provided alternate procedures are in use and flight attendant chimes and call lights operate normally.",
+      "hint": "This is a specific limitation from the MMEL.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What fails if the CSSC fails?",
+      "back": "IFE inputs (boarding music, video, prerecorded announcements, reading light, attendant call from passenger unit) and CDN data (from flight deck TCP, ACP, chime button, fasten seat belt switch) are lost. Waste and potable water levels on the CAP show 'INVALID'.",
+      "hint": "The CSSC is the central hub.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What happens to functions that use CDN data if the CSSC fails?",
+      "back": "They go to a default setting (e.g., FASTEN SEAT BELTS signs turn ON).",
+      "hint": "A fail-safe mode.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What happens to the cabin and flight deck handsets if the CSSC fails?",
+      "back": "They operate normally.",
+      "hint": "This function is preserved.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Audio Control Panel (ACP) and Tuning Control Panel (TCP)?",
+      "back": "They are the flight deck interface for making Passenger Address and Cabin Interphone calls.",
+      "hint": "Located in the flight deck.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc19",
+      "front": "What can the IFE system supply through the CSSC to the cabin?",
+      "back": "Recorded passenger address audio.",
+      "hint": "For pre-recorded announcements.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the physical description of the Cabin Attendant Panel (CAP)?",
+      "back": "Touch screen, Liquid Crystal Display (LCD), 10.4 in (26.4 cm) diagonal, 4:3 aspect ratio, 1024 x 768 pixels resolution.",
+      "hint": "Think about the screen size and type.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 44 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Number of Cabin Zone Units (CZU)",
+      "value": "3",
+      "condition": "Per airplane (Forward, Mid, Aft zones)",
+      "unit": "units"
+    },
+    {
+      "parameter": "CZU Discrete Input Lines",
+      "value": "8",
+      "condition": "Per CZU",
+      "unit": "lines"
+    },
+    {
+      "parameter": "CZU Discrete Output Lines",
+      "value": "8",
+      "condition": "Per CZU",
+      "unit": "lines"
+    },
+    {
+      "parameter": "CZU Wireless Access Point (WAP) Interfaces",
+      "value": "1",
+      "condition": "Per CZU",
+      "unit": "interface"
+    },
+    {
+      "parameter": "CZU RS-232 Maintenance Ports",
+      "value": "1",
+      "condition": "Per CZU (for monitoring and firmware download)",
+      "unit": "port"
+    },
+    {
+      "parameter": "CZU Status LEDs",
+      "value": "2",
+      "condition": "Per CZU (Green = Power On, Amber = LAN On)",
+      "unit": "LEDs"
+    },
+    {
+      "parameter": "CZU Power Supply Voltage",
+      "value": "28",
+      "condition": "From Remote Power Distribution Units (RPDUs)",
+      "unit": "V dc"
+    },
+    {
+      "parameter": "Cabin Attendant Panels (CAP) per Airplane",
+      "value": "3",
+      "condition": "One per cabin zone",
+      "unit": "panels"
+    },
+    {
+      "parameter": "Speaker Drive Modules (SDM) per CZU",
+      "value": "1",
+      "condition": "One SDM per CZU zone",
+      "unit": "module"
+    },
+    {
+      "parameter": "CSSC Mass Storage Device",
+      "value": "1",
+      "condition": "Contains airplane configuration database and control software",
+      "unit": "device"
+    }
+  ]
+}

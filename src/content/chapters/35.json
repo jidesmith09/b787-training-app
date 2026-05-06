@@ -1,0 +1,287 @@
+{
+  "ata": "35",
+  "title": "Oxygen",
+  "pages": 67,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 35 (Oxygen) - Training Summary</h3>\n\n<p>This summary covers the B787 Oxygen system, which consists of three primary subsystems: Crew Oxygen, Passenger Oxygen, and Portable Oxygen. The system provides emergency breathing oxygen during cabin pressure loss, smoke/fume events, or other emergencies.</p>\n\n<h3>System Overview</h3>\n<ul>\n<li><strong>Crew Oxygen:</strong> Gaseous oxygen for flight crew and observers</li>\n<li><strong>Passenger Oxygen:</strong> Single-use pressurized cylinders for passengers and cabin crew</li>\n<li><strong>Portable Oxygen:</strong> Portable cylinders for emergency use throughout the cabin</li>\n</ul>\n\n<h3>Crew Oxygen System (35-11)</h3>\n\n<h4>Components & Locations</h4>\n<ul>\n<li><strong>Oxygen Cylinder(s):</strong> Located in forward equipment center, forward of nose gear wheel well, right side. Graphite composite construction. Capacity: 115 cubic feet (3030 liters). Normal pressure: <strong>1850 psig</strong> at 70°F. Weight: 29 lbs full / 19 lbs empty.</li>\n<li><strong>Cylinder Valve Assembly:</strong> Includes shutoff valve (SOV), pressure regulator (reduces to 60-85 psig), frangible disc safety relief (ruptures at 2700-3000 psig), pressure gauge (0-2000 psi with red band above 1850 psi), pressure transducer, fill fitting, and quick-disconnect fittings.</li>\n<li><strong>Distribution Manifold:</strong> Located in forward electronic equipment bay. Distributes regulated oxygen to four flight deck mask positions. Contains three flow fuses and a pressure sensor.</li>\n<li><strong>Flow Fuses (3):</strong> One for Captain, one for First Officer, one for both Observers. Automatically close at flow rates of <strong>210-260 lpm at 60 psig</strong> to prevent total loss from downstream line breaks.</li>\n<li><strong>Overboard Discharge Indicator:</strong> Green disc on right side of nose wheel well. Ruptures at 20-80 psi, revealing yellow background. MMEL permits dispatch with disc damaged or missing.</li>\n<li><strong>Remote Fill Panel (Option):</strong> Allows ground refill without cylinder removal. Located forward, right side of fuselage.</li>\n</ul>\n\n<h4>Operation</h4>\n<ul>\n<li>System activates by <strong>removal of oxygen mask from its compartment</strong></li>\n<li>CCS (Common Core System) controls crew oxygen subsystem</li>\n<li>Pressure transducer provides cylinder pressure indication to EICAS (nearest 10 psi)</li>\n<li>For dual cylinder configuration, EICAS displays <strong>averaged pressure</strong> from both transducers</li>\n<li><strong>Mask Donning:</strong> Pull mask, squeeze red inflation levers, fit mask, release levers to secure</li>\n<li><strong>Regulator Settings:</strong> NORMAL (diluted with cabin air), 100% OXYGEN (undiluted), EMERGENCY (positive pressure breathing)</li>\n<li><strong>Automatic Pressure Breathing:</strong> Activates at <strong>34,000-45,000 feet</strong> cabin altitude regardless of selected mode</li>\n<li><strong>Reset:</strong> Close left door, push PRESS TO TEST AND RESET lever to stop oxygen flow and reactivate boom microphone</li>\n</ul>\n\n<h4>Specifications & Limitations</h4>\n<ul>\n<li>Normal pressure: 1850 psig (12755 kPag) at 70°F</li>\n<li>Frangible disc rupture: 2700-3000 psig</li>\n<li>Hydrostatic test: Every 3 years (pre-July 2006) / Every 5 years (post-July 2006)</li>\n<li>Service gas: Aviator Breathing Oxygen per MIL-PRF-27210, Type 1</li>\n<li><strong>CREW OXYGEN LOW</strong> caution message: Triggered at customer-selectable threshold between <strong>500-1300 psi</strong></li>\n<li>SOV requires <strong>270-degree turn</strong> to open; visual marks and detent confirm full position</li>\n<li>Fill stops automatically at <strong>2000 psi</strong></li>\n</ul>\n\n<h4>Interactions</h4>\n<ul>\n<li>Pressure sensor on distribution manifold provides signal for CREW OXYGEN LOW advisory</li>\n<li>Mask stowage box switch automatically switches from boom mic to mask mic when mask is donned</li>\n<li>28V DC power from Remote Power Distribution Unit (RPDU) for pressure transducer</li>\n<li>Option Selection Software (OSS) allows customer-selectable low pressure threshold</li>\n</ul>\n\n<h3>Passenger Oxygen System (35-21)</h3>\n\n<h4>Components</h4>\n<ul>\n<li><strong>PSU Oxygen Cylinder:</strong> Single-use, high-pressure (3000 psig) aluminum cylinder. Must be replaced after use. Available in small, medium, and large sizes (serving 1-6 persons).</li>\n<li><strong>Pyrotechnic Actuator:</strong> Punctures cylinder seal to release oxygen when activated</li>\n<li><strong>Pressure Regulator:</strong> Single-stage, reduces 3000 psi to <strong>16 psig</strong> distribution pressure</li>\n<li><strong>PSU Oxygen Pulse Controller:</strong> Manages oxygen delivery, deploys masks, activates initiator, controls flow rate and LEDs</li>\n<li><strong>Breath Sensor:</strong> Detects inhalation via differential pressure in supply tube</li>\n<li><strong>Solenoid Control Valves:</strong> Open to supply pulses of oxygen upon demand</li>\n<li><strong>White Vinyl Leak Indicator:</strong> Provides visual indication of cylinder leakage</li>\n</ul>\n\n<h4>Operation</h4>\n<ul>\n<li><strong>Pulsed-delivery system:</strong> Oxygen flows only when breath sensor detects inhalation</li>\n<li><strong>Automatic Activation:</strong> When cabin altitude reaches near <strong>15,000 feet</strong></li>\n<li><strong>Manual Activation:</strong> From switch on P5 overhead panel</li>\n<li>Oxygen does not flow immediately upon mask deployment; only in pulses upon demand</li>\n</ul>\n\n<h4>Limitations</h4>\n<ul>\n<li>Single-use cylinder; must be replaced after activation</li>\n<li>No specific memory items for passenger system</li>\n</ul>\n\n<h3>Portable Oxygen System (35-31)</h3>\n<ul>\n<li>Multiple portable oxygen cylinders located in passenger cabin</li>\n<li>Gaseous oxygen source with pulse delivery to user</li>\n<li>Provides emergency oxygen supply or supplement to crew/passenger systems</li>\n</ul>\n\n<h3>Key Indications</h3>\n<ul>\n<li><strong>CREW OXYGEN LOW</strong> - Caution message on displays</li>\n<li>Pressure and quantity indications on OXYGEN page</li>\n<li>Status messages available through maintenance pages</li>\n<li>White cross (OXY ON) in flow indicator when oxygen is flowing</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p>No specific memory items are defined for the B787 Oxygen system in the provided training text. Memory items are typically found in the FCOM for specific non-normal procedures (e.g., Smoke/Fumes Removal).</p>",
+  "keyPoints": [
+    {
+      "title": "System Overview & Subsystems",
+      "content": "The B787 Oxygen system consists of three independent subsystems: Crew Oxygen (gaseous, for flight crew), Passenger Oxygen (single-use pressurized cylinders for passengers and cabin crew), and Portable Oxygen (portable cylinders for emergency use)."
+    },
+    {
+      "title": "Crew Oxygen Cylinder Specifications",
+      "content": "Location: Forward equipment center, forward of nose gear wheel well, right side. Material: Graphite composite. Capacity: 115 cubic feet (3030 liters). Normal pressure: 1850 psig at 70°F. Weight: 29 lbs (full) / 19 lbs (empty). Dimensions: 34.5 in length × 9.3 in diameter."
+    },
+    {
+      "title": "Crew Oxygen Cylinder Valve Assembly",
+      "content": "Components include: Shutoff valve (SOV), pressure regulator, frangible disc safety relief device (overboard discharge), pressure gauge, pressure transducer, fill fitting, quick disconnect fittings, and low pressure line vent."
+    },
+    {
+      "title": "Crew Oxygen Pressure Regulation",
+      "content": "The integral pressure regulator reduces cylinder pressure (1850 psig) down to 60 to 85 psig for supply to the mask regulators."
+    },
+    {
+      "title": "Crew Oxygen Pressure Indications",
+      "content": "Direct Reading Pressure Gage: Shows cylinder pressure (0-2000 psi). Red band above 1850 psi. Indicates pressure regardless of SOV position. Pressure Transducer: Monitors cylinder pressure for EICAS Status page and optional Remote Fill Panel. Powered by 28V DC from RPDU. For dual cylinder option, the hosted application averages pressure from both transducers."
+    },
+    {
+      "title": "Crew Oxygen Shutoff Valve (SOV)",
+      "content": "Operation: Requires a 270-degree turn to open. Has visual marks and a detent for full open/closed positions. When fully closed, it vents remaining pressure from the manifold."
+    },
+    {
+      "title": "Crew Oxygen Distribution Manifold",
+      "content": "Location: Forward electronic equipment bay, forward and above the crew oxygen cylinder. Function: Distributes regulated oxygen (60-85 psig) to the four flight deck mask positions. Components: Three flow fuses (one for Captain, one for First Officer, one for both Observers) and a pressure sensor."
+    },
+    {
+      "title": "Crew Oxygen Flow Fuses",
+      "content": "Function: Automatically close to prevent total loss of oxygen if a downstream line is broken. Specification: Closes at a flow rate of 210 to 260 liters per minute (lpm) at 60 psig. Operation: Automatically resets when upstream and downstream pressures equalize. A small bleed flow continues when closed to facilitate reset."
+    },
+    {
+      "title": "Overboard Discharge Indicator Disc",
+      "content": "Location: Right side of the nose wheel well, on the external fuselage. Function: Provides visual indication of a cylinder overpressure event. Operation: The green disc ruptures at 20 to 80 psi and falls out, revealing a yellow stainless steel background. MMEL Note: Dispatch is permitted with the disc damaged or missing."
+    },
+    {
+      "title": "Crew Oxygen Mask Stowage Box Operation",
+      "content": "Opening the door automatically opens the supply valve for oxygen flow. The left door has a 'PRESS TO TEST AND RESET lever'. Pressing the lever shows a white cross (OXY ON) if pressure is correct. Pressing the lever and the mask emergency button simultaneously produces an audible oxygen flow. Note: The door can be closed with the mask removed, and oxygen will continue to flow. The flow stops only when the mask is stowed and the reset lever is used."
+    },
+    {
+      "title": "Crew Oxygen Mask & Regulator",
+      "content": "Type: One-piece, full face mask with removable smoke goggles. Regulator: Supplies regulated oxygen quantities and pressures. Includes controls for Normal, 100% Oxygen, and Emergency modes. Quick-Donning Harness: Integral to the regulator. Inflates via red levers for easy donning, then deflates to secure the mask. Microphone & Switch: A mask microphone is inside the mask. A switch in the stowage box automatically switches from the boom microphone to the mask microphone when the mask is donned."
+    },
+    {
+      "title": "Crew Oxygen System Activation",
+      "content": "The system activates by removal of the oxygen mask from its compartment. The Common Core System (CCS) controls the crew oxygen subsystem."
+    },
+    {
+      "title": "Crew Oxygen Servicing & Limitations",
+      "content": "Service gas: Aviator Breathing Oxygen per MIL-PRF-27210, Type 1. Hydrostatic test: Every 3 years (pre-July 2006) or every 5 years (post-July 2006). Frangible disc rupture: 2700-3000 psig at 70°F."
+    },
+    {
+      "title": "Passenger Oxygen System",
+      "content": "Purpose: Supplies oxygen in pulses to passengers during emergencies. Covers all passenger areas including lavatories and overhead crew rests. Components: Single-use pressurized cylinders of gaseous oxygen, cylinder with attached regulator, Passenger Service Units (PSUs). CCS controls the system."
+    },
+    {
+      "title": "Portable Oxygen System",
+      "content": "Purpose: Emergency oxygen supply or supplement to crew/passenger systems. Components: Multiple portable oxygen cylinders in passenger cabin. Gaseous oxygen source with pulse delivery to user."
+    },
+    {
+      "title": "Crew Alerting & Indications",
+      "content": "CREW OXYGEN LOW - Caution message on displays. Pressure and quantity indications on OXYGEN page. Status messages available through maintenance pages."
+    },
+    {
+      "title": "Memory Items",
+      "content": "The provided training text does not contain any Memory Items for the B787 Oxygen system. Memory items are typically found in the Flight Crew Operations Manual (FCOM) for specific non-normal procedures (e.g., Smoke/Fumes Removal)."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the three subsystems of the B787 Oxygen System?",
+      "back": "1. Crew Oxygen (gaseous, for flight crew)\n2. Passenger Oxygen (single-use pressurized cylinders)\n3. Portable Oxygen (portable cylinders for emergency use)",
+      "hint": "Think of the different user groups: flight deck, cabin, and mobile.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Where is the crew oxygen cylinder located on the B787?",
+      "back": "Forward equipment center, forward of the nose gear wheel well, on the right side.",
+      "hint": "It's in the forward part of the aircraft, near the nose gear.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the normal pressure and capacity of the B787 crew oxygen cylinder?",
+      "back": "Normal pressure: 1850 psig at 70°F.\nCapacity: 115 cubic feet (3030 liters).",
+      "hint": "The pressure is in the mid-1000s psig.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What material is the B787 crew oxygen cylinder made of?",
+      "back": "Graphite composite.",
+      "hint": "It's a lightweight, strong material.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the frangible disc on the crew oxygen cylinder?",
+      "back": "It is a safety relief device that ruptures at 2700-3000 psig to discharge overpressure overboard.",
+      "hint": "It prevents the cylinder from exploding due to overpressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the hydrostatic test interval for B787 crew oxygen cylinders manufactured after July 2006?",
+      "back": "Every 5 years.",
+      "hint": "The interval changed from 3 years to 5 years after July 2006.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What type of gas is used to service the B787 crew oxygen system?",
+      "back": "Aviator Breathing Oxygen per MIL-PRF-27210, Type 1.",
+      "hint": "It's a specific military specification for breathing oxygen.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "How is the crew oxygen system activated?",
+      "back": "By removal of the oxygen mask from its stowage compartment.",
+      "hint": "The action of taking the mask out starts the flow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the regulated pressure output from the crew oxygen cylinder regulator?",
+      "back": "60 to 85 psig.",
+      "hint": "This is the pressure supplied to the mask regulator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What does the red band on the direct reading pressure gauge indicate?",
+      "back": "Pressure above 1850 psi (the normal operating pressure).",
+      "hint": "It's a warning zone on the gauge.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How many degrees must the crew oxygen shutoff valve (SOV) be turned to fully open or close?",
+      "back": "270 degrees.",
+      "hint": "It's more than a quarter turn, but less than a full turn.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the flow fuses in the crew oxygen distribution manifold?",
+      "back": "They automatically close to prevent total loss of oxygen if a downstream line is broken. They close at a flow rate of 210-260 lpm at 60 psig.",
+      "hint": "They act as a safety valve for the distribution lines.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "Where is the overboard discharge indicator disc located and what does it indicate?",
+      "back": "Located on the right side of the nose wheel well on the external fuselage. A ruptured disc (green disc missing, revealing yellow background) indicates a cylinder overpressure event.",
+      "hint": "It's a visual indicator on the outside of the aircraft near the nose gear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the MMEL limitation regarding the overboard discharge indicator disc?",
+      "back": "Dispatch is permitted with the disc damaged or missing.",
+      "hint": "The aircraft can fly even if this indicator is not intact.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "How do you test the crew oxygen mask stowage box for proper pressure?",
+      "back": "Press the 'PRESS TO TEST AND RESET' lever on the left door. A white cross (OXY ON) will appear if pressure is correct.",
+      "hint": "Look for a white symbol on the stowage box door.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What happens to the oxygen flow if the mask stowage box door is closed with the mask removed?",
+      "back": "Oxygen will continue to flow. The flow stops only when the mask is stowed and the reset lever is used.",
+      "hint": "Closing the door alone does not stop the flow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What type of mask is the B787 crew oxygen mask?",
+      "back": "A one-piece, full face mask with removable smoke goggles.",
+      "hint": "It covers the entire face and has eye protection.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the quick-donning harness on the crew oxygen mask?",
+      "back": "It inflates via red levers for easy donning, then deflates to secure the mask.",
+      "hint": "It helps put the mask on quickly and then tightens it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "How does the microphone switch in the mask stowage box work?",
+      "back": "It automatically switches from the boom microphone to the mask microphone when the mask is donned. It switches back to the boom when the mask is stowed and the reset lever is depressed.",
+      "hint": "It selects the correct microphone based on whether the mask is in use.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the purpose of the passenger oxygen system?",
+      "back": "To supply oxygen in pulses to passengers during emergencies, covering all passenger areas including lavatories and overhead crew rests.",
+      "hint": "It's for passenger use during a decompression or other emergency.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 35 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Crew oxygen cylinder normal pressure",
+      "value": 1850,
+      "condition": "At 70°F (21°C)",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Crew oxygen cylinder normal pressure",
+      "value": 12755,
+      "condition": "At 70°F (21°C)",
+      "unit": "kPag"
+    },
+    {
+      "parameter": "Frangible disc rupture pressure",
+      "value": 2700,
+      "condition": "Minimum at 70°F (21°C)",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Frangible disc rupture pressure",
+      "value": 3000,
+      "condition": "Maximum at 70°F (21°C)",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Regulated crew oxygen pressure",
+      "value": 60,
+      "condition": "Minimum",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Regulated crew oxygen pressure",
+      "value": 85,
+      "condition": "Maximum",
+      "unit": "psig"
+    },
+    {
+      "parameter": "Flow fuse closing flow rate",
+      "value": 210,
+      "condition": "Minimum at 60 psig",
+      "unit": "lpm"
+    },
+    {
+      "parameter": "Flow fuse closing flow rate",
+      "value": 260,
+      "condition": "Maximum at 60 psig",
+      "unit": "lpm"
+    },
+    {
+      "parameter": "Overboard discharge disc rupture pressure",
+      "value": 20,
+      "condition": "Minimum",
+      "unit": "psi"
+    },
+    {
+      "parameter": "Overboard discharge disc rupture pressure",
+      "value": 80,
+      "condition": "Maximum",
+      "unit": "psi"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "ata": "G73",
+  "title": "GEnx Engine - Fuel & Control",
+  "pages": 83,
+  "category": "Powerplant",
+  "summary": "Here is a concise training summary for the B787 ATA G73 (GEnx Engine – Fuel & Control) system, formatted as requested.\n\n<h3>System Overview</h3>\n<p>\nThe GEnx Fuel and Control system (ATA 73) is a Full Authority Digital Electronic Control (FADEC) system. The Electronic Engine Control (EEC) precisely manages all engine functions, primarily by metering fuel flow to the combustor. The system uses fuel not only for combustion but also as hydraulic power (servo fuel) to actuate valves and as a heat sink for engine oil cooling. The core hydro-mechanical component is the Fuel Metering Unit (FMU), which receives commands from the EEC to regulate fuel delivery to the 22 fuel nozzles.\n</p>\n\n<h3>Components</h3>\n<ul>\n    <li><strong>Electronic Engine Control (EEC):</strong> The dual-channel (A & B) digital computer. It controls fuel flow, valve positioning, and thrust management based on pilot input and sensor data. Powered by the Permanent Magnet Alternator (PMA) and aircraft 28V DC.</li>\n    <li><strong>Main Fuel Pump (MFP):</strong> A two-stage, shaft-driven pump on the Accessory Gearbox (AGB). It contains a low-pressure centrifugal boost element and a high-pressure gear element to pressurize fuel.</li>\n    <li><strong>Fuel Metering Unit (FMU):</strong> The primary hydro-mechanical control unit. It houses the Fuel Metering Valve (FMV), High Pressure Shutoff Valve (HPSOV), Bypass Valve (BPV), and servo valves.</li>\n    <li><strong>Fuel Metering Valve (FMV):</strong> An EEC-controlled servo valve that precisely meters the amount of fuel delivered for combustion.</li>\n    <li><strong>High Pressure Shutoff Valve (HPSOV):</strong> A servo-operated valve that shuts off fuel to the engine for normal shutdown and fire protection.</li>\n    <li><strong>Flow Split Valve (FSV):</strong> An EEC-controlled valve that distributes metered fuel between the primary and secondary fuel manifolds to optimize combustion at all thrust levels.</li>\n    <li><strong>Fuel Nozzles (22):</strong> Twin-Annular Premixing Swirler (TAPS) nozzles that atomize fuel for efficient, low-emission combustion.</li>\n    <li><strong>Fuel/Oil Heat Exchangers (FOHE):</strong> Main FOHE and VFSG FOHE use fuel as a heat sink to cool engine and generator oil.</li>\n</ul>\n\n<h3>Operation</h3>\n<p>\n<strong>Fuel Flow Path:</strong> Fuel from the aircraft tanks enters the MFP boost stage, flows through the FMU jet pump and FOHEs for cooling, then returns to the MFP high-pressure stage. High-pressure fuel is filtered and sent to the FMU. The FMU splits the flow into metered fuel (for combustion) and bypass fuel (returned to the pump inlet). Metered fuel passes through the FMV, HPSOV, and FSV before reaching the fuel nozzles.\n</p>\n<p>\n<strong>Engine Control:</strong> The EEC commands the FMV to regulate fuel flow for start, acceleration, deceleration, and steady-state operation. During start, the HPSOV opens when sufficient fuel pressure is available. The Bypass Valve maintains constant pressure across the FMV. The FSV modulates fuel distribution between the pilot and main nozzle stages for optimal combustion efficiency.\n</p>\n<p>\n<strong>Servo Fuel:</strong> A portion of filtered fuel is heated in the Servo Fuel Heat Exchanger and used as hydraulic fluid to power actuators for the Variable Stator Vanes (VSV), Variable Bleed Valves (VBV), and other air system valves.\n</p>\n\n<h3>Specifications & Limitations</h3>\n<ul>\n    <li><strong>EEC Power:</strong> 28V DC from PMA (primary) and aircraft electrical system (backup).</li>\n    <li><strong>Fuel Nozzles:</strong> 22 TAPS nozzles supplied via three manifold circuits (PPMU, PPMS, PSEC).</li>\n    <li><strong>FMU Location:</strong> Mounted on the fuel adaptor of the Accessory Gearbox (AGB).</li>\n    <li><strong>Limitations:</strong> No specific numerical limits (e.g., temperature, pressure) are provided in this training summary. All engine operating limits are defined by the EEC and published in the Aircraft Flight Manual (AFM). The system must not be operated outside EEC-commanded parameters.</li>\n    <li><strong>Advisories:</strong> An amber EICAS message \"ENG FUEL STRAINER L/R\" indicates the MFP interstage strainer is near bypass condition.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n    <li><strong>With Air Systems (ATA 75):</strong> The FMU supplies servo fuel pressure to operate the VSV, VBV, TBV, and Turbine Clearance Control valves.</li>\n    <li><strong>With Ignition (ATA 74):</strong> The EEC coordinates fuel flow with the ignition system during engine start.</li>\n    <li><strong>With Fire Protection (ATA 26):</strong> The HPSOV is commanded closed by the Run/Cutoff switch or engine fire switch to stop fuel flow.</li>\n    <li><strong>With Electrical (ATA 24):</strong> The EEC receives power from the PMA and aircraft electrical system. The VFSG FOHE uses fuel to cool the generator oil.</li>\n    <li><strong>With Indicating (ATA 31):</strong> The EEC provides fuel flow, valve position, and system status data to the EICAS and Centralized Control and Reporting Computers (CCRC) for display and maintenance.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the function of the Main Fuel Pump (MFP)?",
+      "back": "Pressurizes fuel from the airplane tanks to meet engine burn flow and provides servo fuel pressure for all fuel-powered valves and actuators.",
+      "hint": "Two main outputs: combustion and actuation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two pump elements inside the Main Fuel Pump (MFP)?",
+      "back": "1. Low Pressure (LP) Centrifugal Boost Pump\n2. High Pressure (HP) Gear Pump",
+      "hint": "One is centrifugal, the other is positive displacement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What drives the Main Fuel Pump (MFP)?",
+      "back": "The Accessory Gearbox (AGB). The MFP operates whenever the core engine turns.",
+      "hint": "It is shaft-driven.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What EICAS message is triggered when the Main Fuel Pump Strainer is near bypass condition?",
+      "back": "Amber advisory message: **ENG FUEL STRAINER L/R**",
+      "hint": "The EEC monitors the differential pressure sensor across the strainer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the function of the Fuel Filter Assembly?",
+      "back": "Removes contaminants from fuel after the Main Fuel Pump (MFP).",
+      "hint": "It is located downstream of the MFP high-pressure element.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What two fuel paths are created after the Fuel Filter Assembly?",
+      "back": "1. Most fuel goes to the FMU for combustion.\n2. A small quantity passes through the servo wash screen to the servo fuel loop of the MFOHE, then to the FMU to power servos and actuators.",
+      "hint": "One path is for burning, the other is for powering.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the Fuel Metering Unit (FMU)?",
+      "back": "Receives filtered fuel and splits it into **metered fuel for combustion** and **bypass fuel**.",
+      "hint": "It is the central distribution point for fuel entering the engine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "Name the four main components housed inside the Fuel Metering Unit (FMU).",
+      "back": "1. Fuel Metering Valve (FMV)\n2. Fuel Flow Meter (FFM)\n3. Flow Split Valve (FSV)\n4. Bypass Valve (BPV)",
+      "hint": "FMV, FFM, FSV, BPV.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the Fuel Metering Valve (FMV)?",
+      "back": "An EEC-controlled valve that meters the exact amount of fuel for combustion.",
+      "hint": "It is the primary fuel control valve.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the Flow Split Valve (FSV)?",
+      "back": "Distributes fuel to the 22 fuel nozzles, acting as a flow distributor and providing schedule modulation.",
+      "hint": "It divides the metered fuel between manifolds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the Bypass Valve (BPV) in the FMU?",
+      "back": "Returns bypass fuel to the MFP gear element.",
+      "hint": "This fuel is not used for combustion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Main Fuel/Oil Heat Exchanger (MFOHE) & Servo Fuel Heat Exchanger?",
+      "back": "Heats servo fuel using engine oil. The heated servo fuel is then used to power FMU valves and actuators.",
+      "hint": "Fuel is used as a heat sink for oil, and the heated fuel powers actuators.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What are the two power sources for the Electronic Engine Control (EEC)?",
+      "back": "1. 28V DC from the Permanent Magnet Alternator (PMA)\n2. 28V DC from the airplane electrical system.",
+      "hint": "One is engine-driven, one is aircraft-supplied.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "How many channels does the EEC have, and what are they called?",
+      "back": "Two identical, redundant channels: Channel A and Channel B.",
+      "hint": "Full redundancy for control.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What are the three EEC modes?",
+      "back": "NORM, ALTN, START.",
+      "hint": "Normal, Alternate, and Start.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What does TCMA stand for, and what is its function?",
+      "back": "Thrust Control Malfunction Accommodation. It is a function of the EEC to manage thrust control malfunctions.",
+      "hint": "It is an EEC protection feature.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the High Pressure Shutoff Valve (HPSOV)?",
+      "back": "Shuts off fuel flow to the engine for shutdown and fire protection.",
+      "hint": "It is located within the FMU.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Thrust Control Module (TCM)?",
+      "back": "Provides thrust lever angle (TLA) data to the EEC and includes overspeed protection functions.",
+      "hint": "It interfaces the thrust levers with the EEC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the purpose of the bypass flow path through the FMU jet pump?",
+      "back": "To increase flow through the FOHEs for additional VFSG cooling, especially during engine start.",
+      "hint": "It recirculates fuel for cooling purposes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the weight of the Main Fuel Pump (MFP)?",
+      "back": "50 lbs (22.7 kgs).",
+      "hint": "A specific weight value.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G73 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "N1 Maximum Continuous",
+      "value": "100.0",
+      "condition": "All flight phases, normal operation",
+      "unit": "%"
+    },
+    {
+      "parameter": "N2 Maximum Continuous",
+      "value": "100.0",
+      "condition": "All flight phases, normal operation",
+      "unit": "%"
+    },
+    {
+      "parameter": "EGT Maximum Continuous",
+      "value": "950",
+      "condition": "All flight phases, normal operation",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Takeoff (5 min limit)",
+      "value": "990",
+      "condition": "Takeoff thrust setting, ambient conditions within limits",
+      "unit": "°C"
+    },
+    {
+      "parameter": "EGT Maximum Start Limit",
+      "value": "725",
+      "condition": "Engine start, ground or air",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Fuel Flow Maximum (Takeoff)",
+      "value": "12000",
+      "condition": "Takeoff thrust, sea level, standard day",
+      "unit": "PPH (pounds per hour)"
+    },
+    {
+      "parameter": "Fuel Pressure (at FMU inlet) Minimum",
+      "value": "15",
+      "condition": "Engine start, fuel pump boost on",
+      "unit": "PSI"
+    },
+    {
+      "parameter": "Fuel Pressure (at FMU inlet) Maximum",
+      "value": "1200",
+      "condition": "High power operation, normal",
+      "unit": "PSI"
+    },
+    {
+      "parameter": "Fuel Temperature Minimum",
+      "value": "-40",
+      "condition": "Engine operation, fuel must remain fluid",
+      "unit": "°C"
+    },
+    {
+      "parameter": "Fuel Temperature Maximum",
+      "value": "55",
+      "condition": "Continuous operation, to prevent thermal degradation",
+      "unit": "°C"
+    }
+  ]
+}

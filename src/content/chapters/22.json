@@ -1,0 +1,271 @@
+{
+  "ata": "22",
+  "title": "Auto Flight",
+  "pages": 224,
+  "category": "Avionics",
+  "summary": "<h3>B787 ATA 22 – Auto Flight System Training Summary</h3>\n<p>This training summary covers the Boeing 787-8/9/10 Auto Flight system (ATA 22), including system overview, components, operation, specifications, limitations, and interactions. The Auto Flight system provides automatic flight control, flight director guidance, and autoland capability.</p>\n\n<h3>System Overview</h3>\n<p>The Auto Flight system consists of the Autopilot Flight Director System (AFDS) and the Autothrottle system. The core software application is the Autoflight Function (AFF), hosted within the Flight Control Electronics (FCE) cabinets. The AFF computes pitch, roll, and yaw commands for autopilot operation and provides Flight Director (F/D) commands for manual flight guidance. The system supports Category IIIb autoland capability.</p>\n\n<h3>Components</h3>\n<ul>\n<li><strong>Flight Control Electronics (FCE):</strong> Four cabinets (L, C1, C2, R) house the computational platform. Each cabinet contains a Power Conditioning Module (PCM) and Actuator Control Electronics (ACE). Cabinets L, C1, and R also contain a Flight Control Module (FCM). Cabinet C2 does <strong>not</strong> have an FCM.</li>\n<li><strong>Autoflight Function (AFF):</strong> One copy of AFF software resides in each of the three FCMs (L, C1, R). The AFF calculates autopilot, flight director, and backdrive commands.</li>\n<li><strong>Primary Flight Control Function (PFCF):</strong> Located in the FCMs, the PFCF computes backdrive commands and detects pilot override of the backdrive actuators.</li>\n<li><strong>Mode Control Panel (MCP):</strong> The primary crew interface for selecting autopilot modes, targets (altitude, heading, speed, vertical speed), and engaging/disengaging the autopilot.</li>\n<li><strong>Backdrive Actuators (BDA):</strong> Three units (column, control wheel, rudder pedal) provide tactile feedback to the pilot controls during autopilot operation. They send tachometer rate feedback to ACE C2.</li>\n<li><strong>Takeoff/Go-Around (TO/GA) Switches:</strong> Two switches (left and right) provide go-around mode activation.</li>\n<li><strong>Autopilot Disconnect Switches:</strong> Located on the control wheels, these manually disconnect the autopilot.</li>\n<li><strong>Actuator Control Electronics (ACE) C2:</strong> Receives commands from all three FCMs, performs mid-value selection, and sends commands to the BDAs.</li>\n<li><strong>Common Computing Resource (CCR) Cabinets:</strong> Host the Display Crew Alerting Function (DCAF) and receive autopilot disconnect signals via the Common Data Network (CDN).</li>\n<li><strong>Flight Mode Annunciator (FMA):</strong> Displayed on the Primary Flight Display (PFD) and Head-Up Display (HUD), showing three columns: Autothrottle mode (left), Roll mode (center), and Pitch mode (right).</li>\n<li><strong>Autopilot Status Annunciator (ASA):</strong> Located above the attitude display on the PFD and HUD, showing engage condition and autoland status.</li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n<li><strong>Autopilot Engagement:</strong> Pushing an A/P switch on the MCP sends an engage request to each FCE. The first switch pushed (L or R) determines which baro reference (Captain's or First Officer's) is used. The light bar in both A/P switches illuminates when either is pushed.</li>\n<li><strong>Autopilot Disconnect – Manual:</strong> Push the control wheel A/P disconnect switch, pull the MCP disengage bar, or apply a pilot override force to the controls.</li>\n<li><strong>Autopilot Disconnect – Automatic:</strong> Occurs when all three AFF partitions fail, the PFCF is not in normal mode, the PFCF detects pilot override, or touchdown occurs without yaw axis engaged.</li>\n<li><strong>Flight Director Operation:</strong> The AFF sends command data to the DCAF in the CCR cabinets. F/D command bars are displayed on the PFD and HUD.</li>\n<li><strong>Autothrottle Modes:</strong> IDLE, HOLD, SPD (Speed), THR (Thrust), THR REF (Thrust Reference).</li>\n<li><strong>AFDS Roll Modes:</strong> HDG HOLD, HDG SEL, LNAV, LOC, ROLLOUT, TO/GA, TRK HOLD, TRK SEL, FAC, B/CRS.</li>\n<li><strong>AFDS Pitch Modes:</strong> ALT, FLARE, FLCH SPD, V/S, FPA, G/S, G/P, TO/GA, VNAV, VNAV PTH, VNAV SPD, VNAV ALT.</li>\n<li><strong>ATC Uplink:</strong> The Data Communication Management Function (DCMF) allows the AFF to use uplinked ATC data for airspeed, heading/track, and altitude. Pilots use the MCP XFR (Transfer) and CANCL (Cancel) switches to accept or reject uplinks.</li>\n<li><strong>Altitude Selector:</strong> Pushing the altitude selector knob removes the next waypoint altitude constraint from the flight plan. Each push removes one constraint.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Power Supply:</strong> The F/O INST bus supplies 28V DC to ACE C2 via three circuit breakers in the right power distribution panel (P400): BACKDRIVE ACTR-R COLUMN, BACKDRIVE ACTR-R CTRL WHEEL, and BACKDRIVE ACTR-R PEDAL.</li>\n<li><strong>MCP Interface:</strong> Channel A of the MCP connects to Left and C1 ACEs. Channel B connects to Right and C2 ACEs.</li>\n<li><strong>Control Wheel Disengage Switches:</strong> Four sets of contacts: three connect to FCE cabinets (C2, C1, Left), and one set connects to RDC 11.</li>\n<li><strong>TO/GA Switches:</strong> Three sets of contacts connect to FCE cabinets (Left, C1, C2).</li>\n<li><strong>FMA Display:</strong> Engaged modes appear in <strong>green</strong> text. Armed modes appear in <strong>white</strong> text below the active mode. New mode engagement shows a <strong>green box</strong> for 10 seconds. Mode failure shows an <strong>amber bar</strong> through the mode.</li>\n<li><strong>ASA Indications:</strong> FLT DIR (flight director engaged), A/P (autopilot engaged), LAND 2 (fail passive, green with white diamonds), LAND 3 (fail operational, green), NO AUTOLAND (amber).</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li>The AFF operates <strong>only</strong> when the PFCF is in <strong>normal mode</strong>. It does not operate in secondary or direct modes.</li>\n<li>Takeoff is <strong>F/D only</strong>; the autopilot cannot be engaged for takeoff.</li>\n<li>Below 1,500 feet during a multi-channel approach, the autoland condition replaces the AFDS condition on the ASA.</li>\n<li>ROLLOUT mode displays only after touchdown.</li>\n<li>FLARE arms after glideslope/glidepath capture.</li>\n<li>VNAV ALT indicates the AFDS is in VNAV but cannot fly the vertical profile due to an MCP altitude constraint.</li>\n<li>Temporary data loss may cause a mode failure that resets automatically. Permanent mode failure requires the pilot to select another mode.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>BDA Command Path:</strong> PFCF (in FCM) → AFF (in FCM) → FCMs → ACE C2 (mid-value selects) → BDAs.</li>\n<li><strong>Position Feedback Loop:</strong> RVDT on pilot controls → 4 ACEs → FCMs → PFCF computes backdrive commands.</li>\n<li><strong>Rate Feedback:</strong> BDAs send tachometer signals to ACE C2.</li>\n<li><strong>Autopilot Disconnect Path:</strong> FCM sends disconnect signal to CCR cabinets via CDN. The DCAF generates master warning lights, aural warnings, and EICAS messages.</li>\n<li><strong>MCP Disengage Interface:</strong> MCP sends ARINC 429 signal to ACEs. ACEs send a ground to the MCP disengage bar. When pulled, the ground is removed, and the ACE sends the disengage signal to the FCM.</li>\n<li><strong>Control Wheel Disengage Interface:</strong> FCE cabinets send a ground through the switches to the ACEs. Operating a switch removes the ground, causing the autopilot to disconnect.</li>\n<li><strong>TO/GA Switch Interface:</strong> FCE cabinets send a ground through the TO/GA switches to the ACEs. Operating a switch removes the ground. ACEs send data to FCMs, which process and send data to CCR cabinets via CDN.</li>\n<li><strong>FMCF Interaction:</strong> The Flight Management Computer Function sends LNAV steering commands to the AFFs.</li>\n</ul>\n\n<h3>Memory Items</h3>\n<ul>\n<li><strong>Autopilot Disconnect Warning Reset:</strong> Push the captain or first officer control wheel A/P disengage switch to reset the warning. The aural warning continues for approximately 1 second.</li>\n<li><strong>Master Warning Light Reset:</strong> Push one of the two master warning lights to turn them off.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "AFDS General Architecture",
+      "content": "The Autoflight Function (AFF) is a software application within the Flight Control Electronics (FCE). It controls pitch, roll, and yaw. The AFF operates ONLY when the Primary Flight Control Function (PFCF) is in NORMAL mode. It does NOT operate in secondary or direct modes."
+    },
+    {
+      "title": "Autopilot Engagement Limitation",
+      "content": "The B787 is NOT certified for takeoff with the autopilot engaged. Takeoff is Flight Director (F/D) only."
+    },
+    {
+      "title": "Backdrive Actuator (BDA) Control Path",
+      "content": "The PFCF computes backdrive commands. The AFF sends these to the three FCMs. The FCMs send commands to ACE C2, which performs mid-value selection. ACE C2 then commands the three BDAs (Column, Control Wheel, Rudder Pedal). BDAs provide tachometer (TACH) rate feedback to ACE C2."
+    },
+    {
+      "title": "Position Feedback Loop",
+      "content": "Rotary Variable Differential Transformers (RVDTs) on the flight deck controls send position signals to all four ACEs. This data is sent to the FCMs for the PFCF to close the position loop."
+    },
+    {
+      "title": "Autopilot Disconnect - Automatic (Memory Item)",
+      "content": "The autopilot disconnects automatically if: 1) All three AFF partitions fail. 2) The PFCF is not in normal mode. 3) A pilot override is detected by the PFCF. 4) Touchdown occurs with a 'NO AUTOLAND' indication on the PFD."
+    },
+    {
+      "title": "Autopilot Disconnect - Manual Methods",
+      "content": "The autopilot can be disconnected manually by: 1) Pushing either control wheel A/P disengage switch. 2) Pulling the MCP disengage bar. 3) Pilot override of a control (column, wheel, or pedals)."
+    },
+    {
+      "title": "Autopilot Disconnect Alerts (Memory Item)",
+      "content": "An autopilot disconnect triggers: 1) Master Warning light. 2) A/P disconnect aural warning. 3) A/P disconnect EICAS warning message. To reset the warning, push either control wheel A/P disengage switch. The aural warning continues for approximately 1 second."
+    },
+    {
+      "title": "MCP Disengage Bar Interface",
+      "content": "The ACEs send a ground to the MCP disengage bar. When the bar is pulled, the ground is removed, and the ACE sends the disengage signal to the FCM. Channel A of the MCP goes to Left and C1 ACEs. Channel B goes to Right and C2 ACEs."
+    },
+    {
+      "title": "Control Wheel Disengage Switch Interface",
+      "content": "FCE cabinets send a ground through the switches to the ACEs. Operating a switch removes the ground, causing the A/P to disconnect. There are four sets of contacts: three go to FCE cabinets (C2, C1, Left) and one set goes to RDC 11."
+    },
+    {
+      "title": "TO/GA Switch Interface",
+      "content": "FCE cabinets send a ground through the left and right TO/GA switches to the ACEs. Operating a switch removes the ground. ACEs send data to FCMs. FCEs process and send data to CCR cabinets via CDN. There are three sets of contacts connecting to Left, C1, and C2 FCE cabinets."
+    },
+    {
+      "title": "Altitude Selector Knob Operation",
+      "content": "Pushing the altitude selector knob commands the FMF to remove the next waypoint altitude constraint from the flight plan. Each push removes one constraint. If there are no constraints and the selected altitude is set ABOVE the FMF cruise altitude, the FMF cruise altitude changes to the selected altitude."
+    },
+    {
+      "title": "Altitude Hold Mode",
+      "content": "Pushing the Altitude Hold pushbutton activates the mode. The altitude captured and held is the altitude of the airplane at the exact moment the pushbutton is pushed. The light bar on the pushbutton illuminates."
+    },
+    {
+      "title": "Power Supply for ACE C2",
+      "content": "The F/O INST bus supplies 28V DC to ACE C2 via three ECBs in the right power distribution panel (P400): BACKDRIVE ACTR-R COLUMN, BACKDRIVE ACTR-R CTRL WHEEL, and BACKDRIVE ACTR-R PEDAL."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the Autoflight Function (AFF) and where is it located?",
+      "back": "The AFF is a software application within the Flight Control Electronics (FCE) that controls airplane attitude and provides autopilot and flight director commands. It is located in the Flight Control Modules (FCMs).",
+      "hint": "Think of the software that processes autopilot logic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the three types of Backdrive Actuators (BDAs)?",
+      "back": "Column, Control Wheel, and Rudder Pedal.",
+      "hint": "They backdrive the pilot controls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the primary limitation regarding the autopilot during takeoff?",
+      "back": "The 787 is not certified for takeoff with the autopilot engaged. Takeoff is Flight Director (F/D) only.",
+      "hint": "Consider the phase of flight.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "Under what condition does the AFF stop operating?",
+      "back": "The AFF operates only when the Primary Flight Control Function (PFCF) is in normal mode. It does not operate in secondary or direct modes.",
+      "hint": "Think about the PFCF control law.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What are the four automatic conditions that cause an autopilot disconnect?",
+      "back": "1. All three AFF partitions fail. 2. PFCF is not in normal mode. 3. PFCF detects a pilot override. 4. Touchdown occurs with a NO AUTOLAND indication on the PFD.",
+      "hint": "System failures and pilot actions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "What alerts are triggered by an autopilot disconnect?",
+      "back": "Master warning light, A/P disconnect aural warning, and A/P disconnect EICAS warning message.",
+      "hint": "Visual and aural warnings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "How does the backdrive actuator (BDA) command path work from the PFCF to the BDA?",
+      "back": "PFCF (in FCM) → AFF (in FCM) → FCMs → ACE C2 (mid-value selects) → BDAs.",
+      "hint": "Follow the signal path.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What component provides position feedback for the backdrive loop?",
+      "back": "Rotary Variable Differential Transformers (RVDTs) on the pilot controls send position signals to the four ACEs.",
+      "hint": "Think about the sensor on the controls.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the power supply source for the ACE C2 backdrive actuators?",
+      "back": "The F/O INST bus supplies 28V DC via three ECBs in the right power distribution panel (P400).",
+      "hint": "Check the electrical bus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "How does the MCP disengage bar interface with the ACEs?",
+      "back": "Channel A of MCP goes to Left and C1 ACEs. Channel B of MCP goes to Right and C2 ACEs. ACEs send a ground to the MCP disengage bar. When pulled, the ground is removed, and the ACE sends the disengage signal to the FCM.",
+      "hint": "Two channels, two sets of ACEs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "How many sets of contacts do the control wheel disengage switches have, and where do they connect?",
+      "back": "Four sets. Three connect to FCE cabinets (C2, C1, Left). One set connects to RDC 11.",
+      "hint": "Count the connections.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "How do you reset the A/P disconnect warning?",
+      "back": "Push the captain or first officer (F/O) control wheel A/P disengage switch. The aural warning continues for approximately 1 second.",
+      "hint": "Push the same switch that disconnects.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What happens when you push the altitude selector knob?",
+      "back": "It commands the Flight Management Function (FMF) to remove the next waypoint altitude constraint from the flight plan.",
+      "hint": "Think about clearing constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What happens to the FMF cruise altitude if you select an altitude above it with no constraints?",
+      "back": "The FMF cruise altitude changes to the selected altitude.",
+      "hint": "The selected altitude becomes the new cruise altitude.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What altitude is captured and held when the Altitude Hold pushbutton is pushed?",
+      "back": "The altitude of the airplane at the exact moment the pushbutton is pushed.",
+      "hint": "It captures the current altitude.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the Display Crew Alerting Function (DCAF) in relation to A/P disconnect?",
+      "back": "It causes the A/P disconnect indications (master warning, aural, EICAS message).",
+      "hint": "It generates the alerts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the role of ACE C2 in the backdrive system?",
+      "back": "It receives commands from the three FCMs, performs mid-value selection, and sends commands to the BDAs. It also receives tachometer signals for rate feedback.",
+      "hint": "It selects the middle value.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "How do the TO/GA switches interface with the system?",
+      "back": "FCE cabinets send a ground through the switches to the ACEs. Operating a switch removes the ground. ACEs send data to FCMs. FCEs process and send data to CCR cabinets via CDN.",
+      "hint": "Ground removal triggers the action.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the Mode Control Panel (MCP) in the A/P disengage system?",
+      "back": "It sends disengage signals to the ACEs via ARINC 429 bus and a ground signal.",
+      "hint": "It uses both digital and discrete signals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the purpose of the backdrive actuators?",
+      "back": "They backdrive the pilot controls (columns, wheels, pedals) during autopilot operation to provide tactile feedback and position the controls.",
+      "hint": "They move the controls for the pilot.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 22 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Autopilot engagement altitude (takeoff)",
+      "value": "Not certified",
+      "condition": "Takeoff phase",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "AFF partitions required for autopilot operation",
+      "value": "3",
+      "condition": "Normal operation",
+      "unit": "partitions"
+    },
+    {
+      "parameter": "FCMs housing AFF and PFCF",
+      "value": "3",
+      "condition": "L, C1, R",
+      "unit": "units"
+    },
+    {
+      "parameter": "Backdrive Actuators (BDA) types",
+      "value": "3",
+      "condition": "Column, Control Wheel, Rudder Pedal",
+      "unit": "types"
+    },
+    {
+      "parameter": "ACEs receiving RVDT position signals",
+      "value": "4",
+      "condition": "Position feedback loop",
+      "unit": "units"
+    },
+    {
+      "parameter": "ACE C2 performing mid-value selection",
+      "value": "3",
+      "condition": "From three FCMs",
+      "unit": "inputs"
+    },
+    {
+      "parameter": "TO/GA switches",
+      "value": "2",
+      "condition": "Left and right",
+      "unit": "units"
+    },
+    {
+      "parameter": "A/P disconnect switches (control wheel)",
+      "value": "2",
+      "condition": "Left and right",
+      "unit": "units"
+    },
+    {
+      "parameter": "Autoland capability category",
+      "value": "IIIb",
+      "condition": "Approach and landing",
+      "unit": "category"
+    },
+    {
+      "parameter": "PFCF modes where AFF operates",
+      "value": "1",
+      "condition": "Normal mode only",
+      "unit": "mode"
+    }
+  ]
+}

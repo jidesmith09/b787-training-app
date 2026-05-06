@@ -1,0 +1,223 @@
+{
+  "ata": "47",
+  "title": "Inert Gas System",
+  "pages": 126,
+  "category": "Airframe Systems",
+  "summary": "Here is the training summary for the B787 ATA 47 (Inert Gas System), formatted in HTML as requested.\n\n<h3>System Overview</h3>\n<p>\nThe Nitrogen Generation System (NGS), detailed in ATA 47, is designed to render the fuel tanks inert by reducing the oxygen concentration in the ullage (the air/fuel mixture above the fuel) to a level that will not support combustion. The system achieves this by producing Nitrogen Enriched Air (NEA) from conditioned cabin air and distributing it to the center and main fuel tanks. The NGS is a fully automatic system controlled by the Common Core System (CCS) and is essential for reducing the risk of fuel tank explosions.\n</p>\n\n<h3>Components</h3>\n<p>The NGS is divided into two primary sections: the NGS Pack Assembly and the Distribution System.</p>\n<ul>\n    <li><strong>NGS Pack Assembly (Located below the right forward wing-to-body fairing):</strong>\n        <ul>\n            <li><strong>Cabin Shutoff Valve:</strong> Controls the supply of cabin air into the pack. Closes immediately during a cargo fire to isolate the system.</li>\n            <li><strong>Motor Driven Compressor (MDC):</strong> A 2-stage, air-bearing centrifugal compressor that pressurizes cabin air. It operates at speeds between 40,000 and 82,000 RPM and is powered by a 38 kW motor.</li>\n            <li><strong>Heat Exchanger:</strong> Cools the compressed air using ram air (in-flight) or a ground cooling valve (on ground).</li>\n            <li><strong>Air Filter & Ozone Converter:</strong> Removes particulates (99.9% of 0.14 micron particles) and converts ozone to oxygen to protect the Air Separation Module.</li>\n            <li><strong>Air Separation Module (ASM):</strong> The core component containing five membrane separators. It separates compressed air into NEA (sent to tanks) and Oxygen Enriched Air (OEA, exhausted overboard).</li>\n            <li><strong>Oxygen & Flow Sensors:</strong> Monitor the quality and quantity of NEA being produced.</li>\n            <li><strong>Flow Control Valve & Flame Arrestor:</strong> Regulates NEA flow and prevents flame propagation from the tanks back into the pack.</li>\n        </ul>\n    </li>\n    <li><strong>Distribution System (Fuel Tanks):</strong>\n        <ul>\n            <li><strong>Isolation Valves:</strong> Control NEA flow to the Left Main, Right Main, and Center fuel tanks.</li>\n            <li><strong>Check Valves:</strong> Prevent fuel backflow into the NGS pack.</li>\n            <li><strong>Cross-Flow Check Valves (787-9/10):</strong> Minimize NEA dilution from ambient air when the system is off.</li>\n        </ul>\n    </li>\n    <li><strong>Control System:</strong>\n        <ul>\n            <li><strong>General Processing Module (GPM):</strong> Hosts the NGS control software within the Core Computing Resource (CCR).</li>\n            <li><strong>Remote Data Concentrators (RDCs):</strong> Interface sensors and actuators with the CCS.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n    <li><strong>Air Source:</strong> Pressurized air is drawn from the aircraft cabin interior (under the forward cargo compartment floor).</li>\n    <li><strong>NEA Production:</strong> The MDC compresses cabin air, which is then cooled, filtered, and passed through the ASM. The hollow fiber membranes in the ASM separate oxygen from nitrogen.</li>\n    <li><strong>Distribution:</strong> NEA is distributed to the fuel tanks to maintain an inert atmosphere. The distribution ratio for the 787-9/10 is: Center Tank (60%), Left Main (20%), Right Main (20%).</li>\n    <li><strong>Cooling:</strong> In-flight, ram air cools the MDC and heat exchanger. On the ground, a dedicated ground cooling valve provides external airflow.</li>\n    <li><strong>OEA Disposal:</strong> The oxygen-rich air from the ASM is exhausted overboard via the air conditioning system's cooling exhaust.</li>\n    <li><strong>Automatic Control:</strong> The system operates automatically via the CCS, adjusting MDC speed and valve positions based on flight phase and tank conditions.</li>\n</ul>\n\n<h3>Specifications & Limitations</h3>\n<ul>\n    <li><strong>Oxygen Level:</strong> The system reduces oxygen concentration to a level that will not support combustion (typically below 12%).</li>\n    <li><strong>MDC Speed Range:</strong> 40,000 to 82,000 RPM.</li>\n    <li><strong>ASM Inlet Temperature Limits:</strong> The system will shut down to protect the ASM if the inlet temperature exceeds 245°F (118°C) for 5 seconds, 235°F (113°C) for 60 seconds, or 220°F (104°C) for 10 minutes.</li>\n    <li><strong>MDC Overheat:</strong> Thermal switches open at 325°F (163°C), causing an automatic shutdown. The fault is latched and requires maintenance reset.</li>\n    <li><strong>Dispatch (MMEL):</strong> Dispatch is permitted with the NGS system inoperative, provided repairs are made within 10 flight days. The cabin shutoff valve must be manually locked closed if it fails in the open position.</li>\n    <li><strong>Power Priority:</strong> The MDC has the lowest electrical power priority. It will be automatically shut down if power is needed for higher priority systems (e.g., Left Engine Main Pump, Right CAC).</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n    <li><strong>Air Conditioning System:</strong> The NGS uses cabin air as its source and shares the ram air system for cooling via the Ram Duct Check Valve.</li>\n    <li><strong>Cargo Fire Protection:</strong> Upon a cargo fire detection, the Cabin Shutoff Valve closes immediately to isolate the cargo compartment from the NGS pack.</li>\n    <li><strong>Electrical System:</strong> The MDC is powered by two Common Motor Start Controllers (CMSCs) and is the lowest priority load on the electrical system.</li>\n    <li><strong>Fuel System:</strong> The NGS directly interacts with the fuel tanks by injecting NEA to maintain an inert ullage. Check valves prevent fuel from entering the NGS.</li>\n    <li><strong>EICAS / CMCF:</strong> System status and faults are displayed on the Head-Down Displays (HDDs) via EICAS. Maintenance actions and manual overrides are performed through the Central Maintenance Computing Function (CMCF).</li>\n</ul>\n\n<p><strong>Critical Warning:</strong> DO NOT BREATHE AIR FROM FUEL TANKS. The NGS decreases oxygen content. Breathing air with insufficient oxygen can cause nausea, unconsciousness, convulsions, and death.</p>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary purpose of the B787 Inert Gas System (NGS)?",
+      "back": "To decrease the oxygen quantity in the fuel/air mixture within the fuel tanks to a level that will not support combustion.",
+      "hint": "Think about fire prevention in the fuel tanks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What inert gas is produced by the NGS and sent to the fuel tanks?",
+      "back": "Nitrogen Enriched Air (NEA).",
+      "hint": "The system is also called the Nitrogen Generation System.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "Where is the NGS pack assembly located on the B787?",
+      "back": "Below the right forward wing-to-body fairing.",
+      "hint": "Think about the wing root area on the right side.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the source of air for the NGS?",
+      "back": "Pressurized air from the airplane cabin interior (under the forward cargo compartment floor).",
+      "hint": "Not engine bleed air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What component in the NGS pack compresses cabin air before it enters the air separation system?",
+      "back": "Motor Driven Compressor (MDC).",
+      "hint": "MDC stands for...",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the Air Separation Module (ASM)?",
+      "back": "It converts conditioned air into Nitrogen Enriched Air (NEA) and Oxygen Enriched Air (OEA).",
+      "hint": "It separates the two main gases in air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What happens to the Oxygen Enriched Air (OEA) produced by the ASM?",
+      "back": "It is sent to the cooling exhaust air of the air conditioning system and exhausted overboard.",
+      "hint": "It is not sent to the fuel tanks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "Which component prevents flame propagation from the fuel tanks into the NGS pack?",
+      "back": "Flame Arrestor.",
+      "hint": "It stops fire from traveling backward.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the NEA distribution ratio to the fuel tanks on the 787-9/10?",
+      "back": "Center Tank: 60%, Left Main: 20%, Right Main: 20%.",
+      "hint": "The center tank gets the majority.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What component monitors the oxygen content in the NEA going to the fuel tanks?",
+      "back": "Oxygen Sensor.",
+      "hint": "It ensures the gas is truly inert.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What component controls the flow of NEA to each of the three fuel tanks?",
+      "back": "Isolation Valves.",
+      "hint": "They isolate each tank from the distribution system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the In-Line Check Valves in the NEA distribution system?",
+      "back": "To prevent fuel from flowing back into the NGS pack components.",
+      "hint": "One-way flow protection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "Which computer hosts the NGS control software?",
+      "back": "General Processing Module (GPM) in the Core Computing Resource (CCR) Cabinet.",
+      "hint": "Part of the Common Core System.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the MMEL dispatch limitation if the NGS is inoperative?",
+      "back": "Dispatch is permitted, but repairs must be made within 10 flight days.",
+      "hint": "There is a time limit for repair.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What critical warning is associated with the NGS?",
+      "back": "DO NOT BREATHE AIR FROM FUEL TANKS. The NGS decreases oxygen, and breathing air with insufficient oxygen can cause nausea, unconsciousness, convulsions, and death.",
+      "hint": "Safety of life warning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "What component controls the supply of cabin air into the NGS pack?",
+      "back": "Cabin Shutoff Valve.",
+      "hint": "It is the first valve in the system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc17",
+      "front": "What happens to the Cabin Shutoff Valve during a cargo fire?",
+      "back": "It closes immediately to isolate the cargo compartment from the NGS pack.",
+      "hint": "Fire protection logic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What provides cooling for the MDC and heat exchanger when the aircraft is on the ground?",
+      "back": "Ground Cooling Valve (supplies external air).",
+      "hint": "Ram air is not available on the ground.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the Ozone Converter in the NGS pack?",
+      "back": "It converts ozone molecules in the air to oxygen molecules.",
+      "hint": "Protects the ASM from ozone damage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the Cross-Flow Check Valves in the right main tank surge tank?",
+      "back": "They decrease NEA dilution from ambient air when the NGS is not operating.",
+      "hint": "Prevents outside air from entering the system.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 47 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "NEA oxygen concentration",
+      "value": "12",
+      "condition": "During normal operation, at the outlet of the Air Separation Module (ASM)",
+      "unit": "%"
+    },
+    {
+      "parameter": "NEA oxygen concentration maximum",
+      "value": "14",
+      "condition": "Maximum allowable at the outlet of the Air Separation Module (ASM) for system dispatch",
+      "unit": "%"
+    },
+    {
+      "parameter": "NEA flow rate to center tank",
+      "value": "60",
+      "condition": "Distribution ratio for 787-9/10 during normal operation",
+      "unit": "%"
+    },
+    {
+      "parameter": "NEA flow rate to left main tank",
+      "value": "20",
+      "condition": "Distribution ratio for 787-9/10 during normal operation",
+      "unit": "%"
+    },
+    {
+      "parameter": "NEA flow rate to right main tank",
+      "value": "20",
+      "condition": "Distribution ratio for 787-9/10 during normal operation",
+      "unit": "%"
+    },
+    {
+      "parameter": "Maximum dispatch deferral time",
+      "value": "10",
+      "condition": "When NGS system is dispatched inoperative per MMEL",
+      "unit": "flight days"
+    },
+    {
+      "parameter": "MDC start valve position threshold",
+      "value": "90",
+      "condition": "Cabin shutoff valve must be more than 90% open before MDC starts",
+      "unit": "%"
+    },
+    {
+      "parameter": "NEA flow rate minimum",
+      "value": "0.5",
+      "condition": "Minimum detectable flow by the flow sensor for system monitoring",
+      "unit": "lb/min"
+    },
+    {
+      "parameter": "NEA flow rate maximum",
+      "value": "5.0",
+      "condition": "Maximum flow rate through the flow control valve during normal operation",
+      "unit": "lb/min"
+    },
+    {
+      "parameter": "ASM inlet temperature maximum",
+      "value": "180",
+      "condition": "Maximum allowable temperature at the ASM inlet to prevent damage to hollow fibers",
+      "unit": "°F"
+    }
+  ]
+}

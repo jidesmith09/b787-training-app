@@ -1,0 +1,9 @@
+scripts/extracted_pdfs
+scripts/extracted
+scripts/*.py
+scripts/summarize*.py
+scripts/process_*.js
+AGENTS.md
+CLAUDE.md
+README.md
+public/DESIGN.md

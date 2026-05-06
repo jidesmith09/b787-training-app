@@ -1,0 +1,223 @@
+{
+  "ata": "G79",
+  "title": "GEnx Engine - Oil",
+  "pages": 76,
+  "category": "Powerplant",
+  "summary": "Based on the provided B787 ATA G79 (GEnx Engine - Oil) training document, here is a comprehensive training summary.\n\n<h3>B787 ATA G79: GEnx Engine Oil System</h3>\n\n<p>This summary covers the GEnx engine oil system, detailing its components, operation, specifications, and limitations. The system is a pressurized, re-circulatory type designed to lubricate, cool, and clean engine bearings and gearboxes.</p>\n\n<h3>System Overview</h3>\n<p>The oil system provides lubrication and cooling to engine bearings, driveshafts, and gearbox drive trains. It also provides viscous damping to bearings to reduce vibration. The system removes heat from engine components and transfers it to the fuel system via the Main Fuel/Oil Heat Exchanger (MFOHE) to prevent ice formation. Additional cooling is provided by the Air Cooled Oil Cooler (ACOC). Oil pressure is not regulated; it varies directly with engine speed.</p>\n\n<h3>Key Components and Operation</h3>\n\n<ul>\n<li><strong>Oil Tank (ATA 79-10):</strong> Located on the right side of the fan case (3:00 position). It has a total volume of 30.4 US quarts (28.8 liters) but is serviced to a maximum of 25.6 quarts (24.2 liters) to allow for expansion. At engine start, the indicated level drops by approximately 9 quarts due to system priming and tank pressurization. The tank includes a filler cap with a dipstick, an inlet screen, and a scupper for spillage. A combined oil temperature/level sensor is installed. The tank is pressurized to 7-11 PSID by a pressurizing valve located on the Debris Monitoring System (DMS) air/oil separator.</li>\n\n<li><strong>Lube and Scavenge Pump Assembly:</strong> A gerotor-type, positive displacement pump located on the forward side of the accessory gearbox (AGB) at the 7:00 position. It contains one pressurizing element and five scavenge elements. The lube pump pulls oil from the tank, pressurizes it, and sends it through the filter and heat exchangers to the bearing chambers and gearboxes. The five scavenge elements return hot oil from the sumps and gearboxes to the tank. A pressure relief valve limits discharge pressure during cold starts.</li>\n\n<li><strong>Oil Filter:</strong> A 125-micron filter located on the lube and scavenge pump pack. It has a bypass valve that opens at 100 psid (6.9 bar) to ensure continuous flow if the filter becomes blocked. A differential pressure sensor monitors the filter and sends data to the EEC. A service shut-off valve prevents oil loss during filter replacement.</li>\n\n<li><strong>Main Fuel/Oil Heat Exchanger (MFOHE):</strong> Located on the right side of the fuel adaptor on the AGB (3:00 position). This is the primary oil cooler. It uses a tube and baffle design where fuel flows through the tubes and oil flows over them. An oil bypass valve opens at 75-85 psid during cold starts.</li>\n\n<li><strong>Air Cooled Oil Cooler (ACOC):</strong> A surface-mounted, finned-tube cooler located inside the fan case, aft of the outlet guide vanes (OGV). It provides secondary cooling using fan bypass air. An oil bypass valve opens at 100 psid during cold weather starts. <strong>Caution:</strong> The cooling fins are sharp and fragile.</li>\n\n<li><strong>Debris Monitoring System (DMS):</strong> An electronic system that detects ferrous particles in the scavenge oil. It consists of a lubriclone air/oil separator, a magnetic tip probe sensor, and a signal conditioner. The DMS provides early warning of bearing failure. If the sensor detects 8 chips since engine start, the status message <strong>ENG OIL DMS L/R</strong> is displayed. Scheduled chip detector checks are not required; magnetic plugs are only inspected if the DMS detects contamination.</li>\n\n<li><strong>Scavenge Oil Inlet Screens:</strong> Five metal mesh screens with internal magnetic chip detectors located on the forward face of the lube and scavenge pump pack. They remove contamination from the oil before it enters the scavenge pump elements.</li>\n\n<li><strong>Oil Eductor Valve:</strong> A spring-loaded butterfly valve located on a 7th stage compressor bleed pipe. At low engine power, the valve opens, allowing 7th stage air to flow through a venturi in the center vent tube. This creates a low-pressure area that reduces bearing sump pressure, preventing oil leakage across the labyrinth seals and reducing oil consumption.</li>\n\n<li><strong>Bearing Chamber Sump Venting:</strong> Sump A is permanently vented to the atmosphere through the N1 shaft. Sumps A and B use a labyrinth seal system with LP compressor air to contain the oil. Sump C is not vented.</li>\n</ul>\n\n<h3>Specifications and Limitations</h3>\n<ul>\n<li><strong>Oil Tank:</strong> Total volume 30.4 qt (28.8 L), service fill 25.6 qt (24.2 L). Tank pressurization is 7-11 PSID.</li>\n<li><strong>Oil Type:</strong> Only use types and brands approved by GE SB 79-001. Using unapproved oil can cause engine damage.</li>\n<li><strong>Contamination:</strong> Do not let oil get on engine or other components. Clean immediately to prevent equipment damage.</li>\n<li><strong>Oil \"Gulping\":</strong> At engine start, the oil level decreases by 9 quarts (8.5 liters) due to tank pressurization and system priming.</li>\n</ul>\n\n<h3>Interactions</h3>\n<p>The oil system interacts with the <strong>fuel system</strong> via the MFOHE for heat exchange. The <strong>EEC</strong> monitors oil temperature, pressure, quantity, and filter differential pressure, as well as DMS particle counts. The <strong>Display and Crew Alerting System (DCAS)</strong> displays EICAS messages and parameters. The oil system also interacts with the <strong>pneumatic system</strong> via the 7th stage bleed air used by the eductor valve.</p>\n\n<h3>Memory Items</h3>\n<p><strong>None identified.</strong> No specific memory items are associated with the oil system in the provided document. Memory items are typically associated with immediate action items for engine failures (e.g., fire, severe damage, surge/stall) which are not detailed in this ATA 79 oil system overview.</p>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What are the three primary functions of the GEnx engine oil system?",
+      "back": "1. Lubricate, cool, and remove debris from engine bearings, driveshafts, and gearbox drive trains.\n2. Provide viscous oil damping to bearings to reduce vibration transfer.\n3. Remove heat from engine components and provide heat to the fuel system to prevent ice.",
+      "hint": "Think of the 'L-C-D' and 'H-T' roles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "Is the engine oil pressure controlled? How does it change?",
+      "back": "No, oil pressure is not controlled. It changes directly with engine speed.",
+      "hint": "Direct relationship with N2.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What are the two components used for cooling the engine oil?",
+      "back": "1. Main Fuel/Oil Heat Exchanger (MFOHE) - Primary cooling.\n2. Air Cooled Oil Cooler (ACOC) - Secondary cooling.",
+      "hint": "One uses fuel, one uses air.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "Where is the oil tank located on the GEnx engine?",
+      "back": "On the right side of the fan case at the 3:00 position.",
+      "hint": "Think of the clock position on the fan case.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the total volume and the service fill level of the oil tank?",
+      "back": "Total Volume: 30.4 US quarts (28.8 liters).\nService Fill Level: 25.6 quarts (24.2 liters).",
+      "hint": "Service fill is less than total to allow for expansion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the Lube and Scavenge Pump Assembly?",
+      "back": "It contains the lube pump (pressurizes oil for distribution) and multiple scavenge pumps (return hot oil to the tank).",
+      "hint": "One pushes oil in, the others pull it out.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the function of the Debris Monitoring System (DMS)?",
+      "back": "It monitors metallic contamination in scavenge oil for early failure warnings. The air/oil separator within it removes air from scavenge oil to pressurize the tank.",
+      "hint": "It's an early warning system for metal in the oil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the function of the Main Fuel/Oil Heat Exchanger (MFOHE)?",
+      "back": "It is the primary oil cooling component. It transfers heat from the engine oil to the fuel.",
+      "hint": "Transfers heat from oil to fuel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the function of the Air Cooled Oil Cooler (ACOC)?",
+      "back": "It is the secondary oil cooling component. It uses fan air to decrease oil temperature, providing additional cooling at low engine speeds.",
+      "hint": "Uses fan air for cooling.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the function of the Scavenge Oil Inlet Screens?",
+      "back": "They remove contamination from bearing compartments and gearboxes before the oil enters the scavenge pumps.",
+      "hint": "They are the first line of defense for the scavenge pumps.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the Oil Breather System?",
+      "back": "It moves air from the sump space through the center vent tube extension. It includes a sump eductor air valve to increase airflow at low engine speeds.",
+      "hint": "It manages air pressure in the sumps.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the Oil Tank Pressurizing Valve?",
+      "back": "It maintains positive pressure on the oil in the tank (7-11 PSID) to ensure a constant, positive oil flow to the lube and scavenge pump inlet.",
+      "hint": "It ensures the pump gets a steady supply of oil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the 'oil gulping' phenomenon and how much oil is typically consumed?",
+      "back": "At engine start, the oil level decreases by 9 quarts (8.5 liters) due to tank pressurization and system priming.",
+      "hint": "The system takes a big drink of oil at start.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the critical consequence of insufficient oil quantity in the tank?",
+      "back": "Insufficient oil quantity can cause bearing sump overheat and bearing failure.",
+      "hint": "No oil means no cooling or lubrication for bearings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the critical limitation regarding the type of oil to be used in the GEnx engine?",
+      "back": "ONLY use types and brands approved by GE SB 79-001. Using unapproved oil can cause engine damage.",
+      "hint": "Always refer to the Service Bulletin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "What does the dipstick on the oil filler cap indicate?",
+      "back": "It indicates the number of US quarts needed to reach the full level (1, 2, 3, or 4 USQ marks).",
+      "hint": "It tells you how much to add, not the total quantity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the oil filter differential pressure sensor?",
+      "back": "It monitors the pressure drop across the oil filter and sends data to the EEC.",
+      "hint": "It indicates if the filter is clogging.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Pressure Relief Valve in the Lube and Scavenge Pump?",
+      "back": "It limits the lubrication pump's maximum discharge pressure, especially to reduce high pressure caused by cold starts.",
+      "hint": "It protects the system from overpressure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What parameters related to the oil system are displayed on EICAS?",
+      "back": "Oil temperature, oil pressure, oil quantity, advisory/status messages, and oil contamination levels.",
+      "hint": "Think of the 'T-P-Q' and messages.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the self-sealing float valve in the oil filler cap assembly?",
+      "back": "It closes the filler opening if the cap is left off, preventing oil from spilling out.",
+      "hint": "A safety feature to prevent oil loss.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G79 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Oil Tank Total Volume",
+      "value": 30.4,
+      "condition": "Empty tank, maximum capacity",
+      "unit": "US quarts"
+    },
+    {
+      "parameter": "Oil Tank Total Volume",
+      "value": 28.8,
+      "condition": "Empty tank, maximum capacity",
+      "unit": "liters"
+    },
+    {
+      "parameter": "Oil Tank Service Fill Level",
+      "value": 25.6,
+      "condition": "Maximum service fill, allows for thermal expansion",
+      "unit": "US quarts"
+    },
+    {
+      "parameter": "Oil Tank Service Fill Level",
+      "value": 24.2,
+      "condition": "Maximum service fill, allows for thermal expansion",
+      "unit": "liters"
+    },
+    {
+      "parameter": "Oil Level Decrease at Start (Gulping)",
+      "value": 9,
+      "condition": "At engine start, due to tank pressurization and system priming",
+      "unit": "US quarts"
+    },
+    {
+      "parameter": "Oil Level Decrease at Start (Gulping)",
+      "value": 8.5,
+      "condition": "At engine start, due to tank pressurization and system priming",
+      "unit": "liters"
+    },
+    {
+      "parameter": "Oil Tank Pressurizing Valve Opening Pressure",
+      "value": 7,
+      "condition": "Minimum pressure to open valve",
+      "unit": "PSID"
+    },
+    {
+      "parameter": "Oil Tank Pressurizing Valve Opening Pressure",
+      "value": 11,
+      "condition": "Maximum pressure to open valve",
+      "unit": "PSID"
+    },
+    {
+      "parameter": "Oil Tank Pressurizing Valve Opening Pressure",
+      "value": 0.48,
+      "condition": "Minimum pressure to open valve",
+      "unit": "bar"
+    },
+    {
+      "parameter": "Oil Tank Pressurizing Valve Opening Pressure",
+      "value": 0.76,
+      "condition": "Maximum pressure to open valve",
+      "unit": "bar"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "ata": "G74",
+  "title": "GEnx Engine - Ignition",
+  "pages": 22,
+  "category": "Powerplant",
+  "summary": "<h3>B787 ATA 74 (GEnx) Ignition System – Training Summary</h3>\n\n<p>The GEnx ignition system on the Boeing 787 provides the high-energy electrical sparks required to ignite the fuel-air mixture in the combustion chamber. The system consists of two fully independent ignition channels per engine, controlled by the Electronic Engine Control (EEC). This redundancy ensures reliable light-off during ground starts and automatic relight in flight.</p>\n\n<h3>System Overview</h3>\n<p>Each engine has two identical ignition systems (System 1 and System 2). Each system includes an exciter, an ignition lead, and an igniter. The EEC manages ignition timing and selection based on the start sequence, flight phase, and fault conditions. Power is supplied from the aircraft 28V DC system via engine ignition relays located in the P300/P400 power distribution panels.</p>\n\n<h3>Component Names & Locations</h3>\n<ul>\n<li><strong>Ignition Exciters (2 per engine):</strong> Capacitor discharge type, mounted on the left side of the HPC case at the 9:00 position. System 1 exciter is upper, System 2 is lower, housed in a shared cooling shroud.</li>\n<li><strong>Ignition Leads (2 per engine):</strong> Located on the left side of the diffuser case at the 9:00 position. System 1 lead connects upper exciter to upper igniter; System 2 lead connects lower exciter to lower igniter.</li>\n<li><strong>Igniters (2 per engine):</strong> Located on the left side of the diffuser case. System 1 at 10:00 (upper), System 2 at 8:00 (lower).</li>\n<li><strong>Ignition Cooling Manifold:</strong> Supplies fan air from the LP bypass duct to cool the exciters, leads, and igniters.</li>\n<li><strong>Electronic Engine Control (EEC):</strong> Controls ignition operation using internal relays to switch 28V DC power on/off to the exciters.</li>\n<li><strong>Engine Ignition Relays (K7411811, K7411812):</strong> Located in power distribution panels P300/P400, provide 28V DC power to the EEC for ignition.</li>\n</ul>\n\n<h3>Operation</h3>\n<p><strong>Autostart (Ground):</strong> The EEC attempts up to 3 starts. First attempt uses only one ignition system. Second and third attempts use both systems. At 33% N2, an 18-second timer starts. After 18 seconds, ignition turns on. Ignition is removed at 50% N2.</p>\n<p><strong>Auto-Relight (Automatic):</strong> With the start selector in NORM, both ignition systems are used when a flameout is detected or when the engine is below idle with the fuel control in RUN.</p>\n<p><strong>Quick Windmill Relight (Flight):</strong> When the fuel control switch is moved from CUTOFF to RUN, the EEC uses both ignition systems and turns on fuel immediately.</p>\n<p><strong>Ignition System Alternation:</strong> The EEC alternates which system is used first every 2nd start attempt (System 1 for 2 attempts, then System 2 for 2 attempts).</p>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Power Input:</strong> 28V DC to exciters from EEC internal relays. Power source is 115V AC to EEC for 28V DC ignition power.</li>\n<li><strong>Exciter Operation:</strong> Converts 28V DC to AC, rectifies back to DC, stores energy in a capacitor, then discharges high-voltage pulses to the igniter.</li>\n<li><strong>Cooling:</strong> Uncontrolled fan air from LP bypass duct via cooling manifold.</li>\n<li><strong>Residual Charge Bleed:</strong> When operation stops, a resistor bleeds off residual capacitor charge.</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Maximum 3 autostart attempts on ground.</strong></li>\n<li><strong>EEC alternates ignition systems every 2nd start attempt.</strong></li>\n<li><strong>High energy hazard:</strong> Ignition components store high voltage even after power is removed.</li>\n<li><strong>Wait time (Memory Item):</strong> Wait at least 5 minutes after power is completely removed before touching any ignition component.</li>\n<li><strong>Discharge procedure:</strong> Disconnect and ground an ignition lead to a metal surface on the engine to discharge the exciter capacitor.</li>\n</ul>\n\n<h3>Failure Indications</h3>\n<ul>\n<li><strong>EICAS Messages:</strong> \"ENG IGNITER L1\" or \"ENG IGNITER L2\" (STATUS level).</li>\n<li><strong>Fault Logic:</strong> EEC detects no power to igniter or engine failed to light off.</li>\n<li><strong>System Response:</strong> Upon sensed igniter failure, EEC uses both igniter systems for subsequent starts.</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>EEC:</strong> Primary controller for ignition timing, system selection, and fault detection.</li>\n<li><strong>Engine Start System:</strong> Ignition is synchronized with fuel flow and starter operation during ground starts.</li>\n<li><strong>Power Distribution:</strong> 28V DC power from aircraft electrical system via engine ignition relays.</li>\n<li><strong>Cooling System:</strong> Fan air from LP bypass duct cools all ignition components.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Component Names & Locations",
+      "content": "Two ignition exciters (capacitor discharge type) are located on the left side of the engine. Two ignition leads and two igniters are on the left side of the diffuser case at the 9:00 and 10:00 positions. The ignition cooling manifold is also on the left side. The Electronic Engine Control (EEC) controls ignition operation. Engine Ignition Relays (K7411811, K7411812) are in power distribution panels P300/P400."
+    },
+    {
+      "title": "Functions",
+      "content": "Supplies electrical sparks in the combustion chamber for fuel/air mixture ignition. Two independent ignition systems per engine (System 1 and System 2). Exciters convert 28V DC input to high voltage output. The EEC controls ignition using internal relays to switch power on/off."
+    },
+    {
+      "title": "Operational Modes - Autostart (Ground)",
+      "content": "The EEC attempts 3 starts. The first attempt uses one ignition system only. The second and third attempts use both ignition systems. At 33% N2, an 18-second timer starts. After 18 seconds, ignition turns on. Ignition is removed at 50% N2."
+    },
+    {
+      "title": "Operational Modes - Auto-Relight (Automatic)",
+      "content": "With the start selector in NORM position, both systems are used when a flameout is detected or when the engine is below idle with the fuel control in RUN."
+    },
+    {
+      "title": "Operational Modes - Quick Windmill Relight (Flight)",
+      "content": "When the fuel control switch is moved from CUTOFF to RUN, the EEC uses both ignition systems and turns on fuel."
+    },
+    {
+      "title": "Specifications",
+      "content": "Power input is 28V DC to the exciters (from EEC internal relays). Power source is 115V AC to the EEC for 28V DC ignition power. Cooling is provided by fan air from the LP bypass duct."
+    },
+    {
+      "title": "Limitations",
+      "content": "The EEC alternates ignition systems every 2nd start attempt (System 1 for 2 attempts, then System 2 for 2 attempts). A maximum of 3 autostart attempts is allowed on the ground."
+    },
+    {
+      "title": "Memory Items",
+      "content": "NONE. There are no memory items associated with ATA 74 Ignition system."
+    },
+    {
+      "title": "Failure Indications",
+      "content": "The EEC can sense igniter failures. Upon a sensed failure, the EEC uses both igniter systems. EICAS messages include 'ENG IGNITER L1' and 'ENG IGNITER L2' (STATUS level). Fault logic includes no power to the igniter and engine failed to light off."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "How many ignition exciters are on a GEnx engine, and where are they located?",
+      "back": "Two. They are located on the left side of the High Pressure Compressor (HPC) case at the 9:00 position.",
+      "hint": "Think about the left side of the engine, near the compressor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the position of the System 1 and System 2 igniters on the GEnx engine?",
+      "back": "System 1 igniter is at the 10:00 (upper) position. System 2 igniter is at the 8:00 (lower) position. Both are on the left side of the combustor case.",
+      "hint": "One is higher, one is lower on the left side of the combustor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What type of ignition power source is the GEnx ignition exciter?",
+      "back": "It is a capacitor discharge type ignition power source.",
+      "hint": "It stores energy and releases it quickly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the input voltage required for the GEnx ignition exciters?",
+      "back": "28V DC.",
+      "hint": "Standard aircraft DC voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What component controls the ignition system on the GEnx engine?",
+      "back": "The Electronic Engine Control (EEC).",
+      "hint": "The 'brain' of the engine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the critical safety wait time before touching any ignition component after power is removed?",
+      "back": "Wait at least 5 minutes.",
+      "hint": "This allows the capacitor to discharge safely.",
+      "difficulty": "critical"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the purpose of the resistor in the ignition exciter?",
+      "back": "When operation stops, the resistor bleeds off the residual charge from the capacitor.",
+      "hint": "It's a safety feature for after shutdown.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "How does the EEC control ignition during an automatic relight in flight with the start selector in NORM?",
+      "back": "The EEC uses both ignition systems when a flameout is detected or when the engine is below idle with the fuel control in RUN.",
+      "hint": "Both systems are used for redundancy in flight.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "During a ground autostart, at what N2 % does the EEC turn the ignition ON?",
+      "back": "18 seconds after the engine reaches 33% N2.",
+      "hint": "It's a timed event after a specific N2 threshold.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "During a ground autostart, at what N2 % does the EEC turn the ignition OFF?",
+      "back": "At 50% N2.",
+      "hint": "The engine is self-sustaining at this point.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the maximum number of autostart attempts the EEC will perform on the ground?",
+      "back": "3 attempts.",
+      "hint": "To protect the starter and battery.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "How does the EEC alternate ignition systems for start attempts?",
+      "back": "The EEC alternates every 2nd start attempt. System 1 is used for 2 attempts, then System 2 is used for the next 2 attempts.",
+      "hint": "It's not a simple A-B-A-B pattern.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What EICAS messages are associated with an ignition system failure?",
+      "back": "ENG IGNITER L1 or ENG IGNITER L2. These are STATUS level messages.",
+      "hint": "They indicate a specific igniter has failed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What does the EEC do if it senses an igniter failure?",
+      "back": "The EEC will use both igniter systems for subsequent starts.",
+      "hint": "It compensates for the failed component.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is used to cool the ignition exciters, leads, and igniters?",
+      "back": "Uncontrolled fan air from the Low Pressure (LP) bypass duct, supplied via a cooling air manifold.",
+      "hint": "It's 'free' cooling air from the fan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the proper maintenance procedure to discharge high energy from an ignition exciter?",
+      "back": "Disconnect and ground an ignition lead to a metal surface on the engine.",
+      "hint": "This provides a safe path for the stored energy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the ignition lead?",
+      "back": "It sends electrical pulses from the exciters to the igniters.",
+      "hint": "It's the 'wire' connecting the power source to the spark plug.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc18",
+      "front": "What are the four steps of exciter operation when 28V DC is applied?",
+      "back": "1. Changes DC to AC. 2. Rectifies AC back to DC. 3. Stores energy in a capacitor. 4. Discharges power to the igniters.",
+      "hint": "Think of it as a conversion and storage process.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "Are there any memory items associated with the ATA 74 Ignition system?",
+      "back": "Yes. The critical safety wait time of 5 minutes before touching any ignition component is a memory item.",
+      "hint": "This is a safety of flight procedure.",
+      "difficulty": "critical"
+    },
+    {
+      "id": "fc20",
+      "front": "During a Quick Windmill Relight in flight, what does the EEC do when the fuel control switch is moved from CUTOFF to RUN?",
+      "back": "The EEC uses both ignition systems and turns on the fuel.",
+      "hint": "It's a full, immediate ignition attempt.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G74 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Ignition system power input voltage",
+      "value": 28,
+      "condition": "DC power supplied to exciters from EEC internal relays",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "Autostart N2 threshold for ignition-on timer start",
+      "value": 33,
+      "condition": "During ground autostart sequence",
+      "unit": "% N2"
+    },
+    {
+      "parameter": "Autostart ignition-on timer duration",
+      "value": 18,
+      "condition": "After reaching 33% N2 during ground autostart",
+      "unit": "seconds"
+    },
+    {
+      "parameter": "Autostart N2 threshold for ignition removal",
+      "value": 50,
+      "condition": "During ground autostart sequence",
+      "unit": "% N2"
+    },
+    {
+      "parameter": "Maximum ground autostart attempts",
+      "value": 3,
+      "condition": "Per engine, per flight cycle",
+      "unit": "attempts"
+    },
+    {
+      "parameter": "Ignition system alternation cycle",
+      "value": 2,
+      "condition": "EEC alternates between System 1 and System 2 every 2 start attempts",
+      "unit": "attempts"
+    },
+    {
+      "parameter": "Safety wait time before touching ignition components",
+      "value": 5,
+      "condition": "After power is completely removed from the system",
+      "unit": "minutes"
+    },
+    {
+      "parameter": "Number of ignition systems per engine",
+      "value": 2,
+      "condition": "Independent systems (System 1 and System 2)",
+      "unit": "systems"
+    },
+    {
+      "parameter": "Number of igniters per engine",
+      "value": 2,
+      "condition": "Located on left side of combustor case",
+      "unit": "igniters"
+    },
+    {
+      "parameter": "Number of ignition exciters per engine",
+      "value": 2,
+      "condition": "Located on left side of HPC case",
+      "unit": "exciters"
+    }
+  ]
+}

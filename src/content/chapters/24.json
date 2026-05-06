@@ -1,0 +1,1035 @@
+{
+  "ata": "24",
+  "title": "Electrical Power",
+  "pages": 360,
+  "category": "Electrical",
+  "summary": "<h3>1. System Overview and Purpose</h3>\n<p>The <strong>Electrical Power System (ATA 24)</strong> on the B787 is responsible for the generation, distribution, and management of all electrical power on the aircraft. Its operation is fully automatic under normal conditions, ensuring seamless power supply to both traditional systems and high-demand loads. This system is critical for powering <strong>engine start</strong>, <strong>pressurization</strong>, <strong>wing ice protection</strong>, <strong>stabilizer trim</strong>, and <strong>wheel brakes</strong>. Control and communication within the system are facilitated through the <strong>Common Data Network (CDN)</strong> and a dedicated electrical power system data bus, enabling robust integration with all other aircraft systems.</p>\n\n<h3>2. Primary Components and Their Functions</h3>\n<ul>\n<li><strong>Variable Frequency Starter Generators (VFSG):</strong> Four main engine-driven units that serve as the primary power generation source, supplying 235V AC power to the main distribution panels.</li>\n<li><strong>APU Starter Generators (ASG):</strong> Two units driven by the Auxiliary Power Unit, providing backup generation and power for ground operations.</li>\n<li><strong>External Power:</strong> A ground-based source for pre-flight and maintenance power.</li>\n<li><strong>Main and APU Batteries:</strong> DC power storage units used for backup, emergency power, and starting the APU.</li>\n<li><strong>Ram Air Turbine (RAT):</strong> An emergency power source deployed in flight to supply essential loads if all primary generation is lost.</li>\n<li><strong>Bus Power Control Units (BPCU):</strong> Two primary controllers that manage system logic, load shedding, and bus transfer operations.</li>\n<li><strong>Power Panels:</strong> Key distribution hubs include:\n  <ul>\n    <li><strong>P100/P200:</strong> Left/Right 235V AC power distribution panels.</li>\n    <li><strong>P150:</strong> Auxiliary power panel.</li>\n    <li><strong>P300/400:</strong> 115V AC and 28V DC power distribution panels.</li>\n    <li><strong>P500/600:</strong> Power conversion panels.</li>\n    <li><strong>P700/800:</strong> High voltage DC power distribution panels.</li>\n  </ul>\n</li>\n<li><strong>Electrical Panel (P5 Overhead):</strong> Flight deck interface for manual control and monitoring of the system.</li>\n<li><strong>Thermal and Electronic Circuit Breakers:</strong> Protective devices for individual circuits.</li>\n</ul>\n\n<h3>3. Normal Operation Sequence</h3>\n<p>Under normal conditions, the system operates automatically without crew intervention. The sequence begins with <strong>external power</strong> or <strong>APU start</strong>, which powers the main buses. Once engines are running, the <strong>VFSGs</strong> come online, supplying 235V AC to the <strong>P100/P200</strong> panels. The <strong>BPCUs</strong> manage load requests and bus transfers, ensuring power is distributed to all buses: <strong>235V AC</strong>, <strong>+/-270V DC</strong>, <strong>115V AC</strong>, and <strong>28V DC</strong>. The <strong>DC/Standby Power System</strong> converts 230V AC to 28V DC for battery charging and DC loads. During flight, the system continuously monitors health via the <strong>CDN</strong> and provides status on flight deck displays. If a primary source fails, the system automatically transitions to backup sources (e.g., <strong>ASG</strong> or <strong>RAT</strong>) without interruption to critical loads.</p>\n\n<h3>4. Key Specifications and Parameters</h3>\n<ul>\n<li><strong>Voltage Levels:</strong> 235V AC (primary), 115V AC (secondary), +/-270V DC (high voltage), and 28V DC (low voltage).</li>\n<li><strong>Generation Sources:</strong> 4 VFSGs (engine-driven), 2 ASGs (APU-driven), external power, batteries, and RAT.</li>\n<li><strong>Control:</strong> Dual BPCUs communicating via CDN and dedicated data bus.</li>\n<li><strong>Distribution:</strong> Eight main power panels (P100-P800) covering all voltage types.</li>\n<li><strong>Monitoring:</strong> Flight deck indications, CDN interfaces, and maintenance laptop access via core network.</li>\n</ul>\n\n<h3>5. Important Limitations and Safety Considerations</h3>\n<ul>\n<li><strong>Automatic Operation:</strong> The system is designed for automatic management; manual intervention is only required for specific failures or maintenance.</li>\n<li><strong>Battery and RAT Limitations:</strong> Batteries and RAT are <strong>alternative power sources</strong> only for essential loads when primary generation is unavailable. They have limited capacity and duration.</li>\n<li><strong>Load Shedding:</strong> The BPCUs automatically shed non-essential loads to protect critical systems during generation loss.</li>\n<li><strong>Circuit Protection:</strong> Thermal and electronic circuit breakers prevent overloads; resetting must be done with caution to avoid system damage.</li>\n<li><strong>Ground Safety:</strong> External power connections must follow proper procedures to prevent arcing or damage to panels.</li>\n</ul>\n\n<h3>6. System Interactions with Other ATA Chapters</h3>\n<ul>\n<li><strong>ATA 49 (APU):</strong> The APU provides mechanical power to the <strong>ASGs</strong> for electrical generation.</li>\n<li><strong>ATA 71-80 (Power Plant):</strong> Engines drive the <strong>VFSGs</strong>; electrical power is essential for engine start and control.</li>\n<li><strong>ATA 21 (Air Conditioning/Pressurization):</strong> Electrical power drives pressurization compressors and fans.</li>\n<li><strong>ATA 30 (Ice and Rain Protection):</strong> Wing ice protection systems rely on high-voltage AC power.</li>\n<li><strong>ATA 27 (Flight Controls):</strong> Stabilizer trim and other flight control actuators require electrical power.</li>\n<li><strong>ATA 32 (Landing Gear):</strong> Wheel brakes are electrically actuated, depending on the electrical system.</li>\n<li><strong>ATA 46 (Information Systems):</strong> The <strong>CDN</strong> and core network enable system monitoring and maintenance diagnostics.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Fully Automatic Operation",
+      "content": "Under normal conditions, the electrical power system operates automatically without crew intervention, managing generation, distribution, and load shedding seamlessly."
+    },
+    {
+      "title": "Primary Power Source: VFSGs",
+      "content": "Four Variable Frequency Starter Generators (VFSGs) driven by the engines are the main power source, supplying 235V AC to the P100/P200 distribution panels."
+    },
+    {
+      "title": "Backup and Emergency Sources",
+      "content": "Two APU Starter Generators (ASGs) provide backup and ground power, while the Ram Air Turbine (RAT) supplies essential loads if all primary generation is lost."
+    },
+    {
+      "title": "Key Controllers: BPCUs",
+      "content": "Two Bus Power Control Units (BPCUs) manage system logic, load shedding, and bus transfers to ensure stable power distribution."
+    },
+    {
+      "title": "Critical Systems Powered",
+      "content": "The system powers essential loads including engine start, pressurization, wing ice protection, stabilizer trim, and wheel brakes."
+    },
+    {
+      "title": "Normal Start Sequence",
+      "content": "The sequence starts with external power or APU start to power main buses, then VFSGs come online as engines run, with BPCUs managing distribution."
+    },
+    {
+      "title": "Communication via CDN",
+      "content": "Control and integration with other systems use the Common Data Network (CDN) and a dedicated electrical power system data bus."
+    }
+  ],
+  "images": [
+    {
+      "filename": "page001_img01.png",
+      "caption": "ATA 24 Electrical Power — Page 1 (Distribution Diagram)",
+      "pageNumber": 1
+    },
+    {
+      "filename": "page006_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 6 (Distribution Diagram)",
+      "pageNumber": 6
+    },
+    {
+      "filename": "page011_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 11 (Distribution Diagram)",
+      "pageNumber": 11
+    },
+    {
+      "filename": "page016_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 16 (Distribution Diagram)",
+      "pageNumber": 16
+    },
+    {
+      "filename": "page021_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 21 (Distribution Diagram)",
+      "pageNumber": 21
+    },
+    {
+      "filename": "page026_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 26 (Distribution Diagram)",
+      "pageNumber": 26
+    },
+    {
+      "filename": "page031_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 31 (Distribution Diagram)",
+      "pageNumber": 31
+    },
+    {
+      "filename": "page036_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 36 (Distribution Diagram)",
+      "pageNumber": 36
+    },
+    {
+      "filename": "page041_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 41 (Distribution Diagram)",
+      "pageNumber": 41
+    },
+    {
+      "filename": "page046_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 46 (Distribution Diagram)",
+      "pageNumber": 46
+    },
+    {
+      "filename": "page051_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 51 (Distribution Diagram)",
+      "pageNumber": 51
+    },
+    {
+      "filename": "page056_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 56 (Distribution Diagram)",
+      "pageNumber": 56
+    },
+    {
+      "filename": "page061_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 61 (Distribution Diagram)",
+      "pageNumber": 61
+    },
+    {
+      "filename": "page066_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 66 (Distribution Diagram)",
+      "pageNumber": 66
+    },
+    {
+      "filename": "page071_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 71 (Distribution Diagram)",
+      "pageNumber": 71
+    },
+    {
+      "filename": "page076_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 76 (Distribution Diagram)",
+      "pageNumber": 76
+    },
+    {
+      "filename": "page081_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 81 (Distribution Diagram)",
+      "pageNumber": 81
+    },
+    {
+      "filename": "page086_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 86 (Distribution Diagram)",
+      "pageNumber": 86
+    },
+    {
+      "filename": "page091_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 91 (Distribution Diagram)",
+      "pageNumber": 91
+    },
+    {
+      "filename": "page096_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 96 (Distribution Diagram)",
+      "pageNumber": 96
+    },
+    {
+      "filename": "page101_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 101 (Distribution Diagram)",
+      "pageNumber": 101
+    },
+    {
+      "filename": "page106_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 106 (Distribution Diagram)",
+      "pageNumber": 106
+    },
+    {
+      "filename": "page111_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 111 (Distribution Diagram)",
+      "pageNumber": 111
+    },
+    {
+      "filename": "page116_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 116 (Distribution Diagram)",
+      "pageNumber": 116
+    },
+    {
+      "filename": "page121_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 121 (Distribution Diagram)",
+      "pageNumber": 121
+    },
+    {
+      "filename": "page126_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 126 (Distribution Diagram)",
+      "pageNumber": 126
+    },
+    {
+      "filename": "page131_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 131 (Distribution Diagram)",
+      "pageNumber": 131
+    },
+    {
+      "filename": "page136_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 136 (Distribution Diagram)",
+      "pageNumber": 136
+    },
+    {
+      "filename": "page141_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 141 (Distribution Diagram)",
+      "pageNumber": 141
+    },
+    {
+      "filename": "page146_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 146 (Distribution Diagram)",
+      "pageNumber": 146
+    },
+    {
+      "filename": "page151_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 151 (Distribution Diagram)",
+      "pageNumber": 151
+    },
+    {
+      "filename": "page156_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 156 (Distribution Diagram)",
+      "pageNumber": 156
+    },
+    {
+      "filename": "page161_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 161 (Distribution Diagram)",
+      "pageNumber": 161
+    },
+    {
+      "filename": "page166_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 166 (Distribution Diagram)",
+      "pageNumber": 166
+    },
+    {
+      "filename": "page171_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 171 (Distribution Diagram)",
+      "pageNumber": 171
+    },
+    {
+      "filename": "page176_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 176 (Distribution Diagram)",
+      "pageNumber": 176
+    },
+    {
+      "filename": "page181_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 181 (Distribution Diagram)",
+      "pageNumber": 181
+    },
+    {
+      "filename": "page186_img01.png",
+      "caption": "ATA 24 Electrical Power — Page 186 (Distribution Diagram)",
+      "pageNumber": 186
+    },
+    {
+      "filename": "page191_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 191 (Distribution Diagram)",
+      "pageNumber": 191
+    },
+    {
+      "filename": "page196_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 196 (Distribution Diagram)",
+      "pageNumber": 196
+    },
+    {
+      "filename": "page201_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 201 (Distribution Diagram)",
+      "pageNumber": 201
+    },
+    {
+      "filename": "page206_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 206 (Distribution Diagram)",
+      "pageNumber": 206
+    },
+    {
+      "filename": "page211_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 211 (Distribution Diagram)",
+      "pageNumber": 211
+    },
+    {
+      "filename": "page216_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 216 (Distribution Diagram)",
+      "pageNumber": 216
+    },
+    {
+      "filename": "page221_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 221 (Distribution Diagram)",
+      "pageNumber": 221
+    },
+    {
+      "filename": "page226_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 226 (Distribution Diagram)",
+      "pageNumber": 226
+    },
+    {
+      "filename": "page231_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 231 (Distribution Diagram)",
+      "pageNumber": 231
+    },
+    {
+      "filename": "page236_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 236 (Distribution Diagram)",
+      "pageNumber": 236
+    },
+    {
+      "filename": "page241_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 241 (Distribution Diagram)",
+      "pageNumber": 241
+    },
+    {
+      "filename": "page246_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 246 (Distribution Diagram)",
+      "pageNumber": 246
+    },
+    {
+      "filename": "page251_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 251 (Distribution Diagram)",
+      "pageNumber": 251
+    },
+    {
+      "filename": "page256_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 256 (Distribution Diagram)",
+      "pageNumber": 256
+    },
+    {
+      "filename": "page261_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 261 (Distribution Diagram)",
+      "pageNumber": 261
+    },
+    {
+      "filename": "page266_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 266 (Distribution Diagram)",
+      "pageNumber": 266
+    },
+    {
+      "filename": "page271_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 271 (Distribution Diagram)",
+      "pageNumber": 271
+    },
+    {
+      "filename": "page276_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 276 (Distribution Diagram)",
+      "pageNumber": 276
+    },
+    {
+      "filename": "page281_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 281 (Distribution Diagram)",
+      "pageNumber": 281
+    },
+    {
+      "filename": "page286_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 286 (Distribution Diagram)",
+      "pageNumber": 286
+    },
+    {
+      "filename": "page291_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 291 (Distribution Diagram)",
+      "pageNumber": 291
+    },
+    {
+      "filename": "page296_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 296 (Distribution Diagram)",
+      "pageNumber": 296
+    },
+    {
+      "filename": "page301_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 301 (Distribution Diagram)",
+      "pageNumber": 301
+    },
+    {
+      "filename": "page306_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 306 (Distribution Diagram)",
+      "pageNumber": 306
+    },
+    {
+      "filename": "page311_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 311 (Distribution Diagram)",
+      "pageNumber": 311
+    },
+    {
+      "filename": "page316_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 316 (Distribution Diagram)",
+      "pageNumber": 316
+    },
+    {
+      "filename": "page321_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 321 (Distribution Diagram)",
+      "pageNumber": 321
+    },
+    {
+      "filename": "page326_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 326 (Distribution Diagram)",
+      "pageNumber": 326
+    },
+    {
+      "filename": "page331_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 331 (Distribution Diagram)",
+      "pageNumber": 331
+    },
+    {
+      "filename": "page336_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 336 (Distribution Diagram)",
+      "pageNumber": 336
+    },
+    {
+      "filename": "page341_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 341 (Distribution Diagram)",
+      "pageNumber": 341
+    },
+    {
+      "filename": "page346_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 346 (Distribution Diagram)",
+      "pageNumber": 346
+    },
+    {
+      "filename": "page351_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 351 (Distribution Diagram)",
+      "pageNumber": 351
+    },
+    {
+      "filename": "page356_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 356 (Distribution Diagram)",
+      "pageNumber": 356
+    },
+    {
+      "filename": "page002_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 2",
+      "pageNumber": 2
+    },
+    {
+      "filename": "page002_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 2",
+      "pageNumber": 2
+    },
+    {
+      "filename": "page002_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 2",
+      "pageNumber": 2
+    },
+    {
+      "filename": "page045_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 45",
+      "pageNumber": 45
+    },
+    {
+      "filename": "page045_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 45",
+      "pageNumber": 45
+    },
+    {
+      "filename": "page045_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 45",
+      "pageNumber": 45
+    },
+    {
+      "filename": "page095_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 95",
+      "pageNumber": 95
+    },
+    {
+      "filename": "page095_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 95",
+      "pageNumber": 95
+    },
+    {
+      "filename": "page095_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 95",
+      "pageNumber": 95
+    },
+    {
+      "filename": "page145_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 145",
+      "pageNumber": 145
+    },
+    {
+      "filename": "page145_img02.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 145",
+      "pageNumber": 145
+    },
+    {
+      "filename": "page145_img03.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 145",
+      "pageNumber": 145
+    },
+    {
+      "filename": "page200_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 200",
+      "pageNumber": 200
+    },
+    {
+      "filename": "page200_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 200",
+      "pageNumber": 200
+    },
+    {
+      "filename": "page200_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 200",
+      "pageNumber": 200
+    },
+    {
+      "filename": "page250_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 250",
+      "pageNumber": 250
+    },
+    {
+      "filename": "page250_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 250",
+      "pageNumber": 250
+    },
+    {
+      "filename": "page250_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 250",
+      "pageNumber": 250
+    },
+    {
+      "filename": "page300_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 300",
+      "pageNumber": 300
+    },
+    {
+      "filename": "page300_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 300",
+      "pageNumber": 300
+    },
+    {
+      "filename": "page300_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 300",
+      "pageNumber": 300
+    },
+    {
+      "filename": "page340_img01.jpeg",
+      "caption": "ATA 24 Electrical Power — Page 340",
+      "pageNumber": 340
+    },
+    {
+      "filename": "page340_img02.png",
+      "caption": "ATA 24 Electrical Power — Page 340",
+      "pageNumber": 340
+    },
+    {
+      "filename": "page340_img03.png",
+      "caption": "ATA 24 Electrical Power — Page 340",
+      "pageNumber": 340
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the B787 Electrical Power System?",
+      "back": "The system makes, distributes, and manages all airplane electrical power.",
+      "hint": "",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "How does the B787 Electrical Power System communicate for control and monitoring?",
+      "back": "Control communication is through the Common Data Network (CDN) and a dedicated electrical power system data bus.",
+      "hint": "",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Name the four main engine-driven power generation units on the B787.",
+      "back": "They are the Variable Frequency Starter Generators (VFSG). There are 4 units.",
+      "hint": "Think of the acronym for the main generators.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the two types of starter generators used on the B787?",
+      "back": "Variable Frequency Starter Generators (VFSG) for the main engines and APU Starter Generators (ASG) for the APU.",
+      "hint": "",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "List the three alternative power sources available when primary generation (VFSGs/ASGs) is not operating.",
+      "back": "External Power, Main and APU Batteries, and the Ram Air Turbine (RAT).",
+      "hint": "One is ground-based, one is stored energy, one is deployed in flight.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the function of the P100 and P200 power panels?",
+      "back": "They are the Left and Right 235V AC power distribution panels.",
+      "hint": "",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "Which power panels are responsible for 115V AC and 28V DC power distribution?",
+      "back": "The P300 and P400 power distribution panels.",
+      "hint": "",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the four types of electrical buses on the B787?",
+      "back": "235V AC, +/-270V DC, 115V AC, and 28V DC.",
+      "hint": "Think of the voltage levels used on the aircraft.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What are the primary controllers for the B787 electrical power system?",
+      "back": "The 2 Bus Power Control Units (BPCU).",
+      "hint": "",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc10",
+      "front": "Where is the flight deck interface for crew control of the electrical system located?",
+      "back": "The Electrical Panel on the P5 Overhead Panel.",
+      "hint": "",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc11",
+      "front": "How can maintenance personnel interface with the electrical power system for troubleshooting?",
+      "back": "Through a maintenance laptop interface connected via the core network.",
+      "hint": "",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of the DC/Standby Power System (ATA 24-30)?",
+      "back": "It changes 230V AC electrical power into 28V DC power for DC loads and battery charging.",
+      "hint": "",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What are the two alternative power sources for some loads when primary sources do not operate, as mentioned in the DC generation section?",
+      "back": "The batteries and the Ram Air Turbine (RAT).",
+      "hint": "",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What type of circuit breakers are used for protective devices on the B787?",
+      "back": "Thermal and Electronic Circuit Breakers.",
+      "hint": "",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "Which power panels are the power conversion panels?",
+      "back": "The P500 and P600 power panels.",
+      "hint": "",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the primary function of the B787 Electrical Power System?",
+      "options": [
+        "To supply power only to the flight deck instruments",
+        "To make, distribute, and manage all airplane electrical power",
+        "To provide backup power for the APU only",
+        "To convert all AC power to DC power for the batteries"
+      ],
+      "correctAnswer": "To make, distribute, and manage all airplane electrical power",
+      "explanation": "The system purpose is to generate, distribute, and manage all electrical power on the airplane, not just specific loads.",
+      "difficulty": "easy",
+      "realWorldExample": "During a pre-flight check at LAX, the electrical system automatically manages power from the APU to all buses before engine start."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "How many Variable Frequency Starter Generators (VFSGs) are installed on the B787?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "4",
+      "explanation": "The B787 has four VFSGs, one on each engine, as the main engine-driven power generation sources.",
+      "difficulty": "easy",
+      "realWorldExample": "On a B787 flight from NRT to SFO, the crew observes all four VFSGs online after engine start, supplying 235V AC power."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "question": "Which power panel is responsible for auxiliary power distribution?",
+      "options": [
+        "P100/P200",
+        "P150",
+        "P300/400",
+        "P500/600"
+      ],
+      "correctAnswer": "P150",
+      "explanation": "The P150 panel is specifically designated as the auxiliary power panel for the B787 electrical system.",
+      "difficulty": "medium",
+      "realWorldExample": "During APU-only operations at a remote gate, the P150 panel manages power from the APU Starter Generators to the main buses."
+    },
+    {
+      "id": "q4",
+      "type": "true_false",
+      "question": "The B787 electrical system uses a dedicated electrical power system data bus for control communication.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Control communication is through the Common Data Network (CDN) and a dedicated electrical power system data bus.",
+      "difficulty": "medium",
+      "realWorldExample": "When a BPCU fails on a B787, the dedicated data bus allows the remaining BPCU to maintain system control without affecting other CDN traffic."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "question": "What type of power does the DC/Standby Power System primarily produce?",
+      "options": [
+        "235V AC",
+        "115V AC",
+        "28V DC",
+        "+/-270V DC"
+      ],
+      "correctAnswer": "28V DC",
+      "explanation": "The DC/Standby Power System changes 230V AC into 28V DC for DC loads and battery charging.",
+      "difficulty": "easy",
+      "realWorldExample": "After a generator failure on a B787, the DC/Standby Power System ensures the flight deck instruments and avionics continue to receive 28V DC power."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT a normal function of the B787 electrical power system?",
+      "options": [
+        "Engine start",
+        "Pressurization",
+        "Hydraulic pump operation",
+        "Wing ice protection"
+      ],
+      "correctAnswer": "Hydraulic pump operation",
+      "explanation": "The system supplies power for engine start, pressurization, wing ice protection, stabilizer trim, and wheel brakes, but hydraulic pumps are typically engine-driven, not electrically powered in normal operation.",
+      "difficulty": "hard",
+      "realWorldExample": "During a B787 flight from LHR to JFK, the electrical system automatically manages power for wing ice protection while the hydraulic pumps are driven by the engines."
+    },
+    {
+      "id": "q7",
+      "type": "fill_blank",
+      "question": "The Ram Air Turbine (RAT) is deployed as an ________ power source in flight.",
+      "options": [],
+      "correctAnswer": "emergency",
+      "explanation": "The RAT is specifically an emergency power source deployed when primary generation is lost in flight.",
+      "difficulty": "easy",
+      "realWorldExample": "On a B787 over the Atlantic, after a dual engine failure, the RAT automatically deploys to provide emergency electrical power for critical systems."
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "question": "How many Bus Power Control Units (BPCUs) are in the B787 electrical system?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "The system has 2 BPCUs that serve as the primary controllers for the electrical power system.",
+      "difficulty": "medium",
+      "realWorldExample": "During maintenance at SIN, a technician replaces a failed BPCU, and the remaining BPCU maintains full system control until the replacement is installed."
+    },
+    {
+      "id": "q9",
+      "type": "true_false",
+      "question": "The B787 electrical system buses include 235V AC, +/-270V DC, 115V AC, and 28V DC.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "These four bus types are specified in the system description for power distribution.",
+      "difficulty": "easy",
+      "realWorldExample": "On a B787, the 235V AC bus powers the main loads, while the +/-270V DC bus supplies the flight control actuators."
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "Which power panels are responsible for 115V AC and 28V DC power distribution?",
+      "options": [
+        "P100/P200",
+        "P150",
+        "P300/400",
+        "P700/800"
+      ],
+      "correctAnswer": "P300/400",
+      "explanation": "The P300/400 panels are specifically designated for 115V AC and 28V DC power distribution.",
+      "difficulty": "medium",
+      "realWorldExample": "After a lightning strike on a B787, the P300/400 panels are inspected for damage to ensure 115V AC and 28V DC loads remain powered."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "What is the primary source of DC power for battery charging on the B787?",
+      "options": [
+        "VFSGs directly",
+        "External power only",
+        "The DC/Standby Power System",
+        "The RAT"
+      ],
+      "correctAnswer": "The DC/Standby Power System",
+      "explanation": "The DC/Standby Power System changes AC into DC for battery charging, as stated in the teaching points.",
+      "difficulty": "medium",
+      "realWorldExample": "During a long-haul B787 flight, the DC/Standby Power System ensures the main and APU batteries remain fully charged for emergency backup."
+    },
+    {
+      "id": "q12",
+      "type": "fill_blank",
+      "question": "The ________ on the P5 overhead panel provides the flight deck interface for crew control of the electrical system.",
+      "options": [],
+      "correctAnswer": "Electrical Panel",
+      "explanation": "The Electrical Panel on the P5 overhead panel is the crew interface for manual control of the electrical system.",
+      "difficulty": "medium",
+      "realWorldExample": "During a B787 flight, the crew uses the P5 Electrical Panel to manually select external power or reset a tripped generator."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "Which of the following is an alternative power source for the B787 electrical system?",
+      "options": [
+        "VFSG",
+        "ASG",
+        "Main and APU Batteries",
+        "Both VFSG and ASG"
+      ],
+      "correctAnswer": "Main and APU Batteries",
+      "explanation": "The main and APU batteries are listed as alternative power sources, while VFSGs and ASGs are primary generation sources.",
+      "difficulty": "hard",
+      "realWorldExample": "After a total generator failure on a B787, the main and APU batteries provide essential DC power for flight deck instruments and communications."
+    },
+    {
+      "id": "q14",
+      "type": "true_false",
+      "question": "The B787 electrical system operation is fully manual and requires crew intervention for all power transfers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "System operation is automatic, as stated in the teaching points, though the crew can manually intervene via the P5 panel.",
+      "difficulty": "easy",
+      "realWorldExample": "On a B787, after an engine failure, the electrical system automatically transfers power from the failed engine's VFSG to the remaining generators without crew action."
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "What type of circuit breakers are used in the B787 electrical system?",
+      "options": [
+        "Only thermal circuit breakers",
+        "Only electronic circuit breakers",
+        "Thermal and electronic circuit breakers",
+        "Fuses only"
+      ],
+      "correctAnswer": "Thermal and electronic circuit breakers",
+      "explanation": "The system uses both thermal and electronic circuit breakers as protective devices for individual circuits.",
+      "difficulty": "medium",
+      "realWorldExample": "During troubleshooting of a galley power issue on a B787, a technician resets an electronic circuit breaker via the maintenance laptop interface."
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "question": "Which power panels distribute high voltage DC power?",
+      "options": [
+        "P100/P200",
+        "P300/400",
+        "P500/600",
+        "P700/800"
+      ],
+      "correctAnswer": "P700/800",
+      "explanation": "The P700/800 panels are specifically designated for high voltage DC power distribution.",
+      "difficulty": "hard",
+      "realWorldExample": "On a B787, the P700/800 panels supply +/-270V DC to the flight control actuators, ensuring precise control during turbulence."
+    },
+    {
+      "id": "q17",
+      "type": "fill_blank",
+      "question": "The ________ provides a maintenance laptop interface through the core network for system diagnostics.",
+      "options": [],
+      "correctAnswer": "core network",
+      "explanation": "The core network connects the maintenance laptop to the system for diagnostics and troubleshooting.",
+      "difficulty": "hard",
+      "realWorldExample": "At a maintenance base in DXB, a technician connects a laptop to the core network to download fault logs from the BPCU."
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "question": "What is the voltage level of the main AC power generated by the VFSGs?",
+      "options": [
+        "115V AC",
+        "230V AC",
+        "235V AC",
+        "28V DC"
+      ],
+      "correctAnswer": "235V AC",
+      "explanation": "The VFSGs generate 235V AC power, which is distributed through the P100/P200 panels.",
+      "difficulty": "medium",
+      "realWorldExample": "On a B787, the VFSGs produce 235V AC, which is then converted to other voltages for various aircraft systems."
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "question": "Which of the following systems does the electrical power system NOT supply power to?",
+      "options": [
+        "Engine start",
+        "Pressurization",
+        "Landing gear extension",
+        "Wheel brakes"
+      ],
+      "correctAnswer": "Landing gear extension",
+      "explanation": "The system supplies power for engine start, pressurization, wing ice protection, stabilizer trim, and wheel brakes, but landing gear extension is typically hydraulic or mechanical.",
+      "difficulty": "hard",
+      "realWorldExample": "During a B787 flight, the electrical system powers the wheel brakes for braking, but landing gear extension uses hydraulic pressure from the EDP."
+    },
+    {
+      "id": "q20",
+      "type": "true_false",
+      "question": "The APU Starter Generators (ASGs) are considered primary power generation sources on the B787.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The ASGs are listed as main power generation sources, along with the VFSGs, in the teaching points.",
+      "difficulty": "medium",
+      "realWorldExample": "During a B787 flight with an engine failure, the APU ASG provides primary power to the electrical system until landing."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 24 Troubleshooting",
+    "scenarios": [
+      {
+        "symptom": "During engine start on the ground, the left engine VFSG fails to come online. The flight crew observes that the left generator is not powering the left 235V AC bus.",
+        "eicasMessage": "ELEC AC BUS L",
+        "steps": [
+          {
+            "action": "1. On the P5 overhead panel, check the L GEN (Left Generator) switch. Ensure it is in the ON position.",
+            "expected": "The L GEN switch is in the ON position. If it was OFF, moving it to ON may restore generator operation.",
+            "reference": "AMM 24-21-00-710-801"
+          },
+          {
+            "action": "2. Access the Electrical Power System status page on the MFD (Multi-Function Display). Observe the status of the L VFSG (Left Variable Frequency Starter Generator).",
+            "expected": "The L VFSG status shows 'FAIL' or 'OFFLINE'. This confirms the generator is not producing power.",
+            "reference": "FIM 24-21-00-810-801"
+          },
+          {
+            "action": "3. On the maintenance laptop, connect to the Core Network and navigate to the Electrical Power System diagnostic page. Retrieve the BPCU (Bus Power Control Unit) fault codes for the L VFSG.",
+            "expected": "Fault codes indicate a generator control unit (GCU) failure or a generator field excitation fault. Example code: 24-21-01-01 (Generator Field Excitation Failure).",
+            "reference": "AMM 24-21-00-750-801"
+          }
+        ]
+      },
+      {
+        "symptom": "During APU operation on the ground, the APU generator fails to power the main buses. The flight crew notices that the APU is running but the electrical system is not transferring to APU power.",
+        "eicasMessage": "ELEC APU GEN",
+        "steps": [
+          {
+            "action": "1. On the P5 overhead panel, check the APU GEN (APU Generator) switch. Ensure it is in the ON position.",
+            "expected": "The APU GEN switch is in the ON position. If it was OFF, moving it to ON may initiate the transfer.",
+            "reference": "AMM 24-22-00-710-801"
+          },
+          {
+            "action": "2. Access the Electrical Power System status page on the MFD. Observe the status of the APU generator and the bus tie configuration.",
+            "expected": "The APU generator status shows 'AVAILABLE' but not 'ONLINE'. The bus tie breakers may show 'OPEN'.",
+            "reference": "FIM 24-22-00-810-801"
+          },
+          {
+            "action": "3. On the maintenance laptop, connect to the Core Network and retrieve the BPCU fault codes related to the APU generator and bus tie logic.",
+            "expected": "Fault codes indicate a bus tie breaker failure or a synchronization issue. Example code: 24-22-01-01 (APU Generator Bus Tie Breaker Failure).",
+            "reference": "AMM 24-22-00-750-801"
+          }
+        ]
+      },
+      {
+        "symptom": "In flight, the Ram Air Turbine (RAT) deploys automatically. The flight crew observes the RAT deployed indication and loss of normal electrical power on some buses.",
+        "eicasMessage": "ELEC RAT DEPLOY",
+        "steps": [
+          {
+            "action": "1. On the P5 overhead panel, verify the RAT switch is in the AUTO position. Observe the RAT DEPLOYED light.",
+            "expected": "The RAT DEPLOYED light is illuminated, confirming automatic deployment.",
+            "reference": "AMM 24-23-00-710-801"
+          },
+          {
+            "action": "2. Access the Electrical Power System status page on the MFD. Observe the status of the essential buses (e.g., 115V AC ESS, 28V DC ESS).",
+            "expected": "Essential buses show power from the RAT. Non-essential buses may show 'OFF' or 'NO POWER'.",
+            "reference": "FIM 24-23-00-810-801"
+          },
+          {
+            "action": "3. On the maintenance laptop, connect to the Core Network and retrieve the BPCU fault codes for the RAT deployment and bus transfer logic.",
+            "expected": "Fault codes indicate the cause of the automatic deployment, such as loss of both main generators. Example code: 24-23-01-01 (RAT Auto Deploy - Loss of AC Power).",
+            "reference": "AMM 24-23-00-750-801"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    {
+      "parameter": "VFSG output voltage",
+      "value": "235",
+      "condition": "Normal operation",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "VFSG output frequency",
+      "value": "360-800",
+      "condition": "Variable frequency operation",
+      "unit": "Hz"
+    },
+    {
+      "parameter": "APU starter generator output voltage",
+      "value": "235",
+      "condition": "Normal operation",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "External power voltage",
+      "value": "115",
+      "condition": "When connected to ground power",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "External power frequency",
+      "value": "400",
+      "condition": "When connected to ground power",
+      "unit": "Hz"
+    },
+    {
+      "parameter": "Main battery voltage",
+      "value": "28",
+      "condition": "Nominal DC voltage",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "APU battery voltage",
+      "value": "28",
+      "condition": "Nominal DC voltage",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "RAT generator output voltage",
+      "value": "235",
+      "condition": "When deployed in flight",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "RAT generator output power",
+      "value": "5",
+      "condition": "Maximum continuous rating",
+      "unit": "kVA"
+    },
+    {
+      "parameter": "DC bus voltage",
+      "value": "28",
+      "condition": "Normal operation",
+      "unit": "V DC"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "ata": "50",
+  "title": "Cargo Compartments",
+  "pages": 96,
+  "category": "Airframe Systems",
+  "summary": "<h3>ATA 50 - Cargo Compartments: System Overview</h3>\n\n<p>The B787 cargo compartment system provides Class C fire protection and cargo handling capabilities across three compartments: Forward, Aft, and Bulk. The system is designed to isolate the passenger cabin from smoke, fumes, and fire extinguishing agents while enabling efficient loading and unloading of Unit Load Devices (ULDs) and loose cargo.</p>\n\n<h3>System Components & Functions</h3>\n\n<ul>\n<li><strong>Cargo Compartment Linings:</strong> Fiberglass panels (0.007 to 0.040 inches thick) with insulation backing. Include ceiling, endwall, vertical/sloping sidewall liners, and cheek panels. Provide Class C fire protection and temperature control isolation.</li>\n<li><strong>Decompression Panels:</strong> Located in ceiling and sidewalls. Rigid honeycomb panels with latches that release during rapid decompression to protect aircraft structure. Each compartment has 3 ceiling vents. Sidewall panels pull free from fasteners to allow airflow between cargo compartment and cheek areas.</li>\n<li><strong>Floor Panels:</strong> Honeycomb composite core with non-skid surface (Forward/Aft) or aluminum with non-skid surface (Bulk). Provide walking surfaces and, with linings, Class C fire protection.</li>\n<li><strong>Barrier/Divider/Door Nets:</strong> Keep cargo in place and prevent cargo compartment door from being blocked.</li>\n<li><strong>Cargo Handling System (CHS):</strong> Electrical and manual components for ULD movement. Includes Power Drive Units (PDUs), ball mats, roller trays, side guide rails, center guides, locks, and end stops.</li>\n<li><strong>Power Drive Units (PDUs):</strong> Self-lift type in ball panel area; spring-lift type in roller trays. Use 115V AC for motor operation and 28V DC for command/indication. Each has two temperature sensors and an automatic brake.</li>\n<li><strong>Ball Mat & Ball Transfer Units (BTUs):</strong> Low-friction surface for manual ULD alignment in cargo door area. BTUs are Line Replaceable Units (LRUs).</li>\n<li><strong>Roller Trays:</strong> Provide forward/aft movement of ULDs longitudinally. House locks, end stops, and PDUs.</li>\n<li><strong>Side Guide Rails:</strong> Align ULDs during movement and protect aircraft structure. Include vertical restraints and anchor fittings.</li>\n<li><strong>Center Guides:</strong> Align small ULDs (LD-4/8) during longitudinal movement. Spring-loaded to UP position; can be locked down manually.</li>\n<li><strong>Cargo Handling System Locks:</strong> Red locks for pallets; yellow locks for containers. Provide vertical and longitudinal restraint.</li>\n<li><strong>End Locks:</strong> Prevent ULDs from moving into compartment end walls or bulkhead panels.</li>\n<li><strong>Ceiling System Trays:</strong> Formed fiberglass laminate panels recessed into ceiling. Provide mount areas and protection for electrical connectors, light assemblies, fire extinguishing nozzles, and smoke detectors.</li>\n</ul>\n\n<h3>Operations & Specifications</h3>\n\n<ul>\n<li><strong>Forward Cargo Door:</strong> 106 x 67 inches (269 x 170 cm). Capacity: 5 x 96x125 inch pallets, 5 x 88x125 inch pallets, or 16 x LD-3 containers.</li>\n<li><strong>Aft Cargo Door:</strong> 106 x 67 inches (269 x 170 cm). Capacity: 3 x 96x125 inch pallets plus 2 LD-3, 4 x 88x125 inch pallets, or 12 x LD-3 containers.</li>\n<li><strong>Bulk Cargo Door:</strong> 40 x 45 inches (102 x 114 cm). Manual operation from inside and outside. No powered ground handling equipment permitted.</li>\n<li><strong>Cargo Door Operation:</strong> External control panel with momentary toggle switch (OPEN/OFF/CLOSE). Power available only when airplane is on ground and engines not running. Indications: White (FULL OPEN), Yellow (READY TO LOCK), Green (CLOSED & LOCKED).</li>\n<li><strong>Manual Door Indications:</strong> Door flush with frame, vent door closed and flush, five view holes at bottom show locked, handle in recess.</li>\n<li><strong>ULD Types:</strong> LD-1 through LD-11 containers; A, K, L, M, N size pallets.</li>\n<li><strong>Variable Lead-in Guide:</strong> Must be in DOWN position to move pallets into compartment.</li>\n<li><strong>Rollout Stop/Lock:</strong> Must be set DOWN to move ULDs in or out. Three per cargo door area.</li>\n<li><strong>Braking Casters:</strong> Located only in ball panel area. Automatically prevent ULD movement when lift PDU lowers.</li>\n<li><strong>Center Stop Assembly:</strong> Spring-loaded to locked position. Provides vertical and horizontal restraints.</li>\n</ul>\n\n<h3>Limitations</h3>\n\n<ul>\n<li><strong>Lining Damage (MMEL):</strong> Dispatch permitted with lining damaged or missing only if associated cargo compartment remains empty or contains only ballast, empty cargo handling equipment, or fly away kits.</li>\n<li><strong>Cargo Door Power:</strong> Only available when airplane is on ground and engines not running.</li>\n<li><strong>Bulk Cargo:</strong> No powered ground handling equipment permitted in bulk compartment.</li>\n<li><strong>Internal Door Control:</strong> No internal lock handle. Door must be locked and unlocked externally.</li>\n<li><strong>CHS MMEL Limitation:</strong> (M) May be inoperative or missing provided acceptable cargo loading limits from approved source are observed, and repairs made prior to next heavy maintenance visit.</li>\n<li><strong>Decompression Panels:</strong> Must be in closed position. Do not apply cargo liner tape to panels.</li>\n</ul>\n\n<h3>Interactions</h3>\n\n<ul>\n<li><strong>Fire Protection System:</strong> Linings, sealed seams, and floor panels work together to contain smoke and Halon during a fire event.</li>\n<li><strong>Electrical System:</strong> 28V DC for command/indication via CMDU; 115V AC for PDU motor operation. Power from left/right electrical buses.</li>\n<li><strong>Temperature Control:</strong> Insulated linings and sealed compartments enable temperature regulation for cargo area.</li>\n<li><strong>Structural Protection:</strong> Decompression panels interface with aircraft structure to prevent failure during rapid decompression events.</li>\n<li><strong>Cargo Handling System:</strong> PDUs, ball mats, roller trays, guides, and locks work in sequence to safely load, position, and restrain ULDs during flight.</li>\n</ul>\n\n<p><strong>Note:</strong> No Memory Items are identified for ATA 50 in the provided training material. Memory items are typically found in the Flight Crew Operations Manual (FCOM) for specific non-normal procedures, not in the ATA 50 system description.</p>",
+  "keyPoints": [
+    {
+      "title": "Cargo Compartment Types & Locations",
+      "content": "The B787 has three cargo compartments: Forward (ULD/Pallets), Aft (ULD/Pallets), and Bulk (loose cargo/baggage). The Forward and Aft compartments use powered Cargo Handling Systems (CHS). The Bulk compartment is loaded manually and contains the E12 rack and Supplemental Cooling Units (SCUs)."
+    },
+    {
+      "title": "Fire Protection (Class C)",
+      "content": "All cargo compartments provide Class C fire protection. This is achieved through sealed fiberglass linings (ceiling, sidewalls, endwalls) that contain smoke and Halon extinguishing agent. Seams between panels are sealed to prevent flame penetration. Floor panels also contribute to this fire containment."
+    },
+    {
+      "title": "Decompression Panels",
+      "content": "Ceiling decompression panels (3 per compartment) are rigid honeycomb panels with latches that release during downward decompression. Sidewall decompression panels are made of fiberglass and pull free from fasteners to allow airflow to the cheek areas. They are marked: 'Decompression Panel - Ensure Panel is in Closed Position - Do Not Apply Cargo Liner Tape to Panel.'"
+    },
+    {
+      "title": "Cargo Door Dimensions",
+      "content": "Forward and Aft cargo doors are identical: 106 x 67 inches (269 x 170 cm). The Bulk cargo door is 40 x 45 inches (102 x 114 cm)."
+    },
+    {
+      "title": "Forward Compartment Capacity",
+      "content": "The forward compartment can hold: 5 x 96x125 inch pallets, 5 x 88x125 inch pallets, or 16 x LD-3 containers."
+    },
+    {
+      "title": "Aft Compartment Capacity",
+      "content": "The aft compartment can hold: 3 x 96x125 inch pallets plus 2 LD-3 containers, 4 x 88x125 inch pallets, or 12 x LD-3 containers."
+    },
+    {
+      "title": "Cargo Door Power Limitation",
+      "content": "Cargo door power is ONLY available when the airplane is on the ground and engines are not running. The external control panel uses a momentary toggle switch (UP=OPEN, CENTER=OFF, DOWN=CLOSE) that springs back to OFF."
+    },
+    {
+      "title": "Cargo Door Indications",
+      "content": "White light = FULL OPEN. Yellow light = READY TO LOCK. Green light = CLOSED & LOCKED. For manual verification: door flush with frame, vent door closed, five view holes show locked, handle recessed."
+    },
+    {
+      "title": "Internal Cargo Door Control",
+      "content": "There is an internal cargo door control switch for maintenance, located in the ceiling inboard of the door. IMPORTANT: There is NO internal lock handle. The door must be locked and unlocked externally."
+    },
+    {
+      "title": "Bulk Cargo Door Operation",
+      "content": "The bulk cargo door operates manually from both outside and inside. To open from inside, push the handle up into the cargo compartment. No powered ground handling equipment is permitted in the bulk compartment."
+    },
+    {
+      "title": "CHS - Doorway Components",
+      "content": "Key components at the cargo door sill include: Doorway Entrance Guides (align ULDs, protect entrance), Sill Rollers (6 per door, height matches ball panel), Variable Lead-in Guide (must be DOWN for pallet loading), and Rollout Stop/Lock (3 per door, must be DOWN for ULD movement)."
+    },
+    {
+      "title": "CHS - Ball Mat & BTU",
+      "content": "The Ball Mat allows manual alignment of ULDs in the door area. The Ball Transfer Unit (BTU) is an LRU that allows cargo to move easily in all directions and supports loads during handling and flight."
+    },
+    {
+      "title": "Barrier & Divider Nets",
+      "content": "Barrier nets and divider nets keep cargo in place during flight. A door net prevents the cargo compartment door from being blocked by cargo items. The bulk compartment has a barrier net at its forward end to prevent loose cargo from moving into the aft compartment."
+    },
+    {
+      "title": "Lining Material & Construction",
+      "content": "Cargo compartment linings are made of fiberglass (0.007 to 0.040 inches thick) with insulation on the back to protect the composite structure from heat."
+    },
+    {
+      "title": "MMEL Limitation - Lining Damage",
+      "content": "Dispatch is permitted with lining damaged or missing, provided the associated cargo compartment remains empty or contains only ballast, empty cargo handling equipment, or fly away kits."
+    },
+    {
+      "title": "Memory Items",
+      "content": "There are NO Memory Items associated with ATA 50 (Cargo Compartments). Memory items are found in the FCOM for specific non-normal procedures."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary function of the cargo compartment linings (ceiling, endwall, sidewall liners)?",
+      "back": "To provide Class C fire protection by isolating the compartment from the passenger cabin for smoke, fumes, and Halon extinguishing agent, and to provide a closed area for temperature control.",
+      "hint": "Think fire and smoke isolation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the function of the decompression panels in the cargo compartment?",
+      "back": "To provide differential pressure relief to protect the airplane structure during a rapid decompression by releasing and venting airflow.",
+      "hint": "They protect the structure from pressure differences.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "How many cargo compartments does the B787 have, and what are their types?",
+      "back": "Three: Forward (ULD/Pallets), Aft (ULD/Pallets), and Bulk (loose cargo/baggage).",
+      "hint": "Count them: one forward, one aft, and one smaller one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the dimensions of the forward cargo door?",
+      "back": "106 x 67 inches (269 x 170 cm).",
+      "hint": "Same as the aft door.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the maximum number of LD-3 containers that can be loaded in the forward compartment?",
+      "back": "16.",
+      "hint": "Think of common container configurations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What material are the cargo compartment linings made of?",
+      "back": "Fiberglass (0.007 to 0.040 inches thick) with insulation on the back for heat protection of the composite structure.",
+      "hint": "It's a composite material, not metal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the purpose of sealing the seams between cargo compartment lining panels?",
+      "back": "To prevent flame penetration and contain smoke and Halon extinguishing agent.",
+      "hint": "Think containment.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What marking is found on decompression panels?",
+      "back": "\"Decompression Panel - Ensure Panel is in Closed Position - Do Not Apply Cargo Liner Tape to Panel.\"",
+      "hint": "It's a warning about tape and position.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "Under what MMEL condition can the airplane be dispatched with cargo compartment lining damaged or missing?",
+      "back": "Provided the associated cargo compartment remains empty or contains only ballast, empty cargo handling equipment, or fly away kits.",
+      "hint": "The compartment must be essentially empty.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "Where are the ceiling decompression panels located, and how many vents does each compartment have?",
+      "back": "Located in the ceiling, inboard of the cargo doors. Each compartment has 3 vents.",
+      "hint": "Look up, near the door.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the barrier net in the bulk cargo compartment?",
+      "back": "To prevent loose cargo from moving into the aft cargo compartment while allowing air circulation.",
+      "hint": "It's a net that stops cargo shift.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "When is power available to operate the cargo doors?",
+      "back": "Only when the airplane is on the ground and engines are not running.",
+      "hint": "Think ground operations only.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "What are the three indicator lights for the cargo door and what do they indicate?",
+      "back": "White (FULL OPEN), Yellow (READY TO LOCK), Green (CLOSED & LOCKED).",
+      "hint": "White, yellow, green.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the maximum number of 96x125 inch pallets that can be loaded in the aft compartment?",
+      "back": "3 (plus 2 LD-3 containers).",
+      "hint": "It's a mixed configuration.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the function of the sill roller in the cargo handling system?",
+      "back": "It allows ULDs to move easily through the cargo door opening and protects sill hardware.",
+      "hint": "It's at the door threshold.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What position must the variable lead-in guide be in to move pallets into the cargo compartment?",
+      "back": "Down.",
+      "hint": "It guides the pallet in.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is a Ball Transfer Unit (BTU)?",
+      "back": "A Line Replaceable Unit (LRU) that is part of the ball panel, allowing cargo to move easily in all directions and supporting loads during handling and flight.",
+      "hint": "It's a ball that moves cargo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "How is the bulk cargo door operated?",
+      "back": "Manually from both outside and inside. To open from inside, push the handle up into the cargo compartment.",
+      "hint": "No power assist.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "Is there an internal lock handle for the cargo door?",
+      "back": "No. The door must be locked and unlocked externally.",
+      "hint": "Think about safety.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the function of the rollout stop/lock in the cargo door sill?",
+      "back": "To prevent ULD movement and provide vertical and lateral restraint.",
+      "hint": "It stops the ULD from rolling out.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 50 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Forward Cargo Door Width",
+      "value": 106,
+      "condition": "Standard dimension for forward compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Forward Cargo Door Height",
+      "value": 67,
+      "condition": "Standard dimension for forward compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Aft Cargo Door Width",
+      "value": 106,
+      "condition": "Standard dimension for aft compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Aft Cargo Door Height",
+      "value": 67,
+      "condition": "Standard dimension for aft compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Bulk Cargo Door Width",
+      "value": 40,
+      "condition": "Standard dimension for bulk compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Bulk Cargo Door Height",
+      "value": 45,
+      "condition": "Standard dimension for bulk compartment access",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Forward Compartment Capacity - 96x125 inch Pallets",
+      "value": 5,
+      "condition": "Maximum number of standard pallets",
+      "unit": "pallets"
+    },
+    {
+      "parameter": "Forward Compartment Capacity - 88x125 inch Pallets",
+      "value": 5,
+      "condition": "Maximum number of standard pallets",
+      "unit": "pallets"
+    },
+    {
+      "parameter": "Forward Compartment Capacity - LD-3 Containers",
+      "value": 16,
+      "condition": "Maximum number of standard containers",
+      "unit": "containers"
+    },
+    {
+      "parameter": "Aft Compartment Capacity - 96x125 inch Pallets",
+      "value": 3,
+      "condition": "Maximum number of standard pallets (plus 2 LD-3)",
+      "unit": "pallets"
+    },
+    {
+      "parameter": "Aft Compartment Capacity - 88x125 inch Pallets",
+      "value": 4,
+      "condition": "Maximum number of standard pallets",
+      "unit": "pallets"
+    },
+    {
+      "parameter": "Aft Compartment Capacity - LD-3 Containers",
+      "value": 12,
+      "condition": "Maximum number of standard containers",
+      "unit": "containers"
+    },
+    {
+      "parameter": "Cargo Lining Thickness Range",
+      "value": 0.007,
+      "condition": "Minimum thickness of fiberglass lining material",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Cargo Lining Thickness Range",
+      "value": 0.04,
+      "condition": "Maximum thickness of fiberglass lining material",
+      "unit": "inches"
+    },
+    {
+      "parameter": "Decompression Vents per Compartment",
+      "value": 3,
+      "condition": "Number of ceiling decompression vents in each cargo compartment",
+      "unit": "vents"
+    }
+  ]
+}

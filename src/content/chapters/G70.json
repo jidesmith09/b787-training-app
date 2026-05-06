@@ -1,0 +1,223 @@
+{
+  "ata": "G70",
+  "title": "GEnx Engine - General",
+  "pages": 30,
+  "category": "Powerplant",
+  "summary": "# B787 ATA G70 (GEnx Engine - General) Training Summary\n\n<h3>System Overview</h3>\n<p>ATA 70 covers the Standard Practices for the GEnx-1B engine on the Boeing 787. This section establishes the fundamental procedures for fastener installation, torque application, and safety wiring that apply to all engine maintenance. These standard practices ensure structural integrity, vibration resistance, and proper load distribution across all engine components.</p>\n\n<h3>Component Names & Functions</h3>\n<ul>\n<li><strong>Cotter Pin:</strong> Mechanical fastener securing castellated nuts to bolts/studs, preventing rotation and loosening</li>\n<li><strong>Castellated Nut:</strong> Nut with slots cut into one end, designed to accept cotter pin for positive locking</li>\n<li><strong>Lockwire (Safety Wire):</strong> Stainless steel wire installed under tension to prevent fasteners from loosening due to vibration</li>\n<li><strong>Lockwire Washer:</strong> Washer used with lockwire to ensure correct positioning and tension</li>\n<li><strong>Nut Plate:</strong> Threaded plate riveted to structure that receives a bolt; ensure correct part number for replacement</li>\n<li><strong>Self-Locking Nut:</strong> Nut with locking feature (nylon insert or deformed threads) resisting vibration loosening</li>\n<li><strong>V-Band Clamp:</strong> Circumferential clamp used for duct and case connections requiring specific tightening sequence</li>\n<li><strong>Preformed Packing:</strong> Sealing element installed in grooves for fluid fittings</li>\n</ul>\n\n<h3>Operations & Procedures</h3>\n<p><strong>Cotter Pin Installation:</strong></p>\n<ul>\n<li>Install and tighten castellated nut to minimum torque value</li>\n<li>Continue tightening slowly until slot aligns with bolt hole</li>\n<li><strong>Do not loosen more than a half turn</strong> to achieve alignment; replace nut if alignment fails</li>\n<li>Insert <strong>new</strong> cotter pin through hole</li>\n<li>Bend top prong up and back over bolt/stud; bend lower prong down against nut side</li>\n<li>Head must remain in nut slot</li>\n</ul>\n\n<p><strong>Lockwire Installation (Double-Twist Procedure):</strong></p>\n<ul>\n<li>Start at part, pass wire through hole, twist two ends together</li>\n<li>Continue twisting until twisted section reaches next part's hole</li>\n<li>Pass one wire through next hole and twist again</li>\n<li>Repeat for up to <strong>three (3)</strong> parts per strand</li>\n<li>On final part, twist wire <strong>3 to 6 times</strong> creating pigtail of <strong>0.375 ±0.125 in. (9.525 ±3.175 mm)</strong></li>\n<li>Cut excess wire and bend pigtail out of way into part</li>\n</ul>\n\n<p><strong>Lockwire Removal:</strong> Always cut lockwire to remove; <strong>do not break it</strong> to prevent damage to lockwire holes</p>\n\n<p><strong>V-Band Clamp Installation:</strong></p>\n<ul>\n<li>Tighten nut to <strong>50%</strong> of specified torque</li>\n<li>Verify clamp position and seal installation</li>\n<li>Lightly hit outer surface with plastic mallet</li>\n<li>Continue hitting while tightening nut to specified torque</li>\n<li>Lightly hit again and retighten nut to specified torque</li>\n</ul>\n\n<p><strong>Fastener Tightening (Normal Method):</strong></p>\n<ul>\n<li>Ensure assembly temperature equals room temperature before final torque</li>\n<li>Turn fastener at constant rate until necessary torque achieved</li>\n<li>If torque compresses gasket or part, re-apply torque after installation</li>\n<li>Tighten fasteners in pairs, opposite each other, to prevent distortion</li>\n<li>Loosen one fastener at a time, then tighten to necessary torque</li>\n<li>Do not exceed specified torque</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Lockwire Material:</strong> Only <strong>0.020 ±0.001 in. (0.51 ±0.03 mm)</strong> or <strong>0.032 ±0.001 in. (0.81 ±0.03 mm)</strong> stainless steel (AMS 5689) permitted</li>\n<li><strong>Lockwire Diameter Selection:</strong> Use largest diameter that fits through hole; use <strong>0.032 in. (0.81 mm)</strong> whenever possible</li>\n<li><strong>Twist Density:</strong> 0.020 in. wire: <strong>9 to 12 twists per inch</strong>; 0.032 in. wire: <strong>7 to 10 twists per inch</strong></li>\n<li><strong>Maximum Parts per Strand:</strong> <strong>Three (3)</strong></li>\n<li><strong>Double-Twist Requirement:</strong> Mandatory for parts more than <strong>2 in. (51 mm)</strong> apart</li>\n<li><strong>Twist Proximity to Hole:</strong> Twist must be no more than <strong>0.125 in. (3.175 mm)</strong> from hole</li>\n<li><strong>Thread Protrusion:</strong> Threads must extend through nut by minimum of <strong>1.5 threads</strong></li>\n<li><strong>Standard Torque Values:</strong> Use standard tables for steel nuts/bolts; use <strong>one half</strong> table limits for thin steel nuts and nonferrous alloys</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Cotter Pin Torque:</strong> Do not exceed maximum specified torque; tighten to minimum torque value first, then slowly advance to align slot</li>\n<li><strong>Self-Locking Nut:</strong> <strong>DO NOT BEND</strong> a self-locking nut to achieve necessary self-locking torque; failure can occur</li>\n<li><strong>Temperature:</strong> Assembly temperature must equal room temperature before final torque; torque values change with temperature</li>\n<li><strong>Torque Exceeding Spec:</strong> Do not tighten fasteners to value larger than specified torque</li>\n<li><strong>Torque Wrench Selection:</strong> Use correct size wrench; oversized wrench has tolerance too large for accurate torque</li>\n<li><strong>Stud Tightening:</strong> When tightening stud with different diameters on opposite ends, torque to limit of <strong>smaller diameter</strong></li>\n<li><strong>Lockwire Tension Limits (maximum movement at center with light finger force):</strong>\n    <ul>\n    <li>0.5 in. between parts: 0.125 in. movement</li>\n    <li>1.0 in.: 0.250 in.</li>\n    <li>2.0 in.: 0.375 in.</li>\n    <li>3.0 in.: 0.500 in.</li>\n    <li>4.0-6.0 in.: 0.750 in.</li>\n    </ul>\n</li>\n<li><strong>Approach Angle:</strong> Lockwire approach angle to fastener must be <strong>not less than 45 degrees</strong></li>\n</ul>\n\n<h3>Interactions</h3>\n<p>ATA 70 standard practices interact with all other ATA chapters during engine maintenance. Proper safety wiring and torque application directly affect ATA 71 (Power Plant) structural integrity, ATA 72 (Engine) component retention, ATA 73 (Engine Fuel & Control) fuel line security, ATA 75 (Air Systems) bleed duct connections, and ATA 79 (Oil System) sealing integrity. V-band clamp procedures apply to ATA 75 duct connections and ATA 72 case assemblies. Torque specifications from ATA 70 are referenced throughout all engine maintenance procedures to ensure consistent fastener security across the entire powerplant.</p>\n\n<p><strong>Memory Items:</strong> None. This section (ATA 70 Standard Practices) contains no memory items. Memory items are typically found in ATA 71 (Power Plant) or ATA 73 (Engine Fuel & Control) for engine-related emergencies.</p>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the function of a cotter pin on a GEnx engine?",
+      "back": "A mechanical fastener used to secure a castellated nut to a bolt or stud, preventing rotation and loosening.",
+      "hint": "Think of positive locking for a slotted nut.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the maximum number of parts that can be secured with a single strand of lockwire?",
+      "back": "Three (3) parts per strand.",
+      "hint": "Count the fasteners in a typical safety wire pattern.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the required pigtail length after twisting lockwire on the final part?",
+      "back": "0.375 ±0.125 in. (9.525 ±3.175 mm).",
+      "hint": "Approximately 3/8 of an inch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the correct procedure if a castellated nut slot does not align with the bolt hole after tightening to minimum torque?",
+      "back": "Continue tightening slowly until a slot aligns. Do not loosen more than a half turn. If alignment fails after loosening and re-tightening, replace the nut.",
+      "hint": "Never exceed maximum torque or loosen excessively.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What material and diameters are permitted for lockwire on the GEnx engine?",
+      "back": "Stainless steel (AMS 5689) in 0.020 ±0.001 in. (0.51 ±0.03 mm) or 0.032 ±0.001 in. (0.81 ±0.03 mm).",
+      "hint": "Only stainless steel, two specific diameters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the required twist density for 0.020 in. lockwire?",
+      "back": "9 to 12 twists per inch (25 mm).",
+      "hint": "Tighter than the larger diameter wire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the required twist density for 0.032 in. lockwire?",
+      "back": "7 to 10 twists per inch (25 mm).",
+      "hint": "Looser than the smaller diameter wire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "When is double-twist lockwire mandatory?",
+      "back": "When parts are more than 2 in. (51 mm) apart.",
+      "hint": "Distance between fasteners drives the method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the maximum allowable movement at the center of a lockwire span with light finger force for a 1.0 in. (25.4 mm) distance between parts?",
+      "back": "0.250 in. (6.4 mm).",
+      "hint": "One quarter of an inch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the minimum approach angle for lockwire to a fastener?",
+      "back": "Not less than 45 degrees.",
+      "hint": "Think of the wire's entry angle relative to the bolt head.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How should lockwire be removed from a fastener?",
+      "back": "Always cut the lockwire. Do not break it to prevent damage to the lockwire holes.",
+      "hint": "Protect the component.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the function of a nut plate?",
+      "back": "A threaded insert (typically riveted to a structure) that provides a replaceable threaded hole in thin or soft materials.",
+      "hint": "Common in aircraft structures where access to a nut is limited.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the minimum thread protrusion required for a bolt or stud through a nut?",
+      "back": "A minimum of 1.5 threads must extend through the nut (unless specified differently).",
+      "hint": "Count the visible threads past the nut.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the correct sequence for tightening multiple fasteners in a pattern?",
+      "back": "Tighten fasteners in pairs, opposite each other, to prevent distortion.",
+      "hint": "Criss-cross pattern.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "When using a torque wrench with a 90° adapter (offset extension), what correction is needed?",
+      "back": "No correction needed. The indicated torque equals the applied torque.",
+      "hint": "Right angle doesn't change effective length.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the formula for corrected torque when using an adapter that extends the torque wrench length (same direction)?",
+      "back": "Y = (T x L) / (L + E), where T = Desired torque, Y = Indicated torque, L = Torque wrench length, E = Adapter length.",
+      "hint": "The adapter adds leverage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What is 'breakaway torque'?",
+      "back": "The torque required to start removal of a nut without an axial load.",
+      "hint": "Initial movement torque.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "When using standard torque tables for steel nuts and bolts, what factor applies to thin steel hexagonal nuts (height < 0.6 pitch diameter)?",
+      "back": "Use one half (50%) of the table limits.",
+      "hint": "Reduce the torque value.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the maximum distance the twist must be from the lockwire hole?",
+      "back": "No more than 0.125 in. (3.175 mm) from the hole.",
+      "hint": "One eighth of an inch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "Are there any memory items in ATA 70 (Standard Practices) for the GEnx engine?",
+      "back": "No. Memory items are typically found in ATA 71 (Power Plant) or ATA 73 (Engine Fuel & Control) for engine-related emergencies.",
+      "hint": "Standard practices are general procedures, not emergency checklists.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G70 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Lockwire diameter (small)",
+      "value": "0.020",
+      "condition": "Permitted stainless steel lockwire (AMS 5689)",
+      "unit": "in."
+    },
+    {
+      "parameter": "Lockwire diameter (small) tolerance",
+      "value": "0.001",
+      "condition": "Permitted stainless steel lockwire (AMS 5689)",
+      "unit": "in."
+    },
+    {
+      "parameter": "Lockwire diameter (large)",
+      "value": "0.032",
+      "condition": "Permitted stainless steel lockwire (AMS 5689); use whenever possible",
+      "unit": "in."
+    },
+    {
+      "parameter": "Lockwire diameter (large) tolerance",
+      "value": "0.001",
+      "condition": "Permitted stainless steel lockwire (AMS 5689)",
+      "unit": "in."
+    },
+    {
+      "parameter": "Twist density (0.020 in. wire)",
+      "value": "9 to 12",
+      "condition": "Per inch (25 mm) of lockwire",
+      "unit": "twists/in."
+    },
+    {
+      "parameter": "Twist density (0.032 in. wire)",
+      "value": "7 to 10",
+      "condition": "Per inch (25 mm) of lockwire",
+      "unit": "twists/in."
+    },
+    {
+      "parameter": "Maximum parts per lockwire strand",
+      "value": "3",
+      "condition": "Double-twist method",
+      "unit": "parts"
+    },
+    {
+      "parameter": "Pigtail length (final part)",
+      "value": "0.375",
+      "condition": "After 3 to 6 final twists; tolerance ±0.125 in.",
+      "unit": "in."
+    },
+    {
+      "parameter": "Pigtail length tolerance",
+      "value": "0.125",
+      "condition": "After 3 to 6 final twists",
+      "unit": "in."
+    },
+    {
+      "parameter": "Maximum twist proximity to hole",
+      "value": "0.125",
+      "condition": "Twist must be no more than this distance from the hole",
+      "unit": "in."
+    }
+  ]
+}

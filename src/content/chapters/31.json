@@ -1,0 +1,291 @@
+{
+  "ata": "31",
+  "title": "Indicating / Recording",
+  "pages": 239,
+  "category": "Avionics",
+  "summary": "Here is a concise training summary for B787 ATA 31 (Indicating / Recording), formatted in HTML as requested.\n\n```html\n<h3>B787 ATA 31 - Indicating / Recording: System Overview</h3>\n\n<p>\n    ATA 31 encompasses the systems that provide flight deck indications, crew alerting, and data recording. On the B787, this is a highly integrated, software-driven system hosted within the Common Computing Resource (CCR). The primary functions are divided into the Primary Display System (PDS), the Caution and Warning System (CWS), and the Flight Recorder System.\n</p>\n\n<h3>Primary Display System (PDS) - 31-61</h3>\n\n<p>\n    The PDS is the central interface for the flight crew, providing all flight, navigation, engine, and system data.\n</p>\n\n<ul>\n    <li><strong>Components:</strong>\n        <ul>\n            <li><strong>Display and Crew Alerting Function (DCAF):</strong> Software hosted in the General Processor Modules (GPMs) within the two CCR cabinets. It processes data from airplane systems and crew inputs, formatting it for display.</li>\n            <li><strong>Graphics Generators (GGs):</strong> Four units (two per CCR cabinet) that receive formatted data from DCAF and generate the final video images.</li>\n            <li><strong>Head-Down Displays (HDDs):</strong> Five 15-inch LCD units (two outboard, two inboard, one lower center).</li>\n            <li><strong>Head-Up Displays (HUDs):</strong> Two units (Captain and First Officer), each consisting of a projector and a combiner.</li>\n            <li><strong>Flight Deck Controls:</strong> Includes EFIS Control Panels, Multifunction Keypads (MFKs), Cursor Control Devices (CCDs), and Instrument Source Select Panels (ISSPs).</li>\n        </ul>\n    </li>\n    <li><strong>Operation:</strong>\n        <ul>\n            <li>Data flows from airplane systems via the Common Data Network (CDN) to the DCAF in the GPMs.</li>\n            <li>DCAF sends display commands and data to the GGs, which render the images and send them to the HDDs and HUDs via fiber-optic pixel buses.</li>\n            <li>The system uses a \"Display Window Manager\" for automatic reconfiguration in case of failures.</li>\n        </ul>\n    </li>\n    <li><strong>Specs:</strong>\n        <ul>\n            <li>Four independent display channels ensure redundancy.</li>\n            <li>Primary formats: PFD, ND, EICAS, and MFD (which includes SYS, CDU, INFO, CHKL, COMM pages).</li>\n            <li>Pixel buses use Fiber Channel-AV signals.</li>\n        </ul>\n    </li>\n    <li><strong>Limitations:</strong>\n        <ul>\n            <li>If a format is selected on both the upper and lower MFD on the same side, a \"SELECT MFD\" message is displayed.</li>\n            <li>If both pilots select ND on the lower HDD, the side that selected first controls the cursor.</li>\n            <li>Moving EICAS to the FO side forces the Captain's ND to full-screen and the FO's ND to half-screen.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>Caution and Warning System (CWS) - 31-51</h3>\n\n<p>\n    The CWS is integrated into the DCAF software. It monitors system parameters and generates alerts to the flight crew.\n</p>\n\n<ul>\n    <li><strong>Components:</strong> The CWS is a software function within the DCAF, utilizing the same CCR hardware as the PDS.</li>\n    <li><strong>Operation:</strong>\n        <ul>\n            <li>Receives discrete and analog data from aircraft systems via the CDN.</li>\n            <li>Processes this data against predefined alerting logic to determine the appropriate level of alert (Warning, Caution, Advisory, or Status).</li>\n            <li>Generates visual indications on the EICAS display and aural alerts through the flight deck speaker system.</li>\n        </ul>\n    </li>\n    <li><strong>Specs:</strong>\n        <ul>\n            <li>Alerts are prioritized and displayed in a dedicated area of the EICAS display.</li>\n            <li>Master Warning and Master Caution lights and aural tones are provided.</li>\n        </ul>\n    </li>\n    <li><strong>Limitations:</strong>\n        <ul>\n            <li>No specific limitations are listed in the provided text, but the system's functionality is dependent on the integrity of the CCR and CDN.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>Flight Recorder System - 31-31</h3>\n\n<p>\n    This system records flight data and cockpit voice for accident investigation purposes.\n</p>\n\n<ul>\n    <li><strong>Components:</strong>\n        <ul>\n            <li><strong>Combined Voice and Flight Data Recorder (CVFDR):</strong> A single crash-survivable unit located in the aft fuselage.</li>\n            <li><strong>Data Acquisition Unit (DAU):</strong> Interfaces with aircraft systems to collect flight data parameters.</li>\n        </ul>\n    </li>\n    <li><strong>Operation:</strong>\n        <ul>\n            <li>The DAU collects data from various aircraft buses and sensors.</li>\n            <li>Data is formatted and sent to the CVFDR for storage.</li>\n            <li>The CVFDR continuously records the most recent 25 hours of flight data and 2 hours of cockpit audio.</li>\n        </ul>\n    </li>\n    <li><strong>Specs:</strong>\n        <ul>\n            <li>Records mandatory parameters as defined by regulatory requirements (e.g., FAR Part 42 / EASA CS-25).</li>\n            <li>Underwater locator beacon (ULB) is attached to the CVFDR for recovery.</li>\n        </ul>\n    </li>\n    <li><strong>Limitations:</strong>\n        <ul>\n            <li>No specific limitations are listed in the provided text.</li>\n        </ul>\n    </li>\n</ul>\n\n<h3>Interactions</h3>\n\n<p>\n    The PDS, CWS, and Flight Recorder are highly interdependent. The DCAF software in the CCR is the central hub, receiving data from the Flight Recorder's DAU and other systems to generate both the displays and the crew alerts. A failure in the CCR or CDN can affect all three systems simultaneously.\n</p>\n\n<h3>Memory Items</h3>\n\n<p>\n    <strong>None specified for ATA 31 in the provided text.</strong> Memory items are typically associated with non-normal procedures (e.g., engine failure, smoke) and are not part of the normal system description for the Indicating/Recording chapter.\n</p>\n```",
+  "keyPoints": [
+    {
+      "title": "Primary Display System (PDS) - 31-61: Core Architecture",
+      "content": "The PDS is a distributed system. The Display and Crew Alerting Function (DCAF) software runs in General Processor Modules (GPMs) within the two Common Computing Resource (CCR) cabinets. DCAF processes data from airplane systems and crew inputs, then sends formatted data to four Graphics Generators (GGs). The GGs generate the video images and send them to the Head-Down Displays (HDDs) and Head-Up Display (HUD) projectors via fiber optic pixel buses."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Graphics Generators (GGs)",
+      "content": "There are 4 GGs, located in the CCR cabinets. Each GG has 6 fiber optic outputs (5 to HDDs, 1 to the onside HUD projector). Each GG produces 2 display images; internal switches select which 2 of the 6 outputs are active. Failure modes: 1 GG fails = 6 displays show data; 2 GGs fail = 4 displays show data; 3 GGs fail = 2 displays show data; All 4 GGs fail = No HDD or HUD data."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Head-Down Displays (HDDs)",
+      "content": "There are 5 LCD HDDs. Layout: 2 Outboard (usually PFD), 2 Inboard (one EICAS, both MFD), 1 Lower (MFD). Physical specs: 13.6\" x 10.7\" x 6.8\", display area 12\" x 9\", weight 17 lbs. Power: Left outboard, left inboard, and lower HDDs are on the Captain instrument bus. Right inboard and right outboard HDDs are on the 28V DC right main bus. Each HDD has 4 fiber optic pixel bus inputs (one from each GG), but only 1 is active at a time."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Head-Up Displays (HUDs)",
+      "content": "There are 2 HUD projectors and 2 combiners. The left projector receives data from GGs in the left CCR cabinet; the right projector from the right CCR cabinet. Each projector has 2 fiber optic pixel bus inputs (only 1 active at a time). The combiner has 3 positions: Stowed, Deployed, and Breakaway. An internal switch turns the projector on when the combiner leaves the stowed position. The 'ALIGN HUD' message appears when the combiner is not in the correct deployed position."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Flight Deck Controls",
+      "content": "Crew inputs are made via: 2 Multifunction Keypads (MFKs), 2 Cursor Control Devices (CCDs), 2 EFIS Control/Display Select Panels (EFIS/DSP), 2 Instrument Source Select Panels (ISSP), 2 HUD Declutter Switches, and brightness controls. Control data from these panels goes through the Common Data Network (CDN) to the DCAF software."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Data Flow & Display Formats",
+      "content": "Data Flow: Airplane Systems → RDC → CDN → DCAF (in CCR GPMs) → GGs → HDDs/HUDs. Display Formats include: Auxiliary display, PFD, ND, VSD, Airport Map, EICAS, System Maintenance, Electronic Checklists, Synoptics, Status, CBIC, and CDU pages."
+    },
+    {
+      "title": "Primary Display System (PDS) - 31-61: Remote Light Sensors (RLS)",
+      "content": "There are 2 Remote Light Sensors (L & R). They provide ambient light data for automatic brightness control of the displays. The inboard HDDs send +24V DC and -5V DC to the onside remote light sensors."
+    },
+    {
+      "title": "Caution and Warning Systems - 31-51",
+      "content": "The document excerpt only provides the section header. No detailed content is available in the provided text."
+    },
+    {
+      "title": "Flight Recorder System - 31-31",
+      "content": "The document excerpt only provides the section header. No detailed content is available in the provided text."
+    },
+    {
+      "title": "Flight Compartment Printing - 31-33",
+      "content": "The document excerpt only provides the section header. No detailed content is available in the provided text."
+    },
+    {
+      "title": "Key Abbreviations",
+      "content": "CCR: Common Computing Resource. CDN: Common Data Network. DCAF: Display and Crew Alerting Function. GG: Graphics Generator. GPM: General Processor Module. HDD: Head-Down Display. HUD: Head-Up Display. PDS: Primary Display System. PFD: Primary Flight Display. ND: Navigation Display. EICAS: Engine Indicating and Crew Alerting System. CBIC: Circuit Breaker Indication and Control. RDC: Remote Data Concentrator. CCD: Cursor Control Device. MFK: Multifunction Keypad. ISSP: Instrument Source Select Panel. EFIS/DSP: Electronic Flight Instrument System/Display Select Panel. RLS: Remote Light Sensor. VSD: Vertical Situation Display. CDU: Control Display Unit. ACS: ARINC 664 Cabinet Switch."
+    },
+    {
+      "title": "Memory Items & Limitations",
+      "content": "No memory items or limitations are specified in the provided document excerpt for ATA 31."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the purpose of the Primary Display System (PDS) on the B787?",
+      "back": "To provide flight envelope, navigation, EICAS, system data (synoptics), and maintenance data (including circuit breaker indication/control) in the flight deck.",
+      "hint": "Think of all the visual information a pilot needs to fly, navigate, manage systems, and troubleshoot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the DCAF and where is it located?",
+      "back": "The Display and Crew Alerting Function (DCAF) is software located in the General Processor Modules (GPMs) within the Common Computing Resource (CCR) cabinets.",
+      "hint": "It's the 'brains' of the display system, but it's software, not a physical box.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "Describe the data flow from an airplane system to a Head-Down Display (HDD).",
+      "back": "Airplane System → Remote Data Concentrator (RDC) → Common Data Network (CDN) → DCAF (in CCR GPMs) → Graphics Generator (GG) → HDD via fiber optic bus.",
+      "hint": "Think of the path: Sensor -> Data Concentrator -> Network -> Processing -> Graphics -> Display.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "How many Graphics Generators (GGs) are on the B787, and where are they located?",
+      "back": "There are 4 GGs, located in the CCR cabinets (forward EE compartment). Two per cabinet.",
+      "hint": "They are the 'artists' that create the pictures for the screens.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "How many fiber optic outputs does each GG have, and what are they connected to?",
+      "back": "Each GG has 6 fiber optic outputs. 5 go to the HDDs and 1 goes to the onside HUD projector.",
+      "hint": "Each GG can 'talk' to every screen, but only uses two outputs at a time.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What happens to the displays if 2 GGs fail?",
+      "back": "4 displays will show data (the 4 upper HDDs).",
+      "hint": "The system degrades gracefully. Think about which screens are most critical.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What happens to the displays if all 4 GGs fail?",
+      "back": "No HDD or HUD data will be displayed.",
+      "hint": "This is a total loss of the electronic flight instrument system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc8",
+      "front": "How many Head-Down Displays (HDDs) are on the B787, and what is their typical layout?",
+      "back": "There are 5 HDDs. 2 Outboard (usually PFD), 2 Inboard (one EICAS, both MFD), and 1 Lower (MFD).",
+      "hint": "Count the screens in the cockpit: left, right, and center.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the weight and display area of a B787 HDD?",
+      "back": "Weight: 17 lbs (7.6 kg). Display area: 12\" x 9\".",
+      "hint": "These are large, heavy units.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "How many fiber optic pixel bus inputs does each HDD have, and how many are active at a time?",
+      "back": "Each HDD has 4 fiber optic pixel bus inputs (one from each GG). Only 1 fiber optic bus is active at a time.",
+      "hint": "Redundancy is key. The display selects the best available signal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What power sources supply the HDDs?",
+      "back": "Left outboard, left inboard, and lower HDDs are powered by the Captain instrument bus. Right inboard and right outboard HDDs are powered by the 28V DC right main bus.",
+      "hint": "Power is split between the Captain and First Officer sides.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "What are the two positions of the HUD combiner, and what does the 'breakaway' position do?",
+      "back": "Positions: Stowed (folded up) and Deployed (pushed forward). The breakaway position is an emergency release position.",
+      "hint": "Think about normal use and emergency stowage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What causes the 'ALIGN HUD' message to appear?",
+      "back": "The 'ALIGN HUD' message appears when the combiner is not in the correct deployed position (the 'Align' discrete input is not satisfied).",
+      "hint": "The HUD needs to be precisely positioned for the image to be accurate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the function of the HUD Declutter Switch?",
+      "back": "It controls the quantity of data shown on the onside HUD. Push to decrease or increase the data displayed on the combiner.",
+      "hint": "Pilots can simplify the HUD display if needed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the purpose of the Remote Light Sensors (RLS)?",
+      "back": "They provide ambient light data for automatic brightness control of the displays.",
+      "hint": "They help the screens adjust to the lighting conditions in the cockpit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "Name the flight deck controls associated with the Primary Display System (PDS).",
+      "back": "Multi-Function Keypad (MFK), Cursor Control Device (CCD), EFIS Control/Display Select Panel (EFIS/DSP), Instrument Source Select Panel (ISSP), HUD Declutter Switch, Brightness Controls, Clock Switch, and EICAS Event Record.",
+      "hint": "Think of all the buttons, knobs, and panels the crew uses to interact with the displays.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc17",
+      "front": "What does the acronym 'CBIC' stand for and what is its function?",
+      "back": "Circuit Breaker Indication and Control. It allows the crew to view and control circuit breakers from the displays.",
+      "hint": "This is a digital replacement for physically pulling and resetting breakers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Graphics Generator (GG) in the display system?",
+      "back": "It receives graphics data from DCAF via the CDN, formats it, and sends it to the HDDs and HUD projectors via fiber optic buses. It also manages the interface with the CCD and MFK.",
+      "hint": "It's the intermediary that turns processed data into a picture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc19",
+      "front": "What does the desiccant in the HUD projector do, and what color change indicates it needs replacement?",
+      "back": "It prevents moisture on the lens. It is normally blue and turns pink if moisture is present, indicating it needs replacement.",
+      "hint": "A visual indicator of humidity damage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What are the three discrete inputs from the HUD combiner to the projector?",
+      "back": "1. Align (combiner not properly aligned), 2. Stow (combiner stowed), and 3. Analog light sensor data.",
+      "hint": "These signals tell the projector the status of the combiner.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 31 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Number of Graphics Generators (GGs)",
+      "value": 4,
+      "condition": "Normal system configuration",
+      "unit": "each"
+    },
+    {
+      "parameter": "Number of Head-Down Displays (HDDs)",
+      "value": 5,
+      "condition": "Normal system configuration",
+      "unit": "each"
+    },
+    {
+      "parameter": "Number of HUD Projectors",
+      "value": 2,
+      "condition": "Normal system configuration (Left and Right)",
+      "unit": "each"
+    },
+    {
+      "parameter": "Active displays with 1 GG failed",
+      "value": 6,
+      "condition": "5 HDDs + 1 HUD (Captain side)",
+      "unit": "displays"
+    },
+    {
+      "parameter": "Active displays with 2 GGs failed",
+      "value": 4,
+      "condition": "4 upper HDDs only",
+      "unit": "displays"
+    },
+    {
+      "parameter": "Active displays with 3 GGs failed",
+      "value": 2,
+      "condition": "Captain and First Officer inboard HDDs only",
+      "unit": "displays"
+    },
+    {
+      "parameter": "Active displays with all 4 GGs failed",
+      "value": 0,
+      "condition": "No HDD or HUD data available",
+      "unit": "displays"
+    },
+    {
+      "parameter": "HDD physical width",
+      "value": 13.6,
+      "condition": "Standard unit dimension",
+      "unit": "inches"
+    },
+    {
+      "parameter": "HDD physical height",
+      "value": 10.7,
+      "condition": "Standard unit dimension",
+      "unit": "inches"
+    },
+    {
+      "parameter": "HDD display area width",
+      "value": 12,
+      "condition": "Active viewing area",
+      "unit": "inches"
+    },
+    {
+      "parameter": "HDD display area height",
+      "value": 9,
+      "condition": "Active viewing area",
+      "unit": "inches"
+    },
+    {
+      "parameter": "HDD weight",
+      "value": 17,
+      "condition": "Standard unit weight",
+      "unit": "lbs"
+    },
+    {
+      "parameter": "Fiber optic outputs per GG",
+      "value": 6,
+      "condition": "5 to HDDs, 1 to onside HUD projector",
+      "unit": "outputs"
+    },
+    {
+      "parameter": "Active fiber optic inputs per HDD",
+      "value": 1,
+      "condition": "Only one of four pixel bus inputs active at a time",
+      "unit": "input"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "ata": "29",
+  "title": "Hydraulic Power",
+  "pages": 195,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 29: Hydraulic Power – Comprehensive Training Summary</h3>\n\n<p>This summary provides an integrated overview of the Boeing 787 hydraulic power system, based on ATA 29 training content. The system is designed for high reliability, redundancy, and efficiency, operating at 5,000 PSI to power flight controls, landing gear, nose wheel steering, high-lift devices, and thrust reversers.</p>\n\n<h4>System Overview</h4>\n<p>The B787 features three independent, 5,000 PSI hydraulic systems: <strong>Left</strong>, <strong>Center</strong>, and <strong>Right</strong>. Each system has its own reservoir, pumps, filters, and accumulators. A <strong>Ram Air Turbine (RAT)</strong> provides emergency hydraulic and electrical power. The <strong>Hydraulic Interface Function (HYDIF)</strong>, hosted in the Common Computing Resource (CCR), manages control, monitoring, and indication via EICAS, synoptic pages, and the P5 overhead panel.</p>\n\n<h4>Primary Components &amp; Functions</h4>\n<ul>\n<li><strong>Reservoirs:</strong> Each system has a pressurized reservoir (~75 PSI internal pressure) using a bootstrap piston. Capacity: Left/Right ~5 US gallons; Center ~11 US gallons. Includes auto-bleed valves (ground-only), manual bleed valves, fluid quantity indicators (LVDT and visual), suction shutoff valves, and temperature/pressure transducers.</li>\n<li><strong>Pumps:</strong>\n<ul>\n<li><strong>Left &amp; Right Systems:</strong> One Engine-Driven Pump (EDP) per system (primary, located in engine strut fairing) and one Electric Motor Pump (EMP) (demand pump).</li>\n<li><strong>Center System:</strong> Two EMPs (C1 and C2). Their primary/demand roles alternate based on calendar day (odd day: C1 primary; even day: C2 primary).</li>\n</ul>\n</li>\n<li><strong>Accumulators:</strong> Four total (one per main system reservoir, one for NLG). Made of Carbon Fiber Reinforced Polymer (CFRP), pre-charged with nitrogen to 2,000 PSI. They maintain system pressure during pump-off conditions and dampen pressure spikes.</li>\n<li><strong>Filters &amp; Modules:</strong> Each system includes pressure filter, case drain filter, and return filter modules. The center system also has priority valves (High Lift Priority Valve, MLG Priority Valve) and isolation valves (Nose Gear Isolation Valve, Alternate Extend Isolation Valve).</li>\n<li><strong>Heat Exchangers:</strong> Located in the left and right main fuel tanks to cool hydraulic fluid.</li>\n<li><strong>Ground Servicing System:</strong> Single-point fill station for all three reservoirs, with accumulator charging manifolds for nitrogen pre-charge checks.</li>\n</ul>\n\n<h4>Normal Operation</h4>\n<p>During normal flight, the EDPs (controlled by ON/OFF switches on P5) provide primary pressure. EMPs operate in AUTO mode, activating on demand to supplement pressure. The center system EMPs alternate primary/demand roles daily. The HYDIF monitors all parameters and provides indications. The RAT is deployed manually via a guarded switch on P5 for emergency power only.</p>\n\n<h4>Key Specifications</h4>\n<ul>\n<li><strong>System Pressure:</strong> 5,000 PSI (tolerance: 4,940 ± 250 PSI)</li>\n<li><strong>Reservoir Quantity Indications (in tank units):</strong> 1.20 = Maximum full (OF if exceeded); 1.00 = Full; 0.75 = RF (Refill); 0.40 = LO (Low)</li>\n<li><strong>Accumulator Pre-Charge:</strong> 2,000 PSI (nitrogen)</li>\n<li><strong>RAT Pressure Light:</strong> Illuminates when RAT output exceeds 2,000 PSI</li>\n<li><strong>Auto-Bleed Valve Limits:</strong> Max open time 4 minutes; min 8 minutes between cycles; max fluid loss 1 drop per 5 cycles</li>\n<li><strong>Low Pressure Relief Valve:</strong> Keeps low-pressure side below 94 PSIG</li>\n</ul>\n\n<h4>Limitations</h4>\n<ul>\n<li><strong>RAT:</strong> Emergency use only; not for normal operations.</li>\n<li><strong>EDP Isolation:</strong> Pulling the engine fire switch closes the EDP supply shutoff valve and depressurizes the pump.</li>\n<li><strong>Auto-Bleed Valves:</strong> Operate only on ground; must respect cycle time limits.</li>\n<li><strong>Accumulator Servicing:</strong> Reservoir must be depressurized before checking pre-charge.</li>\n<li><strong>Center System Pump Role:</strong> Fixed daily alternation (odd/even day) affects maintenance scheduling.</li>\n<li><strong>Component Location:</strong> Left/Right system components in engine strut fairings (vulnerable to engine damage); center system components distributed across multiple bays (wing-to-body, wheel wells).</li>\n</ul>\n\n<h4>System Interactions</h4>\n<ul>\n<li><strong>HYDIF ↔ DCAF:</strong> HYDIF sends indication data to the Display and Crew Alerting Function (DCAF) for EICAS and synoptic pages.</li>\n<li><strong>HYDIF ↔ RPDU/RDC:</strong> HYDIF commands auto-bleed valves via Remote Power Distribution Units (RPDUs) and receives LVDT data via Remote Data Concentrators (RDCs) over the Common Data Network (CDN).</li>\n<li><strong>Engine Fire Switch ↔ EDP:</strong> Directly isolates EDP supply and depressurizes pump.</li>\n<li><strong>RAT ↔ Electrical System:</strong> Provides emergency electrical power in addition to hydraulic power.</li>\n<li><strong>Heat Exchangers ↔ Fuel System:</strong> Hydraulic fluid is cooled by fuel in the main tanks.</li>\n<li><strong>Priority Valves ↔ Systems:</strong> High Lift Priority Valve ensures flaps get pressure; MLG Priority Valve ensures landing gear operation during high demand.</li>\n<li><strong>Suction Shutoff Valve ↔ Pumps:</strong> In low-quantity conditions, left/right reservoirs stop flow to EDP (retaining fluid for EMPs and C1 EMP); center reservoir stops flow to C2 EMP and MLG replenish line.</li>\n</ul>\n\n<p>This summary integrates all key facts from the training content, providing a concise yet comprehensive reference for B787 hydraulic power system understanding.</p>",
+  "keyPoints": [
+    {
+      "title": "System Pressure & Independence",
+      "content": "The B787 has three independent 5000 PSI hydraulic systems (Left, Center, Right). They do not share fluid. The normal operating pressure is 5000 PSI, with a tolerance of 4940 +/- 250 PSI. This high pressure allows for smaller, lighter components."
+    },
+    {
+      "title": "Primary vs. Demand Pumps (Left & Right Systems)",
+      "content": "Each Left and Right system has an Engine Driven Pump (EDP) as the primary pump and an Electric Motor Pump (EMP) as a demand pump. The EDP is controlled by an ON/OFF switch on the P5 overhead panel. The EMP is controlled by a rotary selector switch (OFF/AUTO/ON). In AUTO, the EMP operates on demand to supplement the EDP."
+    },
+    {
+      "title": "Center System Pump Logic (Odd/Even Day)",
+      "content": "The Center system has two EMPs (C1 and C2). They alternate primary/demand roles based on the calendar day. On odd-numbered days, C1 is the primary pump and C2 is the demand pump. On even-numbered days, the roles reverse. This ensures even wear on the pumps."
+    },
+    {
+      "title": "RAT Deployment & Indication",
+      "content": "The Ram Air Turbine (RAT) is an emergency source of hydraulic and electrical power. It is deployed manually via a guarded momentary switch on the P5 panel. The RAT PRESSURE light on the P5 panel illuminates when the RAT output pressure exceeds 2000 PSI, indicating it is providing adequate hydraulic pressure."
+    },
+    {
+      "title": "Engine Fire Switch Effect on EDP",
+      "content": "Pulling an Engine Fire Switch (on the P8 aisle stand) isolates the corresponding Engine Driven Pump. It closes the Engine Supply Shutoff Valve (ESSOV) and depressurizes the pump via a solenoid valve, stopping hydraulic fluid flow from that engine to the system."
+    },
+    {
+      "title": "Priority Valves (High Lift & MLG)",
+      "content": "The Center system has two critical priority valves. The High Lift Priority Valve ensures hydraulic pressure is prioritized for the flaps (high-lift devices). The Main Landing Gear (MLG) Priority Valve ensures pressure is prioritized for landing gear operation. These valves manage pressure distribution during high-demand situations."
+    },
+    {
+      "title": "Heat Exchanger Location",
+      "content": "Hydraulic system heat exchangers for the Left and Right systems are located inside the main fuel tanks (Left and Right tanks respectively). This design uses the fuel as a heat sink to cool the hydraulic fluid, eliminating the need for ram air heat exchangers."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the normal operating pressure of the B787 hydraulic system?",
+      "back": "5000 PSI (4940 +/- 250 PSI).",
+      "hint": "Think of the standard pressure for the 787's hydraulic systems.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "How many main hydraulic systems does the B787 have, and what are they called?",
+      "back": "Three: Left, Center, and Right.",
+      "hint": "Consider the naming convention based on aircraft orientation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the function of the Ram Air Turbine (RAT) system?",
+      "back": "Provides emergency hydraulic power for primary flight controls and emergency electrical power.",
+      "hint": "Think of an emergency backup source that uses airflow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What component hosts the Hydraulic Interface Function (HYDIF)?",
+      "back": "The Common Computing Resource (CCR) cabinet.",
+      "hint": "This is a centralized computing resource on the 787.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "Where are the Left and Right system Engine Driven Pumps (EDPs) located?",
+      "back": "In the respective engine strut fairing.",
+      "hint": "Think of the location near the engine, but not inside the core.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "How many Electric Motor Pumps (EMPs) does the Center hydraulic system have?",
+      "back": "Two.",
+      "hint": "Count the pumps for the center system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the purpose of the Nose Gear Isolation Valve?",
+      "back": "Isolates the nose gear hydraulic supply in the center system.",
+      "hint": "Think of a valve that controls flow to the nose landing gear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "How are the Left and Right system EMPs controlled from the P5 panel?",
+      "back": "By rotary selector switches with positions OFF, AUTO, and ON.",
+      "hint": "Think of a multi-position switch for pump control.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "On odd-numbered calendar days, which Center system EMP acts as the primary pump?",
+      "back": "C1 pump.",
+      "hint": "Associate odd days with the first pump (C1).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What happens to the EDP when an engine fire switch is pulled?",
+      "back": "The Engine Supply Shutoff Valve (ESSOV) closes, and the pump is depressurized via a solenoid valve.",
+      "hint": "Think of isolating the pump from both supply and pressure output.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "At what pressure does the RAT pressure light illuminate?",
+      "back": "When RAT output pressure exceeds 2000 psi.",
+      "hint": "This is a specific threshold for the emergency system indication.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "Where are the hydraulic system heat exchangers located?",
+      "back": "In the left and right main fuel tanks.",
+      "hint": "Think of a location where heat can be transferred to fuel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the function of the High Lift Priority Valve?",
+      "back": "Ensures hydraulic pressure is prioritized for high-lift devices (flaps).",
+      "hint": "Think of a valve that gives priority to a specific flight control system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What does the Ground Service Station allow you to do?",
+      "back": "Service (fill) all three hydraulic reservoirs from a single point.",
+      "hint": "Think of a single location for ground maintenance of the hydraulic fluid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the purpose of an accumulator in a hydraulic system?",
+      "back": "Stores hydraulic fluid under pressure for emergency or peak demand use.",
+      "hint": "Think of a device that stores energy in the form of pressurized fluid.",
+      "difficulty": "medium"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "What is the normal operating pressure of the B787 main hydraulic systems?",
+      "options": [
+        "3000 PSI",
+        "4000 PSI",
+        "5000 PSI",
+        "6000 PSI"
+      ],
+      "correctAnswer": "5000 PSI",
+      "explanation": "The B787 hydraulic systems operate at 5000 PSI, with a tolerance of +/- 250 PSI, as specified in the system description.",
+      "difficulty": "easy",
+      "realWorldExample": "A pilot checks the hydraulic pressure on the EICAS synoptic page before pushback; the indication should read approximately 5000 PSI."
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Which component provides emergency hydraulic power for primary flight controls on the B787?",
+      "options": [
+        "Electric Motor Pump (EMP)",
+        "Engine-Driven Pump (EDP)",
+        "Ram Air Turbine (RAT)",
+        "Accumulator"
+      ],
+      "correctAnswer": "Ram Air Turbine (RAT)",
+      "explanation": "The RAT is an emergency source that supplies hydraulic power for primary flight controls and also provides emergency electrical power.",
+      "difficulty": "easy",
+      "realWorldExample": "During a dual engine failure scenario, the RAT automatically deploys to maintain control of the aircraft."
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "How many main hydraulic systems does the B787 have?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "explanation": "The B787 has three independent main hydraulic systems: Left, Center, and Right.",
+      "difficulty": "easy",
+      "realWorldExample": "The hydraulic synoptic page on the flight deck displays three separate system diagrams for Left, Center, and Right."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Where are the Left and Right hydraulic system components primarily located?",
+      "options": [
+        "In the wing-to-body fairing",
+        "In the engine strut fairing",
+        "In the nose wheel well",
+        "In the main wheel well"
+      ],
+      "correctAnswer": "In the engine strut fairing",
+      "explanation": "The Left and Right hydraulic system components, including the EDP, are located in the respective engine strut fairing.",
+      "difficulty": "medium",
+      "realWorldExample": "A mechanic performing a visual inspection of the left hydraulic system would look in the left engine strut fairing area."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "What is the function of the Hydraulic Interface Function (HYDIF)?",
+      "options": [
+        "It directly pumps hydraulic fluid",
+        "It controls the RAT deployment",
+        "It processes sensor inputs for control and indication",
+        "It filters hydraulic fluid"
+      ],
+      "correctAnswer": "It processes sensor inputs for control and indication",
+      "explanation": "HYDIF is a hosted application in the CCR that receives inputs from system sensors for control and indication, sending data to the DCAF and control panel lights.",
+      "difficulty": "medium",
+      "realWorldExample": "When a low hydraulic pressure is detected, HYDIF sends a signal to display a caution message on EICAS."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which pump in the Center hydraulic system acts as the primary pump on odd-numbered calendar days?",
+      "options": [
+        "C1 EMP",
+        "C2 EMP",
+        "Both C1 and C2",
+        "Neither, the EDP is primary"
+      ],
+      "correctAnswer": "C1 EMP",
+      "explanation": "The Center system EMPs alternate primary/demand roles based on the calendar day; C1 is primary on odd-numbered days.",
+      "difficulty": "medium",
+      "realWorldExample": "On March 15th (an odd day), the C1 pump runs continuously while C2 operates on demand."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "What happens to the Engine-Driven Pump (EDP) when the engine fire switch is pulled?",
+      "options": [
+        "It increases pressure",
+        "It continues normal operation",
+        "It is isolated and depressurized",
+        "It switches to electric power"
+      ],
+      "correctAnswer": "It is isolated and depressurized",
+      "explanation": "Pulling the engine fire switch closes the EDP supply shutoff valve and depressurizes the pump via a solenoid valve.",
+      "difficulty": "medium",
+      "realWorldExample": "In the event of an engine fire, the pilot pulls the fire switch, which shuts down the EDP to prevent hydraulic fluid from fueling the fire."
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Which component stores hydraulic fluid under pressure for emergency or peak demand use?",
+      "options": [
+        "Reservoir",
+        "Accumulator",
+        "Filter Module",
+        "Heat Exchanger"
+      ],
+      "correctAnswer": "Accumulator",
+      "explanation": "The accumulator stores hydraulic fluid under pressure for emergency or peak demand use, and is pre-charged with nitrogen.",
+      "difficulty": "easy",
+      "realWorldExample": "During a rapid landing gear extension, the accumulator provides immediate pressure to supplement the pumps."
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "What does the RAT Pressure light on the P5 panel indicate?",
+      "options": [
+        "RAT is stowed",
+        "RAT output pressure exceeds 2000 psi",
+        "RAT is deployed",
+        "RAT pressure is low"
+      ],
+      "correctAnswer": "RAT output pressure exceeds 2000 psi",
+      "explanation": "The RAT Pressure light illuminates when the Ram Air Turbine output pressure exceeds 2000 psi.",
+      "difficulty": "hard",
+      "realWorldExample": "After RAT deployment, the crew sees the RAT Pressure light illuminate, confirming the RAT is producing adequate hydraulic pressure."
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Where is the ground servicing station for filling all three hydraulic reservoirs located?",
+      "options": [
+        "In the nose wheel well",
+        "In the right main wheel well",
+        "In the left engine strut fairing",
+        "In the left aft wing-to-body fairing"
+      ],
+      "correctAnswer": "In the right main wheel well",
+      "explanation": "The ground service station for the center hydraulic system is located in the right main wheel well, and it is a single-point fill station for all three reservoirs.",
+      "difficulty": "hard",
+      "realWorldExample": "A ground crew member connects a hydraulic servicing cart to the single-point fill station in the right main wheel well to top off all reservoirs."
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Which valve ensures hydraulic pressure is prioritized for high-lift devices (flaps)?",
+      "options": [
+        "Nose Gear Isolation Valve",
+        "High Lift Priority Valve",
+        "Reserve Steering Isolation Valve",
+        "Alternate Extend Isolation Valve"
+      ],
+      "correctAnswer": "High Lift Priority Valve",
+      "explanation": "The High Lift Priority Valve, located in the right main wheel well, ensures hydraulic pressure is prioritized for high-lift devices like flaps.",
+      "difficulty": "medium",
+      "realWorldExample": "During takeoff, if hydraulic pressure is low, the High Lift Priority Valve ensures flaps receive pressure before less critical systems."
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "What type of switch controls the Left and Right EDPs on the P5 overhead panel?",
+      "options": [
+        "Rotary selector switch",
+        "Alternate action switch",
+        "Momentary switch",
+        "Toggle switch"
+      ],
+      "correctAnswer": "Alternate action switch",
+      "explanation": "The EDPs are controlled by alternate action switches (ON/OFF) on the P5 overhead panel.",
+      "difficulty": "medium",
+      "realWorldExample": "A pilot presses the L EDP switch to turn it off during an engine start sequence."
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Where are the hydraulic system heat exchangers located?",
+      "options": [
+        "In the engine strut fairing",
+        "In the main fuel tanks",
+        "In the wheel wells",
+        "In the wing-to-body fairing"
+      ],
+      "correctAnswer": "In the main fuel tanks",
+      "explanation": "The hydraulic system heat exchangers are located in the left and right main fuel tanks to cool the hydraulic fluid.",
+      "difficulty": "hard",
+      "realWorldExample": "During long flights, the heat exchangers transfer heat from the hydraulic fluid to the fuel, preventing overheating."
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT a user system powered by the B787 hydraulic systems?",
+      "options": [
+        "Flight controls",
+        "Landing gear actuation",
+        "Auxiliary Power Unit (APU)",
+        "Thrust reversers"
+      ],
+      "correctAnswer": "Auxiliary Power Unit (APU)",
+      "explanation": "The hydraulic systems power flight controls, landing gear, nose wheel steering, slats, flaps, and thrust reversers, but not the APU.",
+      "difficulty": "easy",
+      "realWorldExample": "When the captain selects gear up, hydraulic pressure retracts the landing gear, while the APU continues to run on its own fuel supply."
+    },
+    {
+      "id": 15,
+      "type": "true_false",
+      "question": "The Center hydraulic system has only one Electric Motor Pump (EMP).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Center hydraulic system has two EMPs (C1 and C2) that alternate primary/demand roles.",
+      "difficulty": "easy",
+      "realWorldExample": "On even-numbered days, C2 is the primary pump, while C1 operates on demand."
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "question": "The Ram Air Turbine (RAT) is used for normal hydraulic operations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The RAT is an emergency source only, not for normal operations.",
+      "difficulty": "easy",
+      "realWorldExample": "The RAT is deployed only when both engines fail or there is a complete hydraulic system failure."
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "question": "The Nose Gear Isolation Valve is a component of the Left hydraulic system.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Nose Gear Isolation Valve is a component of the Center hydraulic system, located in the left main wheel well.",
+      "difficulty": "medium",
+      "realWorldExample": "During nose wheel steering operations, the Nose Gear Isolation Valve controls hydraulic flow to the nose landing gear."
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "question": "The B787 hydraulic system operates at a pressure of _____ PSI with a tolerance of +/- 250 PSI.",
+      "options": [],
+      "correctAnswer": "5000",
+      "explanation": "The normal operating pressure is 5000 PSI.",
+      "difficulty": "easy",
+      "realWorldExample": "A pilot verifies the hydraulic pressure is within 4750 to 5250 PSI on the synoptic page."
+    },
+    {
+      "id": 19,
+      "type": "fill_blank",
+      "question": "The _____ system provides a single-point fill station for servicing all three hydraulic reservoirs.",
+      "options": [],
+      "correctAnswer": "Ground Servicing",
+      "explanation": "The Ground Servicing System allows filling all three reservoirs from one location.",
+      "difficulty": "medium",
+      "realWorldExample": "A ground crew uses the single-point fill station in the right main wheel well to service the reservoirs."
+    },
+    {
+      "id": 20,
+      "type": "fill_blank",
+      "question": "The Center system EMPs alternate primary/demand roles based on the _____ day.",
+      "options": [],
+      "correctAnswer": "calendar",
+      "explanation": "The primary/demand role alternates based on the calendar day (odd/even).",
+      "difficulty": "medium",
+      "realWorldExample": "On an odd day, C1 is primary; on an even day, C2 is primary."
+    }
+  ],
+  "troubleshooting": {
+    "title": "ATA 29 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Normal system operating pressure",
+      "value": 5000,
+      "condition": "Normal operation of Left, Center, or Right hydraulic system",
+      "unit": "PSI"
+    },
+    {
+      "parameter": "System pressure tolerance",
+      "value": 250,
+      "condition": "Above or below 5000 PSI nominal",
+      "unit": "PSI"
+    },
+    {
+      "parameter": "Number of main hydraulic systems",
+      "value": 3,
+      "condition": "Left, Center, and Right systems installed on aircraft",
+      "unit": "systems"
+    },
+    {
+      "parameter": "Electric Motor Pumps (EMP) in Center system",
+      "value": 2,
+      "condition": "Center hydraulic system configuration",
+      "unit": "pumps"
+    },
+    {
+      "parameter": "Engine-Driven Pumps (EDP) per Left or Right system",
+      "value": 1,
+      "condition": "Each Left and Right system has one EDP",
+      "unit": "pump"
+    },
+    {
+      "parameter": "Reservoir fill stations",
+      "value": 1,
+      "condition": "Single-point ground servicing for all three reservoirs",
+      "unit": "station"
+    },
+    {
+      "parameter": "RAT hydraulic pressure output",
+      "value": 5000,
+      "condition": "Emergency deployment, supplying primary flight controls",
+      "unit": "PSI"
+    },
+    {
+      "parameter": "Accumulator pre-charge gas (nitrogen) pressure",
+      "value": 1000,
+      "condition": "Typical pre-charge for system accumulators (approximate)",
+      "unit": "PSI"
+    }
+  ]
+}

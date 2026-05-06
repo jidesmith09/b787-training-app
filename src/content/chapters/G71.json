@@ -1,0 +1,295 @@
+{
+  "ata": "G71",
+  "title": "GEnx Engine - Power Plant",
+  "pages": 140,
+  "category": "Powerplant",
+  "summary": "<h3>B787 ATA G71 – GEnx Engine Power Plant: Training Summary</h3>\n\n<p>This summary covers the GEnx-1B series turbofan engine power plant installation on the Boeing 787, focusing on system overview, components, operation, specifications, limitations, and interactions. The power plant provides thrust for all flight phases and shaft power to the accessory gearbox for electrical (235V AC) and hydraulic (5000 psi) power.</p>\n\n<h3>System Overview</h3>\n<p>The GEnx-1B is a high bypass ratio, twin-spool turbofan engine. It features a 111-inch (2.8 m) fan diameter, a bypass ratio of approximately 9.5:1, and uses a Full Authority Digital Engine Control (FADEC) system. The engine has no external air bleeds for aircraft systems, improving specific fuel consumption (SFC). Compressor air is used only for internal cooling, bearing sealing, and engine intake anti-ice.</p>\n\n<h3>Components</h3>\n<ul>\n<li><strong>Inlet Cowl:</strong> 4-piece composite structure with aluminum lip skin (750 lbs / 340 kg). Provides smooth airflow and houses the Engine Anti-Ice (EAI) system and T12 temperature probe.</li>\n<li><strong>Fan Cowls (4 total):</strong> Carbon fiber reinforced plastic panels with honeycomb sections (150 lbs / 68 kg each). Provide aerodynamic surface, protection, and access to engine components (oil tank, VFSG). Inboard cowl has a chine for airflow control.</li>\n<li><strong>Thrust Reverser (T/R) Assemblies (4):</strong> Cascade type, using 5000 psi hydraulic pressure to move translating sleeves. Chevrons on exit edges mix bypass air to reduce noise. For ground braking only.</li>\n<li><strong>Engine Mounts (ATA 71-21):</strong> Attach engine to the strut.</li>\n<li><strong>Accessory Systems:</strong> Two Variable Frequency Starter Generators (VFSG) and one Engine-Driven Hydraulic Pump (EDP).</li>\n<li><strong>Power Door Opening System (PDOS):</strong> Independent hydraulic system with 4 control switches, 1 power pack (25.6 lbs / 11.6 kg, 3850 psi), and 4 actuators. Opens fan cowls and T/R halves; gravity closes them.</li>\n<li><strong>FADEC:</strong> Controls engine response to thrust commands, provides EICAS indications, fault reporting, and condition monitoring.</li>\n</ul>\n\n<h3>Operation</h3>\n<ul>\n<li><strong>Thrust Settings:</strong> Forward thrust set by crew or thrust management system; reverse thrust manually set by crew on ground only.</li>\n<li><strong>Engine Airflow:</strong> No external engine air bleeds for aircraft systems. Compressor air used for internal cooling, bearing sealing, and engine intake anti-ice.</li>\n<li><strong>Booster Anti-Ice (BAI):</strong> Uses hot core air from the EAI supply duct to prevent ice on the core engine inlet.</li>\n<li><strong>PDOS Operation:</strong> Controlled by fan cowl and T/R cowl control switches. Includes a maintenance enable switch for each thrust reverser. Fan cowls must be opened before T/R halves; closed after T/R halves.</li>\n<li><strong>Fan Cowl Latch Sequence:</strong> Opening: 2-3-1-4; Closing: 2-1-3-4.</li>\n<li><strong>Hold-Open Rods:</strong> Forward rod extends and locks automatically (yellow band = locked; red band = unlocked). Aft rod manually connected.</li>\n</ul>\n\n<h3>Specifications</h3>\n<ul>\n<li><strong>Engine Type:</strong> High bypass ratio turbofan, twin spool.</li>\n<li><strong>Fan Diameter:</strong> 111 inches (2.8 m); removable for air transport.</li>\n<li><strong>Bypass Ratio:</strong> Approximately 9.5:1 (varies with RPM).</li>\n<li><strong>Compressor Stages:</strong> 4-stage Low Pressure (booster), 10-stage High Pressure.</li>\n<li><strong>Turbine Stages:</strong> 2-stage High Pressure, 7-stage Low Pressure.</li>\n<li><strong>Combustor:</strong> Annular with Twin Annular Premixing Swirler (TAPS) fuel system.</li>\n<li><strong>Sea Level Static Thrust Levels (by model):</strong>\n    <ul>\n        <li>1B-54: 57,400 lbs (~54,000 lbs BET) for -8</li>\n        <li>1B-58: 61,000 lbs (~58,000 lbs BET) for -8</li>\n        <li>1B-64: 67,000 lbs (~64,000 lbs BET) for -8 and -9</li>\n        <li>1B-67: 69,400 lbs (~67,000 lbs BET) for -8 and -9</li>\n        <li>1B-70: 72,300 lbs (~70,000 lbs BET) for -8 and -9</li>\n    </ul>\n</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Reverse Thrust:</strong> Limited to ground use only.</li>\n<li><strong>Inlet Hazard Zones (variable by power):</strong>\n    <ul>\n        <li><strong>Idle:</strong> 15 ft (4.6 m) forward radius, 6.3 ft (1.9 m) aft of inlet. Visual limit marked by red line on cowl.</li>\n        <li><strong>Takeoff Power:</strong> 63 ft (19.2 m) radius, 11 ft (3.4 m) aft of inlet.</li>\n        <li><strong>Weather:</strong> Hazard area must be increased with surface winds > 25 knots.</li>\n    </ul>\n</li>\n<li><strong>Personnel Approach:</strong> Only essential personnel permitted in entry corridors when engine is at ground idle, reverse not selected, and voice communication with flight deck is maintained.</li>\n<li><strong>Wind Limits for Cowl Operation:</strong> Do not open or keep open in winds > 40 knots (74 km/h).</li>\n<li><strong>Crosswind Limitations (for engine operation):</strong>\n    <ul>\n        <li>90 degrees to either side of forward: Maximum 30 knots.</li>\n        <li>45 degrees to either side of forward: Maximum 15 knots.</li>\n        <li>Wind from behind: Maximum 5 knots.</li>\n    </ul>\n</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n<li><strong>FADEC to EICAS:</strong> Provides engine parameter indications, fault messages, and condition monitoring data.</li>\n<li><strong>PDOS to Slats:</strong> Wing leading edge slats must be de-activated before opening T/R halves.</li>\n<li><strong>EAI to Bleed Air:</strong> Uses hot compressor bleed air for inlet cowl anti-ice.</li>\n<li><strong>Hydraulic System:</strong> T/R uses 5000 psi hydraulic pressure; PDOS uses independent hydraulic system (3850 psi).</li>\n<li><strong>Electrical System:</strong> VFSGs provide 235V AC power; PDOS uses 28V DC (switches) and 115V AC (power pack).</li>\n</ul>\n\n<h3>Memory Items</h3>\n<ul>\n<li><strong>Engine Operation Safety:</strong> Before engine operation, clear area around intake of FOD (rags, tools, equipment).</li>\n<li><strong>Personnel Safety:</strong> Observe variable intake and exhaust blast hazard areas; use engine entry corridors; keep non-essential personnel away.</li>\n<li><strong>PDOS Warning:</strong> Keep personnel and equipment clear when hold-open rods are not locked—cowls can close quickly.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Engine Type & Basic Specs",
+      "content": "The GEnx-1B is a high bypass ratio, twin-spool turbofan engine. Fan diameter is 111 inches (2.8 m). Bypass ratio is approximately 9.5:1. It features a 4-stage LP booster, 10-stage HP compressor, 2-stage HP turbine, and 7-stage LP turbine. The combustor is annular with a TAPS (Twin Annular Premixing Swirler) fuel system."
+    },
+    {
+      "title": "Thrust Ratings (Sea Level Static)",
+      "content": "Thrust varies by model suffix: 1B-54 = 57,400 lbs; 1B-58 = 61,000 lbs; 1B-64 = 67,000 lbs; 1B-67 = 69,400 lbs; 1B-70 = 72,300 lbs. These correspond to approximately 54,000 to 70,000 lbs of certified thrust (BET)."
+    },
+    {
+      "title": "Engine Mounts & Attach Points",
+      "content": "The engine is attached to the strut via engine mounts (ATA 71-21). The Fan Cowl Support Beam (FCSB) is attached to the front of the engine pylon/strut."
+    },
+    {
+      "title": "Cowling Components Overview",
+      "content": "The power plant consists of: 2 Inlet Cowls, 4 Fan Cowls (Left & Right), and 4 Thrust Reverser (T/R) assemblies (halves)."
+    },
+    {
+      "title": "Inlet Cowl Details",
+      "content": "Provides smooth airflow into the fan and core. It is a 4-piece composite structure with an aluminum lip skin. Weight: 750 lbs (340 kg). Houses the Engine Anti-Ice (EAI) system and the T12 temperature probe."
+    },
+    {
+      "title": "Fan Cowl Details",
+      "content": "Provides aerodynamic surface, protection, and access to engine components (oil tank, VFSG). Made of carbon fiber reinforced plastic. Weight: 150 lbs (68 kg) per cowl. The inboard cowl has a chine for vortex control (not interchangeable between engines)."
+    },
+    {
+      "title": "Fan Cowl Latches & Opening Sequence",
+      "content": "4 hook-type tension latches at the 6:00 position (identified 1-4, front to back). Opening sequence: 2 - 3 - 1 - 4. Closing sequence: 2 - 1 - 3 - 4."
+    },
+    {
+      "title": "Hold-Open Rods",
+      "content": "2 per cowl: a forward telescoping/self-locking rod (yellow band = locked, red band = unlocked) and an aft fixed-length rod manually connected to the fan case bracket."
+    },
+    {
+      "title": "Power Door Opening System (PDOS)",
+      "content": "An independent, self-contained hydraulic system used to lift/open and lower the fan cowls and thrust reverser halves. Includes 4 control switches, 1 hydraulic power pack, and 4 actuators. Uses hydraulic pressure to lift; gravity to lower. Internal mechanical lock holds the open position."
+    },
+    {
+      "title": "PDOS Interlocking & Wind Limit",
+      "content": "Fan cowls must be opened BEFORE thrust reverser halves; closed AFTER thrust reverser halves. Do not operate PDOS if wind exceeds 30 knots."
+    },
+    {
+      "title": "Thrust Reverser (T/R) Details",
+      "content": "Cascade type. Uses 5000 psi hydraulic pressure to move translating sleeves aft for ground braking only. Chevrons on the exit edges mix bypass air with atmospheric air to decrease noise. When deployed, fan exit air is directed to the sides and forwards; core exhaust continues aft."
+    },
+    {
+      "title": "Engine Anti-Ice (EAI) & Booster Anti-Ice (BAI)",
+      "content": "EAI uses hot compressor bleed air ducted into the inlet cowl lipskin. BAI uses hot core air from the EAI supply duct to prevent ice on the core engine inlet."
+    },
+    {
+      "title": "Accessory Systems",
+      "content": "Two Variable Frequency Starter Generators (VFSG) provide 235V ac electrical power. One Engine-Driven Hydraulic Pump (EDP) provides 5000 psi hydraulic power."
+    },
+    {
+      "title": "FADEC System",
+      "content": "Full Authority Digital Engine Control (FADEC) controls engine response to thrust commands. Provides EICAS indications, fault reporting, and condition monitoring. The T12 sensor sends fan inlet temperature data to the Electronic Engine Control (EEC)."
+    },
+    {
+      "title": "Engine Airflow & Bleed Air",
+      "content": "No external engine air bleeds for aircraft systems (improves SFC). Compressor air is used for internal cooling, bearing sealing, and engine intake anti-ice only."
+    },
+    {
+      "title": "Inlet Hazard Zones",
+      "content": "Idle: 15 ft (4.6 m) forward radius, 6.3 ft (1.9 m) aft of inlet. Takeoff Power: 63 ft (19.2 m) radius, 11 ft (3.4 m) aft of inlet. Increase hazard area by 20% if surface wind exceeds 25 knots or ramp is slippery."
+    },
+    {
+      "title": "Exhaust Hazard Zones",
+      "content": "Idle: 175 ft (53.3 m) behind the exhaust. Takeoff Power: 2100 ft (640.1 m) behind the exhaust."
+    },
+    {
+      "title": "Crosswind Limitations (Engine Operation)",
+      "content": "90 degrees to either side of forward: Maximum 30 knots. 45 degrees to either side of forward: Maximum 15 knots. Wind from behind: Maximum 5 knots."
+    },
+    {
+      "title": "Memory Items & Safety",
+      "content": "Before engine operation, clear area of FOD. Observe variable intake and exhaust blast hazard areas. Use engine entry corridors. Keep non-essential personnel away. Only essential personnel permitted in entry corridors when engine is at ground idle, reverse not selected, and voice communication with flight deck is maintained."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the engine model installed on the B787?",
+      "back": "GEnx-1B series turbofan engine.",
+      "hint": "Think of the manufacturer and series.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the four main cowling components of the GEnx power plant?",
+      "back": "Inlet cowls (2), Fan cowls (4), Thrust Reverser (T/R) assemblies (4).",
+      "hint": "Count the sections from front to back.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the function of the Power Door Opening System (PDOS)?",
+      "back": "An independent hydraulic system used to open fan cowls and thrust reverser halves for maintenance. Gravity closes them.",
+      "hint": "It is a maintenance aid, not a flight control.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the fan diameter of the GEnx-1B engine?",
+      "back": "111 inches (2.8 m).",
+      "hint": "Think of a large, round number.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the approximate bypass ratio of the GEnx-1B?",
+      "back": "Approximately 9.5:1 (varies with RPM).",
+      "hint": "High bypass ratio.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the purpose of the chine on the inboard fan cowl?",
+      "back": "To control airflow.",
+      "hint": "Think of a vortex or flow control device.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the maximum crosswind component for engine operation at 90 degrees to either side of forward?",
+      "back": "30 knots.",
+      "hint": "Direct side wind limit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the sea level static thrust rating for the GEnx-1B64 model?",
+      "back": "67,000 lbs (~64,000 lbs BET).",
+      "hint": "The model number gives a clue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What type of thrust reverser is installed on the GEnx?",
+      "back": "Cascade type.",
+      "hint": "Think of the visible structure when deployed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the inlet hazard zone radius at takeoff power?",
+      "back": "63 ft (19.2 m) radius.",
+      "hint": "Much larger than at idle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What is the function of the T12 sensor?",
+      "back": "Measures fan inlet air temperature and sends data to the Electronic Engine Control (EEC).",
+      "hint": "Temperature sensor at the front.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the weight of an inlet cowl?",
+      "back": "750 lbs (340 kg).",
+      "hint": "Requires a lifting sling.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the correct latch opening sequence for the fan cowls?",
+      "back": "2 - 3 - 1 - 4.",
+      "hint": "Start with the middle latches.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "What is the purpose of the chevrons on the thrust reverser?",
+      "back": "To mix bypass air with atmospheric air to decrease noise.",
+      "hint": "Noise reduction feature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the maximum wind limit from behind for engine operation?",
+      "back": "5 knots.",
+      "hint": "Tailwind limit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the material of the fan cowls?",
+      "back": "Carbon fiber reinforced plastic (composite bonded panels with honeycomb sections).",
+      "hint": "Lightweight composite material.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the function of the Engine Anti-Ice (EAI) system?",
+      "back": "Uses hot compressor bleed air ducted into the inlet cowl lipskin to prevent ice formation.",
+      "hint": "Hot air for ice protection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the weight of a fan cowl?",
+      "back": "150 lbs (68 Kg) per cowl.",
+      "hint": "Much lighter than the inlet cowl.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the Booster Anti-Ice (BAI) system?",
+      "back": "Uses hot core air from the EAI supply duct to prevent ice on the core engine inlet.",
+      "hint": "Protects the core, not the fan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the visual indication that the forward hold-open rod is locked?",
+      "back": "A yellow band is visible.",
+      "hint": "Think of a caution color.",
+      "difficulty": "hard"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA G71 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Inlet hazard zone radius at idle",
+      "value": 4.6,
+      "condition": "Engine at ground idle",
+      "unit": "m"
+    },
+    {
+      "parameter": "Inlet hazard zone radius at takeoff power",
+      "value": 19.2,
+      "condition": "Engine at takeoff power",
+      "unit": "m"
+    },
+    {
+      "parameter": "Inlet hazard zone aft distance at idle",
+      "value": 1.9,
+      "condition": "Engine at ground idle",
+      "unit": "m"
+    },
+    {
+      "parameter": "Inlet hazard zone aft distance at takeoff power",
+      "value": 3.4,
+      "condition": "Engine at takeoff power",
+      "unit": "m"
+    },
+    {
+      "parameter": "Surface wind speed for increased hazard area",
+      "value": 25,
+      "condition": "Surface wind exceeds this value",
+      "unit": "knots"
+    },
+    {
+      "parameter": "Inlet cowl weight",
+      "value": 340,
+      "condition": "For removal/installation requiring lifting sling",
+      "unit": "kg"
+    },
+    {
+      "parameter": "Fan diameter",
+      "value": 2.8,
+      "condition": "Removable for air transport",
+      "unit": "m"
+    },
+    {
+      "parameter": "Bypass ratio",
+      "value": 9.5,
+      "condition": "Approximate, varies with RPM",
+      "unit": "ratio"
+    },
+    {
+      "parameter": "Sea level static thrust (1B-70 model)",
+      "value": 72300,
+      "condition": "For B787-8 and -9",
+      "unit": "lbs"
+    },
+    {
+      "parameter": "Sea level static thrust (1B-54 model)",
+      "value": 57400,
+      "condition": "For B787-8",
+      "unit": "lbs"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "ata": "38",
+  "title": "Water / Waste",
+  "pages": 146,
+  "category": "Airframe Systems",
+  "summary": "<h3>B787 ATA 38 - Water/Waste System Overview</h3>\n<p>The B787 Water/Waste system consists of two main subsystems: the Potable Water System (38-10) and the Waste Water System (38-30). This summary focuses on system architecture, component functions, operational modes, specifications, limitations, and critical interactions with other aircraft systems.</p>\n\n<h3>System Architecture & Control</h3>\n<p>The entire water/waste system is controlled by the Common Core System (CCS) through the Water-Waste Hosted Function located in the Common Computing Resource (CCR) cabinets. This hosted function processes data from sensors and manual inputs to control all motor-operated valves (MOVs) and pumps via Remote Power Distribution Units (RPDUs) and Remote Data Concentrators (RDCs) communicating over CAN bus networks.</p>\n\n<h3>Potable Water System Components</h3>\n<ul>\n<li><strong>Water Tanks (2):</strong> Carbon fiber reinforced plastic (CFRP), unpressurized, located behind the bulk cargo compartment aft wall. Gross capacity: 145 US gallons (549 liters) each. Usable capacity: 135 US gallons (511 liters) each. Total usable: 270 US gallons (1022 liters). Empty weight: 60 lbs (27 kg) each.</li>\n<li><strong>Water Supply Pumps (2):</strong> 115V AC, 360-800 Hz, single phase. Gravity-fed from tanks. Normal output ~30 psi, maximum 40 psi with no flow. Maximum flow rate: 4.5 GPM. One pump operates continuously in FLIGHT mode; pumps alternate each time the system is serviced. Both operate during DRAIN. Pumps are protected from dry running and freezing damage, with thermal cutouts for overhead protection.</li>\n<li><strong>Motor-Operated Valves (6):</strong> 28V DC motors controlled by the Water-Waste Hosted Function. Includes Fill-Drain Valve, Fill-Supply Valve, Vent-Overflow Valve, Forward Drain Valve, Mid Drain Valve, and Aft Drain Valve. All have manual override handles.</li>\n<li><strong>UV Treatment Module:</strong> 115V AC from left main bus via RPDU 21. Uses 2 UV bulbs (LRUs) with photo-sensors. Requires 80-second warm-up delay before Fill-Drain valve opens. Estimated bulb life: 12 months; both bulbs replaced simultaneously. Bulbs contain mercury - proper disposal required.</li>\n<li><strong>Fill Line Strainer:</strong> 125 micron stainless steel, cleanable. Located in Mix Bay.</li>\n<li><strong>Water Heaters:</strong> In-line type at lavatories and galleys.</li>\n<li><strong>Pressure Sensor:</strong> Monitors main distribution line pressure; operates only in FLIGHT mode.</li>\n<li><strong>Level Sensors (2):</strong> Capacitance-type rod sensors. 28V DC from RPDU 41. Data sent via CAN bus and RDC. If one sensor fails, data from remaining sensor is doubled.</li>\n<li><strong>Flow Orifice:</strong> 1 GPM flow rate. Prevents pump cavitation during periods of no demand.</li>\n<li><strong>Lavatory Shutoff Valves:</strong> Manually operated. 3-port, 4-position type (toilet/sink isolation) or 2-port, 2-position type. Normal position: Open.</li>\n<li><strong>Vent Screen:</strong> Mesh screen at vent inlet, prevents foreign object entry.</li>\n</ul>\n\n<h3>System Operation Modes</h3>\n<ul>\n<li><strong>FILL Mode:</strong> Opens Fill-Drain valve after 80-second UV warm-up delay. Fill-Supply valve opens for rapid filling. Pumps do not operate. Indication turns off when \"FILL TO\" level reached.</li>\n<li><strong>DRAIN Mode:</strong> Opens all 4 drain valves. Both pumps operate. Pumps stop 5 minutes after tanks sensed empty. Fill Line Vent Valve opens after ground hose removed to prevent freezing.</li>\n<li><strong>FLIGHT Mode:</strong> Normal circulation. One pump operates continuously. Power removed from motor-operated valves via RPDUs. Pressure sensor active.</li>\n<li><strong>MAINT Mode:</strong> Used with FILL for system flushing.</li>\n</ul>\n\n<h3>Control & Indication</h3>\n<ul>\n<li><strong>Mode Select-Quantity Indication Module:</strong> Located at Potable Water Service Panel. Displays quantity in liters and gallons (LED). Contains FILL, DRAIN, FLIGHT, MAINT, LAMP TEST, and SELECT switches. Powered by Left 28V DC main bus through RPDU.</li>\n<li><strong>Cabin Attendant Panel (CAP):</strong> System status and control interface.</li>\n</ul>\n\n<h3>Specifications Summary</h3>\n<ul>\n<li><strong>System Voltage:</strong> Pumps - 115V AC; Valves - 28V DC</li>\n<li><strong>Pump Output:</strong> ~30 psi normal, 40 psi max, 4.5 GPM max flow</li>\n<li><strong>Flow Orifice:</strong> 1 GPM</li>\n<li><strong>Strainer:</strong> 125 micron, stainless steel, cleanable</li>\n<li><strong>UV Bulb Life:</strong> 12 months estimated</li>\n<li><strong>UV Warm-up:</strong> 80 seconds</li>\n</ul>\n\n<h3>Limitations</h3>\n<ul>\n<li><strong>Servicing Interval:</strong> System must be used or drained and serviced every 3 days</li>\n<li><strong>Pump Load Shedding:</strong> May occur during high electrical load conditions</li>\n<li><strong>System Not Pressurized by Air:</strong> Electric pump provides pressure</li>\n<li><strong>Power Removed from Valves in Flight</strong></li>\n<li><strong>UV Bulb Mercury Content:</strong> Follow proper handling and disposal procedures</li>\n</ul>\n\n<h3>Interactions with Other Systems</h3>\n<ul>\n<li><strong>Electrical System:</strong> Pumps powered by 115V AC via RPDUs; valves by 28V DC via RPDUs. Pump load shedding possible during high demand.</li>\n<li><strong>CCS/CCR:</strong> Water-Waste Hosted Function controls all operations through CDN network.</li>\n<li><strong>Air Conditioning:</strong> Potable water supplies optional humidifiers for flight deck and overhead crew rest.</li>\n<li><strong>Waste System:</strong> Vacuum waste system (38-30) interfaces with water system for toilet flushing.</li>\n</ul>\n\n<h3>Memory Items</h3>\n<p><strong>None specified</strong> for ATA 38 in the provided training material.</p>",
+  "keyPoints": [
+    {
+      "title": "Potable Water System - General",
+      "content": "The system is not pressurized by air. Pressure is provided by electric pumps. It uses a loop supply line with continuous water circulation for temperature and purity. Gravity feeds water from the tanks to the pumps. System control is via the CCS Water-Waste hosted function in CCR cabinets."
+    },
+    {
+      "title": "Potable Water Tanks",
+      "content": "Two unpressurized tanks located below the bulk cargo compartment floor. Each tank has a gross volume of 145 US gallons and a usable volume of 135 US gallons. Total usable capacity is 270 US gallons. Tanks are made of carbon fiber reinforced plastic (CFRP). Empty weight is 60 lbs each."
+    },
+    {
+      "title": "Water Supply Pumps",
+      "content": "Two 115V AC pumps provide system pressure. One pump operates continuously; the other is for redundancy. Both operate during system drain. Pumps are gravity-fed from the tanks. Usual output is ~30 psi, can increase to 40 psi with no flow. Maximum flow rate is 4.5 GPM."
+    },
+    {
+      "title": "Fill Line Strainer",
+      "content": "Located in the Mix Bay (behind the aft wall of the forward cargo compartment). Filters particles 125 microns or larger from the potable water during fill operations. Made of stainless steel and is cleanable."
+    },
+    {
+      "title": "Ultraviolet (UV) Water Treatment Module",
+      "content": "Located in the Mix Bay. Uses UV light to kill bacteria and viruses during fill operations. Powered by L 115V AC main bus through RPDU 21. Has an 80-second warm-up delay after selecting FILL before the fill-drain valve opens. Uses 2 UV bulbs (LRUs) with an estimated life of 12 months. Both bulbs must be replaced at the same time. Bulbs contain mercury - follow proper disposal procedures."
+    },
+    {
+      "title": "Motor-Operated Valves (MOVs)",
+      "content": "Six 28V DC motor-operated valves controlled by the CCS Water-Waste function via RPDUs. Valves: Forward Drain, Mid Drain, Aft Drain, Fill/Drain, Fill/Supply, and Vent/Overflow. In flight, power is removed from these valves. The Fill/Drain and Fill/Supply valves have manual override handles."
+    },
+    {
+      "title": "Fill-Drain Valve",
+      "content": "Motor-operated valve located near the UV module in the Mix Bay. Opens to allow filling, flushing, or draining. During FILL, it opens after the 80-second UV warm-up delay. During FLUSH or DRAIN, it opens immediately. Has a manual override handle."
+    },
+    {
+      "title": "Fill-Supply Valve",
+      "content": "Motor-operated valve located in the ceiling between the waste tanks. Opens during FILL/FLUSH/DRAIN to allow water to bypass the flow orifice for rapid filling. Remains closed during normal pump operation to force water through the flow orifice. Has a manual override handle."
+    },
+    {
+      "title": "Fill Line Vent Valve",
+      "content": "Pressure-controlled valve located in the Mix Bay. Closes during water servicing. Opens when the fill-drain valve is closed and the ground hose is removed to allow residual water to drain, preventing freezing in the service line."
+    },
+    {
+      "title": "Potable Water Flow Orifice",
+      "content": "Located on the right potable water tank at the 12:00 position of the forward segment. Allows a restricted flow of 1 gallon per minute (gpm) to circulate through the pump during periods of no demand to prevent pump cavitation and overheating."
+    },
+    {
+      "title": "System Modes",
+      "content": "Three modes: FILL, DRAIN, and FLIGHT. Mode selection is made at the service panel. The Cabin Attendant Panel (CAP) provides system status and control. The Mode Select-Quantity Indication Module is located at the service panel."
+    },
+    {
+      "title": "Water Heaters & Distribution",
+      "content": "In-line water heaters are located at lavatories and galleys. Water is distributed to: flight deck humidifier (option), overhead crew rest humidifier (option), lavatory sinks and toilets, and galleys."
+    },
+    {
+      "title": "Water Tank Level Sensors",
+      "content": "Capacitance-type rod sensors that measure water quantity in each tank. Data is sent to the Water/Waste hosted function for quantity indication."
+    },
+    {
+      "title": "Pressure Sensor",
+      "content": "Monitors pressure in the main distribution line. Used to control pump operation."
+    },
+    {
+      "title": "Potable Water System Shutoff Valves",
+      "content": "Manually operated valves at each lavatory and galley to isolate water supply for maintenance. Motor-driven shut-off valves are used for air-conditioning humidifiers."
+    },
+    {
+      "title": "Memory Items",
+      "content": "None specified for ATA 38 in the provided material."
+    },
+    {
+      "title": "Waste Water System (38-30)",
+      "content": "Detailed content for ATA 38-30 is not provided in the extracted text. Reference is made only to a Vacuum Waste System in the system diagram."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "How many potable water tanks are on the B787, and what are they made of?",
+      "back": "Two tanks, made of carbon fiber reinforced plastic (CFRP).",
+      "hint": "Material and quantity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What is the total usable capacity of the potable water system?",
+      "back": "270 US gallons (1022 liters). Each tank has 135 usable gallons.",
+      "hint": "Total usable, not gross.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "How is the potable water system pressurized?",
+      "back": "By electric pumps (not by air/bleed pressure).",
+      "hint": "Not pneumatic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of the Fill Line Strainer?",
+      "back": "It filters particles 125 microns or larger from the water during fill operations.",
+      "hint": "Location: Mix Bay.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the warm-up delay for the UV Water Treatment Module before the fill-drain valve opens?",
+      "back": "80 seconds.",
+      "hint": "Time delay after selecting FILL.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the estimated life of the UV bulbs, and what is a critical maintenance warning regarding them?",
+      "back": "12 months. Both bulbs must be replaced at the same time, and they contain mercury (follow proper disposal).",
+      "hint": "Replacement interval and hazard.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc7",
+      "front": "What is the purpose of the Fill-Supply Valve?",
+      "back": "It opens during FILL/FLUSH/DRAIN to allow water to bypass the flow orifice for rapid filling. It is closed during normal pump operation.",
+      "hint": "Bypass valve for servicing.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What is the flow rate of the Potable Water Flow Orifice?",
+      "back": "1 gallon per minute (gpm).",
+      "hint": "Restricted flow rate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the purpose of the Potable Water Flow Orifice?",
+      "back": "It allows a restricted flow of water to circulate through the pump during periods of no demand to prevent pump cavitation and overheating.",
+      "hint": "Protects the pump.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the typical output pressure of a water pump?",
+      "back": "~30 psi, can increase to 40 psi with no flow.",
+      "hint": "Normal operating pressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "How many water pumps are installed, and how do they operate?",
+      "back": "Two pumps. One operates continuously; the other is for redundancy. Both operate during system drain.",
+      "hint": "Normal and drain operation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc12",
+      "front": "What type of sensor is used for water tank quantity indication?",
+      "back": "Capacitance-type rod sensor.",
+      "hint": "Type of level sensor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the function of the Fill Line Vent Valve?",
+      "back": "It releases air from the fill and distribution lines during ground service drain operations. It opens when the fill-drain valve is closed and the ground hose is removed.",
+      "hint": "Prevents freezing in the service line.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc14",
+      "front": "How are the motor-operated valves in the water system powered and controlled?",
+      "back": "Powered by 28V DC motors. Controlled by the Water/Waste hosted function in the CCR cabinets via RPDUs.",
+      "hint": "Voltage and control source.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc15",
+      "front": "What is the power source for the UV Water Treatment Module?",
+      "back": "L 115V AC main bus through RPDU 21.",
+      "hint": "Bus and RPDU.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc16",
+      "front": "What is the function of the manual override handle on the Fill-Drain and Fill-Supply valves?",
+      "back": "Allows manual operation of the valve if electrical power is lost.",
+      "hint": "Backup operation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "Where are the potable water tanks located?",
+      "back": "Behind the bulk cargo compartment aft end wall (unpressurized area).",
+      "hint": "Not in the pressurized cabin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What is the function of the Potable Water System Shutoff Valves at lavatories and galleys?",
+      "back": "Manually operated valves to isolate water supply for maintenance.",
+      "hint": "Isolation for servicing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc19",
+      "front": "What does the pressure sensor in the main distribution line control?",
+      "back": "It is used to control pump operation.",
+      "hint": "Feedback for pump control.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "Are there any Memory Items for ATA 38?",
+      "back": "None identified in the provided material.",
+      "hint": "Check the QRH.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 38 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Fill line strainer mesh size",
+      "value": 125,
+      "condition": "Filters particles during fill operation",
+      "unit": "micron"
+    },
+    {
+      "parameter": "UV bulb warm-up delay",
+      "value": 80,
+      "condition": "After selecting FILL on service panel before fill-drain valve opens",
+      "unit": "seconds"
+    },
+    {
+      "parameter": "UV bulb estimated service life",
+      "value": 12,
+      "condition": "Both bulbs replaced simultaneously",
+      "unit": "months"
+    },
+    {
+      "parameter": "Number of UV bulbs in UV treatment module",
+      "value": 2,
+      "condition": "Line Replaceable Units (LRUs)",
+      "unit": "bulbs"
+    },
+    {
+      "parameter": "Potable water pump supply voltage",
+      "value": 115,
+      "condition": "Continuous circulation pump operation",
+      "unit": "V AC"
+    },
+    {
+      "parameter": "Motor-operated valve supply voltage",
+      "value": 28,
+      "condition": "Controlled by CCS water-waste function via RPDUs",
+      "unit": "V DC"
+    },
+    {
+      "parameter": "Number of potable water tanks",
+      "value": 2,
+      "condition": "Unpressurized, below bulk cargo compartment floor",
+      "unit": "tanks"
+    },
+    {
+      "parameter": "Number of motor-operated valves in potable water system",
+      "value": 7,
+      "condition": "Includes forward, mid, aft drain; fill/drain; fill/supply; vent/overflow; fill line vent",
+      "unit": "valves"
+    }
+  ]
+}

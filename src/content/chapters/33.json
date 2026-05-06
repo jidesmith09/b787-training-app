@@ -1,0 +1,259 @@
+{
+  "ata": "33",
+  "title": "Lights",
+  "pages": 284,
+  "category": "Airframe Systems",
+  "summary": "# B787 ATA 33 (Lights) - Training Summary\n\n## System Overview\n\nThe B787 lighting system is a comprehensive network of LED and HID lighting controlled through the Common Data Network (CDN) and Common Computing Resources (CCR). The system provides illumination for flight deck operations, passenger comfort, exterior visibility, and emergency egress. All lighting is powered by 28V DC from Remote Power Distribution Units (RPDUs) to Power Control Units (PCUs), with emergency lighting powered by independent batteries.\n\n---\n\n## Flight Deck Lighting (ATA 33-10)\n\n### Components\n\n- **Floodlight PCU** (CAN 1 RIGHT) - Controls floodlights for glareshield, aisle stand, and forward instrument panels\n- **Dome Light PCU** (CAN 2 OVERHEAD) - Controls dome and ceiling lights\n- **Miscellaneous Light PCU** (ANALOG) - Controls map lights, task lights, chart lights, worktable lights, floor and footwell lights\n- **Integral Panel Lights** - Instrument panel backlighting\n- **Master Bright Switch** - Override brightness control for displays, panel lights, and floodlights\n\n### Operation\n\n- **CANBUS PCUs** interface with General Area Lighting Control software hosted in CCR cabinets via RDCs 11 and 12\n- **ANALOG PCU** operates with direct analog signals only; **no connection to the CDN**\n- **Pulse Width Modulation (PWM)** controls brightness levels\n- Control software monitors control position data and ambient light data, then sends commands to PCUs\n\n### Key Specifications\n\n| Component | Power Source | Control Type |\n|-----------|--------------|--------------|\n| CANBUS PCUs | 28V DC from RPDUs | PWM via CCR software |\n| ANALOG PCU | 28V DC from RPDUs | Direct analog |\n| Integral Panel Lights | 28V DC via CDN | CCR hosted function |\n\n### Limitations\n\n- **CDN Loss:** Analog task lights operate normally (no CDN dependency)\n- **Towing:** Analog task lights are **not available**\n- **Standby/Battery:** Analog task lights are **not available**\n- **MMEL:** Dispatch permitted with master brightness control inoperative if switch remains off\n- **MMEL:** Dispatch permitted with individual lights or controls inoperative if remaining lighting is sufficient\n\n---\n\n## Passenger Compartment Lighting (ATA 33-20/33-21)\n\n### Components\n\n- **Ceiling Lights** - Indirect lighting above stowage bins (sizes: 12\", 18\", 24\", 36\", 42\", 48\")\n- **Architecture Dome (Door 1)** - Full color decorative valences (four 12\" + two 18\" lights per side)\n- **Architecture Archways (Door 2)** - Full color, all assemblies 12\"\n- **Sidewall Lights** - Below stowage bins (24\", 36\", 42\", 48\")\n- **Galley Area Lights** - Cross-aisle/galley area, white bright/dim or full color\n\n### Operation\n\n- Controlled via **Cabin Attendant Panel (CAP)** menu\n- **CSSC (Cabin Services System Controller)** sets control parameters\n- Control path: CAP → CZU → CSSC → lights\n- **Scenes** - Programmed sequences (fixed or changing intensity/color) modified through Lighting Data Base (LDB)\n\n### Power\n\n- All cabin area lights: **115V AC from RPDUs**\n\n### Limitations\n\n- Low/no output from LED **not monitored** - visual inspection required\n- Interface/major continuity faults may show message\n- No status messages for individual light failures\n- **MMEL:** Dispatch permitted with individual lights inoperative if crew can perform duties\n\n---\n\n## Reading Lights (ATA 33-23)\n\n### Components\n\n- LED assembly with slot, bezel/lens retainer, lens, tab, lever\n- White light only\n\n### Control Path\n\n- Passenger switch (PSU/IFE) → CSSC → CZU → PSM → reading light ON\n- Also controllable from CAP\n\n### Power\n\n- **115V AC from PSM**\n\n### Adjustment Procedure\n\n1. Push switch ON, verify light\n2. Turn black locking lever counterclockwise to unlock\n3. Aim light correctly\n4. Turn lever clockwise to lock\n\n**CAUTION:** Do not apply excessive force - may damage panel clips or wire bundle\n\n---\n\n## Lavatory Call Lights (ATA 33-25)\n\n### Components\n\n- **Lavatory Call Light** - Above door on external wall\n- **Call Switch** - Inside lavatory below counter\n\n### Functions\n\n- **Call** - Activated by internal switch\n- **Occupied** - Illuminates when door locked\n- **Reset** - Clears call indication\n\n### Signal Paths\n\n- **Call:** Call switch → CSS → Exterior call light & Master call light modules\n- **Occupied:** Door locked switch → RDC → CDN → CSSC → CDN → RDC → Light\n- Crew indications sent to Master Call Modules and CAP menu\n\n---\n\n## Galley Lights (ATA 33-27)\n\n### Components\n\n- **Galley Area Lights** - Ceiling panel, LED, white (bright/dim) and full color\n- **Galley Work Lights** - Galley insert, LED, white only\n\n### Switch Positions\n\n- **OFF** - Light is off\n- **DIM** - Less than full brightness (white)\n- **BRT** - Full brightness (white)\n- **AUTO** - Scene controlled by CAP cabin lighting menu\n\n### Power\n\n- **115V AC from RPDUs**\n\n---\n\n## Exterior Lighting (ATA 33-40 Series)\n\n### Wing Illumination (33-41)\n\n- Illuminates wing leading edge and engine nacelles\n- Used for ice inspection and wing visibility\n\n### Landing, Runway Turnoff, and Taxi Lights (33-42)\n\n- **Landing Lights** - Nose, left, right positions\n- **Runway Turnoff Lights** - Illumination for turns\n- **Taxi Lights** - Ground maneuvering\n- Controls on overhead panel: LANDING, RUNWAY TURNOFF, TAXI\n\n### Position Lights (33-43)\n\n- Navigation lights: red (left), green (right), white (tail)\n- Steady illumination for aircraft identification/direction\n\n### Anti-Collision Lights (33-44)\n\n- Red flashing beacon lights (upper/lower)\n- White strobe lights on wingtips/tail\n- Controls: BEACON, STROBE on overhead panel\n\n### Logo Lights (33-45)\n\n- Illuminates airline logo on vertical stabilizer\n- Controlled from overhead panel\n\n### Control Architecture\n\n- **CCR1-RIGHT** (STA263 WL181 RBL16) and **CCR1-LEFT** (STA321 WL137 LBL15) host the Exterior Lighting application\n- **GPM-R6, GPM-L4, GPM-R2, GPM-L3** run the hosted function\n\n---\n\n## Emergency Lighting (ATA 33-50)\n\n### Power Source\n\n- Battery-powered (independent of normal electrical system)\n- Automatically activates on loss of normal power\n\n### Components\n\n- Emergency exit signs\n- Floor proximity lighting (egress path)\n- Emergency light units with integral batteries\n- **Wireless Emergency Lighting System (WELS)** activates backup lights\n\n### Operation\n\n- Automatic activation on power loss\n- Manual activation from flight deck\n- Duration meets regulatory requirements for evacuation\n\n---\n\n## Crew Rest Lighting\n\n### Components\n\n- Area lights, Reading lights, Night lights, Stair lights\n- Backup lights, Exit signs, Lavatory-occupied signs\n\n### Control Path\n\n- Switch panel → RDC → CDN → CSSC → PSM → Light\n- Backup lights activated by WELS when normal power lost\n- Stair lights, night lights, and exit signs come on automatically when power available\n\n---\n\n## Memory Items\n\n**No specific memory items identified for ATA 33 Lights system.**\n\n---\n\n## Key Limitations Summary\n\n1. **LED low/no output NOT monitored** - visual inspection mandatory\n2. **No status messages** for individual light failures\n3. **MMEL:** Dispatch permitted if crew duties unaffected\n4. **Replace entire module** on failure (no component-level repair)\n5. **Analog lights unavailable** during towing or on standby/battery\n6. **Use correct tool** for reading light panel access (COM-8893)\n7. **Do not over-force** panels or light assemblies\n\n---\n\n## Important Training Notes\n\n1. All flight deck lights are solid-state LEDs\n2. CANBUS PCUs communicate with CCR cabinets via RDCs 11 and 12\n3. ANALOG PCU has no CCR software interface\n4. Exterior lights use both LED and HID technology\n5. Emergency lighting is battery-powered for independence from aircraft power\n6. Cabin scenes can be modified through Lighting Data Base (LDB) software loads\n7. CSSC configuration includes: color tone, brightness presets, fixed or time-changing scenes, flight deck door dimming, depressurization override, oxygen deploy override, and crown temperature limit overrides\n\n---\n\n**FOR TRAINING PURPOSES ONLY**",
+  "keyPoints": [
+    {
+      "title": "General System Architecture & Power",
+      "content": "All flight deck lights are solid-state LEDs. Power is 28V DC from RPDUs to PCUs. Control is via the Common Data Network (CDN) through Core Network and CCR cabinets. Emergency lighting is battery-powered for independence from aircraft power."
+    },
+    {
+      "title": "Flight Deck PCU Types & Control",
+      "content": "There are three PCUs: Floodlight PCU (CAN 1 RIGHT), Dome Light PCU (CAN 2 OVERHEAD), and Miscellaneous PCU (ANALOG). CANBUS PCUs interface with General Area Lighting Control software in CCR cabinets via RDCs 11 & 12. The ANALOG PCU has direct analog control with no CCR interface."
+    },
+    {
+      "title": "Flight Deck Light Types",
+      "content": "Includes floor lights, work area lights, floodlights (aisle stand, glareshield, forward panels), dome/ceiling lights, integral panel lights (backlighting), task/chart lights, and storm lights (reduced brightness for night ops)."
+    },
+    {
+      "title": "Master Bright Switch (33-14-00)",
+      "content": "Controls panel and display brightness with a single control. Located on the overhead instrument panel. Push (center) to enable/disable; rotate to control brightness when enabled. A white dot above a switch indicates it is controlled by MASTER BRIGHT. MMEL: Dispatch permitted if inoperative, provided switch remains off."
+    },
+    {
+      "title": "Integral Panel Lights (33-13-00)",
+      "content": "Controlled by switches on P5, P8, and Captain/FO FWD PANEL BRIGHTNESS panels. Switches send signals via CDN to CCR cabinets. A hosted function in CCR sends brightness signals back via CDN to the panels. Panels receive power from an RPDU."
+    },
+    {
+      "title": "Analog Lights (33-14-10 / 33-14-11)",
+      "content": "Components: Map, task, chart, worktable, floor & footwell lights. Controlled by analog switch inputs to the Analog PCU. The Miscellaneous Light PCU is located near the captain's right rudder pedal. It operates with analog signals only; no connection to CDN. Power: 28V DC from RPDUs. Limitations: Not available during towing or on standby/battery."
+    },
+    {
+      "title": "Entry Area Lights (33-20-00)",
+      "content": "LED modules with lens in ceiling panels at flight deck entry, door entry areas, and lavatories. Work lights powered by 115V AC from RPDUs. Controlled via CAP menu (direct area, threshold, entry area lights). CSSC software sets control parameters. Limitation: Low/no output from LED not monitored; visual inspection required."
+    },
+    {
+      "title": "Exterior Lights Overview",
+      "content": "Includes Wing Illumination (ice inspection), Landing/Runway Turnoff/Taxi Lights (nose, left, right positions), Position Lights (red left, green right, white tail), Anti-Collision (red beacon upper/lower, white strobes), Logo Light (vertical stabilizer), and Exterior Passenger Door Viewing Lighting. Controls on overhead panel."
+    },
+    {
+      "title": "Emergency Lighting (33-50)",
+      "content": "Battery-powered, independent of normal electrical system. Automatically activates on loss of normal power. Components: Emergency exit signs, floor proximity lighting (egress path), emergency light units with integral batteries. Manual activation available from flight deck. Duration meets regulatory requirements for evacuation."
+    },
+    {
+      "title": "Key Specifications & Failure Notes",
+      "content": "Flight Deck CANBUS PCUs: 28V DC, PWM via CCR software. Flight Deck ANALOG PCU: 28V DC, direct analog. Exterior Lights: 28V DC, panel switches. Emergency Lights: Battery, automatic/manual. No specific memory items or limitations identified for ATA 33. No status messages for analog light failures."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the primary power source for the B787 flight deck lighting system?",
+      "back": "28V DC from Remote Power Distribution Units (RPDUs) to Power Control Units (PCUs).",
+      "hint": "Think about the voltage and the distribution units.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the three types of Power Control Units (PCUs) used for flight deck lights?",
+      "back": "1. Floodlight PCU (CANBUS)\n2. Dome Light PCU (CANBUS)\n3. Miscellaneous Light PCU (Analog)",
+      "hint": "Two use a digital network, one uses direct analog signals.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc3",
+      "front": "How does the Common Data Network (CDN) control the integral panel lights?",
+      "back": "Switches send signals via the CDN to the Common Computing Resources (CCR) cabinets. A panel lighting hosted function in the CCR sends brightness signals back on the CDN to the integral light panels.",
+      "hint": "The signal goes to the CCR, gets processed, and then returns.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc4",
+      "front": "What is the function of the MASTER BRIGHT switch on the overhead panel?",
+      "back": "It controls both panel and display brightness with a single control. Push to enable/disable, rotate to control brightness when enabled.",
+      "hint": "It is a single control for multiple brightness settings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the MMEL limitation for the Master Bright switch?",
+      "back": "Dispatch is permitted with the master brightness control inoperative, provided the switch remains off.",
+      "hint": "The switch must be in a specific position for dispatch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc6",
+      "front": "Name four types of lights controlled by the Analog Power Control Unit (PCU).",
+      "back": "Map lights, Task lights, Chart lights, and Worktable lights.",
+      "hint": "These are typically individual crewmember work lights.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc7",
+      "front": "What is a key operational difference between the Analog PCU and the CANBUS PCUs?",
+      "back": "The Analog PCU has no connection to the Common Data Network (CDN). It operates with analog signals only.",
+      "hint": "One type is completely independent of the CDN.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc8",
+      "front": "What happens to the analog task lights if the Common Data Network (CDN) is lost?",
+      "back": "They operate normally, as they have no CDN dependency.",
+      "hint": "Think about the independence of the analog system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc9",
+      "front": "Are analog task lights available during towing or on standby/battery power?",
+      "back": "No, they are not available during towing or on standby/battery power.",
+      "hint": "These are specific operational limitations.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What is the MMEL limitation for individual analog lights or their controls?",
+      "back": "Dispatch is permitted if remaining lighting is sufficient and the flight crew accepts.",
+      "hint": "It depends on crew acceptance and remaining light levels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc11",
+      "front": "What type of bulbs are used for the flight deck lights?",
+      "back": "Solid-state LEDs.",
+      "hint": "This is a modern, energy-efficient technology.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc12",
+      "front": "What is the power source for the emergency lighting system?",
+      "back": "Battery power, independent of the normal aircraft electrical system.",
+      "hint": "It must work even if all other power is lost.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc13",
+      "front": "What is the purpose of the wing illumination light system (ATA 33-41)?",
+      "back": "To illuminate the wing leading edge and engine nacelles for ice inspection and wing visibility.",
+      "hint": "Think about icing conditions and ground checks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc14",
+      "front": "What are the three main types of lights in the Landing, Runway Turnoff, and Taxi Light system (ATA 33-42)?",
+      "back": "Landing Lights, Runway Turnoff Lights, and Taxi Lights.",
+      "hint": "These are all used during approach, landing, and ground maneuvering.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What are the colors and positions of the navigation (position) lights?",
+      "back": "Red on the left wing, green on the right wing, and white on the tail.",
+      "hint": "Standard aviation color coding for direction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc16",
+      "front": "What are the two types of anti-collision lights on the B787?",
+      "back": "Red flashing beacon lights (upper/lower) and white strobe lights (wingtips/tail).",
+      "hint": "One is red, one is white, and they flash.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "How are the passenger entry area lights controlled?",
+      "back": "Via the Cabin Assignment Panel (CAP) menu. The Cabin Services System Computer (CSSC) software sets the control parameters.",
+      "hint": "Think about the cabin management system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc18",
+      "front": "What is a limitation regarding the monitoring of LED lights in the entry area?",
+      "back": "Low or no output from an LED module is not monitored; visual inspection is required.",
+      "hint": "The system cannot detect a failed LED, only a major fault.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the MMEL limitation for entry area lights?",
+      "back": "Dispatch is permitted with individual lights inoperative.",
+      "hint": "This is a permissive limitation for non-essential lights.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc20",
+      "front": "What is the purpose of the Logo Light system (ATA 33-45)?",
+      "back": "To illuminate the airline logo on the vertical stabilizer.",
+      "hint": "It's for branding and visibility on the tail.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 33 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Flight Deck PCU Power Input",
+      "value": "28",
+      "condition": "Normal operation",
+      "unit": "VDC"
+    },
+    {
+      "parameter": "Exterior Light Power Input",
+      "value": "28",
+      "condition": "Normal operation",
+      "unit": "VDC"
+    },
+    {
+      "parameter": "Emergency Light Power Source",
+      "value": "Battery",
+      "condition": "Loss of normal aircraft power",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Flight Deck Light Type",
+      "value": "LED",
+      "condition": "All flight deck lights",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Exterior Light Type (Primary)",
+      "value": "LED",
+      "condition": "Position, anti-collision, logo lights",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Exterior Light Type (Secondary)",
+      "value": "HID",
+      "condition": "Landing, taxi, runway turnoff lights",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Flight Deck Brightness Control Method",
+      "value": "PWM",
+      "condition": "CANBUS PCUs controlled via CCR software",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Flight Deck PCU Control Interface",
+      "value": "CANBUS",
+      "condition": "Floodlight, Dome Light PCUs",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Flight Deck PCU Control Interface (Analog)",
+      "value": "Analog",
+      "condition": "Miscellaneous PCU (non-CANBUS lights)",
+      "unit": "N/A"
+    },
+    {
+      "parameter": "Master Bright Switch MMEL Limitation",
+      "value": "Inoperative",
+      "condition": "Dispatch permitted if switch remains OFF",
+      "unit": "N/A"
+    }
+  ]
+}

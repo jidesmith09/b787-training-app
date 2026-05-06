@@ -1,0 +1,253 @@
+{
+  "ata": "26",
+  "title": "Fire Protection",
+  "pages": 143,
+  "category": "Airframe Systems",
+  "summary": "Here is the training summary for B787 ATA 26 (Fire Protection), structured as requested.\n\n---\n\n<h3>B787 ATA 26: Fire Protection – Training Summary</h3>\n\n<p>This summary covers the B787 Fire Protection system, including detection and extinguishing for the engines, APU, cargo compartments, and other critical areas. The system is highly automated, utilizing the Common Core System (CCS) for processing and annunciation.</p>\n\n<h3>System Overview</h3>\n<p>The B787 Fire Protection system is divided into several sub-systems: Propulsion (Engine & APU), Cargo Compartment, Wheel Well, and Cabin (Lavatories & Crew Rests). Detection is primarily accomplished using thermistor-based fire/overheat loops and smoke detectors. Extinguishing is achieved via Halon bottles for propulsion and cargo areas. The system provides both visual and aural warnings to the flight crew.</p>\n\n<h3>Components & Operation</h3>\n\n<ul>\n    <li><strong>Propulsion Fire Protection System (PFPS):</strong> A software function within the CCS. It monitors engine and APU fire detection loops, processes signals to determine fire or overheat conditions, and controls the fire switch lights and handle unlock mechanism.</li>\n    <li><strong>Main Engine Data Concentrator (MEDC):</strong> Located in each engine strut. It receives analog signals from the engine fire detector elements and the Duct Leak Overheat Detection System (DLODS) sensor, converts them to digital data, and sends them to the Remote Data Concentrator (RDC). It is a 2-channel unit (A & B) for redundancy.</li>\n    <li><strong>Remote Data Concentrator (RDC):</strong> Receives digital data from the MEDC and other sources, placing it onto the Common Data Network (CDN) for use by the PFPS and other aircraft systems.</li>\n    <li><strong>Engine Fire Detector Assemblies:</strong> Located in the engine nacelle and strut zones (Zone 1, 2, 3, and Strut). Each assembly contains two sensing elements (Loop A & B) using a thermistor core that decreases resistance as temperature rises. The system uses <strong>AND logic</strong>; both loops must detect a condition to generate a warning.</li>\n    <li><strong>Duct Leak Overheat Detection System (DLODS):</strong> A dual-element detector located on the upper fan case (Zone 1) to detect hot air leaks from the Engine Anti-Ice (EAI) ducting.</li>\n    <li><strong>APU Fire Detectors:</strong> Located in the APU compartment, using the same dual-loop, AND logic principle as the engine detectors.</li>\n    <li><strong>Cargo Fire Protection System (CFPS):</strong> A CCS function for detecting and extinguishing fires in the forward and aft cargo compartments. Uses smoke detectors and Halon extinguishing bottles.</li>\n    <li><strong>Wheel Well Fire Detection System (WWFDS):</strong> Detects fires in the main landing gear wheel wells using thermal sensors.</li>\n    <li><strong>Smoke Detectors:</strong> Located in lavatories and crew rest compartments for cabin fire detection.</li>\n    <li><strong>Halon Fire Extinguishing Bottles:</strong> Two bottles (BTL 1 & BTL 2) are available for engine and APU fire extinguishing. Each bottle has two squib-actuated outlets, allowing discharge to either engine or the APU. The bottles are pressurized with dry nitrogen to 825-850 psig at 70°F (21°C).</li>\n    <li><strong>Engine Fire Switch (P8 Panel):</strong> The pilot's primary control. Pulling the switch arms the squibs and shuts down the engine (fuel, hydraulics, bleed air). Rotating the switch fires the selected bottle. The switch is normally locked and is electrically unlocked by a fire signal.</li>\n    <li><strong>Fuel Control Switch:</strong> Placing this switch to CUTOFF shuts down the engine and also unlocks the associated fire handle.</li>\n</ul>\n\n<h3>Operation & Modes</h3>\n<ul>\n    <li><strong>Detection:</strong> The system continuously monitors all protected areas. A fire or overheat condition triggers Master Warning/Caution lights, aural alerts, and EICAS messages.</li>\n    <li><strong>Extinguishing Modes:</strong>\n        <ul>\n            <li><strong>Engines:</strong> Manual only. The pilot must pull and rotate the fire switch.</li>\n            <li><strong>APU:</strong> Manual or automatic. In <strong>UNATTENDED MODE</strong>, the APU bottle will automatically discharge if a fire is detected.</li>\n            <li><strong>Cargo Compartments:</strong> Manual or automatic.</li>\n            <li><strong>Lavatories:</strong> Automatic only.</li>\n        </ul>\n    </li>\n    <li><strong>Fire vs. Overheat Indication:</strong> A fire condition generates a <strong>Warning</strong> (Master Warning lights, fire bell, red EICAS message, illuminated fire switch). An overheat condition generates a <strong>Caution</strong> (Master Caution lights, beeper, amber EICAS message). The fire switch does <strong>not</strong> illuminate for an overheat.</li>\n</ul>\n\n<h3>Specifications & Limitations</h3>\n<ul>\n    <li><strong>Temperature Thresholds (Engine Zones):</strong>\n        <ul>\n            <li><strong>DLODS (Zone 1):</strong> Overheat at 229°F (109°C).</li>\n            <li><strong>Zone 1 (AGB):</strong> Overheat at 400°F (204°C); Fire at 472°F (244°C).</li>\n            <li><strong>Zone 2 (Core):</strong> Overheat at 413°F (212°C); Fire at 515°F (268°C).</li>\n            <li><strong>Zone 3 (Aft Core):</strong> Overheat at 820°F (438°C); Fire at 931°F (499°C).</li>\n            <li><strong>Strut:</strong> Overheat at 800°F (427°C); Fire at 909°F (487°C).</li>\n        </ul>\n    </li>\n    <li><strong>Single Loop Operation:</strong> If one detection loop fails, the system will still provide a warning using single-loop logic, but this is less reliable. An associated EICAS caution message (e.g., <strong>DET FIRE LOOP A ENG L</strong>) will be displayed.</li>\n    <li><strong>MEDC Dispatch Limitations:</strong> If MEDC Channel A is inoperative, dispatch is permitted provided Channel B operates normally on both engines. Repairs must be made within 3 flight days.</li>\n    <li><strong>Fire Bottle Pressure:</strong> Normal pressure is 825-850 psig at 70°F (21°C). The safety relief disc bursts between 1815 and 2015 psig at 160°F (71°C).</li>\n</ul>\n\n<h3>Interactions</h3>\n<ul>\n    <li><strong>With Electrical System:</strong> The MEDC and fire detection loops are powered by the aircraft's DC electrical system. The fire extinguishing squibs are powered by the battery bus for reliability.</li>\n    <li><strong>With Fuel System:</strong> Pulling the engine fire switch or moving the fuel control switch to CUTOFF closes the engine and spar fuel valves, isolating the engine from the fuel supply.</li>\n    <li><strong>With Bleed Air System:</strong> Pulling the engine fire switch also closes the engine bleed air valve to prevent the spread of smoke or fire.</li>\n    <li><strong>With Hydraulic System:</strong> Pulling the engine fire switch closes the engine-driven pump (EDP) shutoff valve to isolate the hydraulic system from the engine.</li>\n    <li><strong>With Common Core System (CCS):</strong> The PFPS and CFPS are software functions within the CCS, which processes all detection signals and generates the appropriate crew alerts and system commands.</li>\n</ul>",
+  "keyPoints": [
+    {
+      "title": "Study Required",
+      "content": "Review chapter summary thoroughly."
+    }
+  ],
+  "images": [],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the Propulsion Fire Protection System (PFPS)?",
+      "back": "A function within the Common Core System (CCS) that monitors engine and APU fire detection channels for fire, overheat, and faults. It controls the engine fire switch lights and unlocks the fire handle.",
+      "hint": "Think of it as the 'brain' that processes fire detection data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the two main components in the data path from engine fire detectors to the PFPS?",
+      "back": "1. Main Engine Data Concentrator (MEDC): Receives analog signals from detectors and converts to digital. 2. Remote Data Concentrator (RDC): Receives digital data from MEDC and sends it to the PFPS via the Common Data Network (CDN).",
+      "hint": "MEDC then RDC.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc3",
+      "front": "What is the Duct Leak Overheat Detection System (DLODS) sensor and where is it located?",
+      "back": "A dual-element detector located in the fan compartment (Zone 1) on the upper fan case, adjacent to the Engine Anti-Ice (EAI) duct. It detects hot air leaks from the EAI ducting.",
+      "hint": "It's specific to the EAI duct, not general engine fire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the extinguishing modes for the engines, APU, lavatories, and cargo compartments?",
+      "back": "- Engines: Manual only\n- APU: Manual or automatic (auto in unattended mode)\n- Lavatories: Automatic only\n- Cargo Compartments: Manual or automatic",
+      "hint": "Think about which areas might be unattended.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc5",
+      "front": "What is the difference in flight deck indications between a fire and an overheat condition?",
+      "back": "Fire: Master Warning lights, fire aural bell, EICAS Warning message, engine fire switch and fuel control switch illuminate.\nOverheat: Master Caution light, aural beeper, EICAS Caution message. Engine fire switches and fuel control switches do NOT illuminate.",
+      "hint": "Warning vs Caution; bell vs beeper; switches illuminate only for fire.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc6",
+      "front": "What is the overheat and fire temperature threshold for the DLODS sensor (Zone 1)?",
+      "back": "Overheat: 229°F (109°C). There is no separate fire threshold for the DLODS sensor.",
+      "hint": "This is the lowest overheat threshold in the engine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the overheat and fire thresholds for the Zone 1 (AGB) fire detector?",
+      "back": "Overheat: 400°F (204°C)\nFire: 472°F (244°C)",
+      "hint": "Zone 1 is the fan/AGB area.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc8",
+      "front": "What are the overheat and fire thresholds for the Zone 2 (Left/Right Core) fire detectors?",
+      "back": "Overheat: 413°F (212°C)\nFire: 515°F (268°C)",
+      "hint": "Zone 2 is the core engine area.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc9",
+      "front": "What are the overheat and fire thresholds for the Zone 3 Aft Core detector?",
+      "back": "Overheat: 820°F (438°C)\nFire: 931°F (499°C)",
+      "hint": "This is the hottest zone in the engine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc10",
+      "front": "What are the overheat and fire thresholds for the Zone 3 Lower Bifurcation detector?",
+      "back": "Overheat: 588°F (309°C)\nFire: 662°F (350°C)",
+      "hint": "Lower bifurcation is cooler than the aft core.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc11",
+      "front": "What are the overheat and fire thresholds for the Strut (Pylon) fire detector?",
+      "back": "Overheat: 800°F (427°C)\nFire: 909°F (487°C)",
+      "hint": "The strut is hot due to bleed air and engine proximity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc12",
+      "front": "How does the engine fire detector assembly work?",
+      "back": "It contains two sensing elements (Loop A and Loop B) with a thermistor core. As temperature increases, the thermistor resistance decreases. The PFPS monitors this resistance. Normally, both loops must detect the condition (AND logic) to generate a warning.",
+      "hint": "Thermistor = resistance decreases with heat; AND logic for warning.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc13",
+      "front": "What does the DISCH light indicate on a fire bottle?",
+      "back": "It illuminates amber when the bottle has discharged (the squib has fired and agent has been released).",
+      "hint": "Discharged = agent released.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc14",
+      "front": "What does the BOTTLE ARMED light indicate?",
+      "back": "It indicates the squib is armed and ready to fire (the fire switch has been pulled).",
+      "hint": "Armed = ready to fire, not yet fired.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc15",
+      "front": "What happens when you pull the engine fire switch?",
+      "back": "It arms the squibs and shuts down the engine (fuel, hydraulics, bleed air, generator). Rotating the switch fires the selected bottle.",
+      "hint": "Pull = shut down & arm; Rotate = discharge agent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc16",
+      "front": "What is a squib?",
+      "back": "An electrically initiated explosive device that, when fired, opens the fire bottle to discharge the extinguishing agent.",
+      "hint": "It's the 'trigger' that opens the bottle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc17",
+      "front": "What is unique about the APU fire bottle discharge in unattended mode?",
+      "back": "In unattended mode, the APU fire bottle will automatically discharge if a fire is detected. This is different from the engine, which requires pilot action.",
+      "hint": "Automatic vs manual.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fc18",
+      "front": "What EICAS messages would you see for an engine fire?",
+      "back": "Warning: FIRE ENG L or FIRE ENG R\nCaution: OVERHEAT ENG L/R, DET FIRE ENG L/R\nStatus: DET FIRE LOOP A ENG L, DET FIRE LOOP B ENG L",
+      "hint": "Warning for fire, caution for overheat or detector faults.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fc19",
+      "front": "What is the function of the Cargo Fire Protection System (CFPS)?",
+      "back": "A function for cargo compartment fire detection and extinguishing.",
+      "hint": "It's a system, not a physical component.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fc20",
+      "front": "Where are smoke detectors located on the B787?",
+      "back": "In lavatories and crew rests.",
+      "hint": "Think about areas where people might be present or where fires could start unnoticed.",
+      "difficulty": "easy"
+    }
+  ],
+  "questions": [],
+  "troubleshooting": {
+    "title": "ATA 26 Troubleshooting",
+    "scenarios": []
+  },
+  "limitations": [
+    {
+      "parameter": "Strut (Pylon) Fire Detector Overheat Threshold",
+      "value": 800,
+      "condition": "Strut (Pylon Floor) - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Strut (Pylon) Fire Detector Fire Limit",
+      "value": 909,
+      "condition": "Strut (Pylon Floor) - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Lower Aft Core, Left Aft Core, Right Aft Core (LPT case) Overheat Threshold",
+      "value": 740,
+      "condition": "LPT case area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Lower Aft Core, Left Aft Core, Right Aft Core (LPT case) Fire Limit",
+      "value": 850,
+      "condition": "LPT case area - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Lower Bifurcation Overheat Threshold",
+      "value": 400,
+      "condition": "Lower Bifurcation area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Lower Bifurcation Fire Limit",
+      "value": 528,
+      "condition": "Lower Bifurcation area - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "DLODS Sensor (EAI Duct) Overheat Threshold",
+      "value": 229,
+      "condition": "Fan compartment (Zone 1) - Duct leak overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 1 (AGB) Fire Detector Overheat Threshold",
+      "value": 400,
+      "condition": "Accessory Gearbox area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 1 (AGB) Fire Detector Fire Limit",
+      "value": 472,
+      "condition": "Accessory Gearbox area - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 2 (Left/Right Core) Fire Detector Overheat Threshold",
+      "value": 413,
+      "condition": "Core engine area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 2 (Left/Right Core) Fire Detector Fire Limit",
+      "value": 515,
+      "condition": "Core engine area - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 3 (Aft Core) Fire Detector Overheat Threshold",
+      "value": 820,
+      "condition": "Aft core area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 3 (Aft Core) Fire Detector Fire Limit",
+      "value": 931,
+      "condition": "Aft core area - Fire detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 3 (Lower Bifurcation) Fire Detector Overheat Threshold",
+      "value": 588,
+      "condition": "Lower bifurcation area - Overheat detection",
+      "unit": "°F"
+    },
+    {
+      "parameter": "Zone 3 (Lower Bifurcation) Fire Detector Fire Limit",
+      "value": 662,
+      "condition": "Lower bifurcation area - Fire detection",
+      "unit": "°F"
+    }
+  ]
+}
