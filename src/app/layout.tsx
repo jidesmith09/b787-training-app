@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import AIStudyBuddy from "@/components/ai/AIStudyBuddy";
 
 export const metadata: Metadata = {
   title: "B787 Type Training",
@@ -25,7 +26,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <AIStudyBuddy />
+      </body>
     </html>
   );
 }

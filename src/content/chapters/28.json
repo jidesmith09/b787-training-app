@@ -140,6 +140,111 @@
       "back": "The provided text does not specify a memory item for ATA 28. However, a common memory item is: If an engine fuel leak is suspected, the first action is to close the respective engine fuel shutoff valve.",
       "hint": "Think of the most critical fuel system emergency.",
       "difficulty": "hard"
+    },
+    {
+      "id": "fx1",
+      "front": "Describe the B787 fuel system architecture regarding engine feed and center tank usage.",
+      "back": "The B787 uses a two-tank system: left and right main tanks for engine feed, and a center tank for additional fuel. Each engine is fed exclusively from its respective main tank via two DC-powered ejector pumps (primary) and one AC-powered boost pump (standby). The center tank has no direct engine feed; it uses two AC-powered transfer pumps to move fuel to the main tanks, and can only be emptied through this transfer.",
+      "hint": "Think about how fuel gets from the center tank to the engines.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx2",
+      "front": "Why does the B787 lack a fuel return system, and what operational impact does this have?",
+      "back": "The B787 eliminates the fuel return system to reduce fuel heating and simplify plumbing. Unused fuel is not returned to the tanks, which means fuel temperature management relies more on the fuel/oil heat exchangers and the engine's fuel metering unit. This design reduces weight and maintenance but requires careful monitoring of fuel temperature in cold conditions.",
+      "hint": "Consider thermal management and system simplification.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the automatic fuel trim (fuel balancing) system on the B787, including activation conditions and limits.",
+      "back": "The automatic fuel trim system maintains lateral balance by transferring fuel between the left and right main tanks via the crossfeed valve. It activates only in flight when the center tank is empty. The system keeps imbalance within 200 kg (440 lbs). If imbalance exceeds this threshold, the crossfeed valve opens and a transfer pump moves fuel to the lighter side until balance is restored.",
+      "hint": "It only works when the center tank is empty and in flight.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx4",
+      "front": "What are the primary and standby fuel pumps for each engine, and what are their power sources?",
+      "back": "Each engine's main tank has two primary DC-powered ejector pumps and one standby AC-powered boost pump. The ejector pumps use motive flow from the engine-driven pump to create suction and are the normal feed source. The AC boost pump provides backup pressure if the ejector pumps fail or during low fuel conditions.",
+      "hint": "DC for primary, AC for standby.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx5",
+      "front": "Describe the fuel jettison system on the B787, including limitations and operational procedures.",
+      "back": "Fuel jettison is possible only from the main tanks. Center tank fuel must first be transferred to the mains. The jettison rate is approximately 1,200 kg/min (2,645 lbs/min) per side. Jettison nozzles are located on the wingtips. The system is used to reduce landing weight and is controlled via the fuel jettison panel. It cannot be used on the ground.",
+      "hint": "Only main tanks can jettison; center must be transferred first.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "How is the APU fueled on the B787, and what redundancy exists?",
+      "back": "The APU is normally fed from the left main tank. If the left main tank is low or the left ejector pumps fail, the APU can draw fuel from the right main tank via the crossfeed valve. The APU fuel pump is DC-powered and located in the left main tank.",
+      "hint": "Left main is primary; crossfeed provides backup.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx7",
+      "front": "What are the indications of a center tank transfer pump failure, and what actions should the crew take?",
+      "back": "A center tank transfer pump failure is indicated by a FUEL CTR L or R PUMP message on EICAS, along with low pressure lights. The crew should attempt to use the remaining pump if available. If both fail, center tank fuel cannot be transferred, and the aircraft must land with center tank fuel remaining. The crew should also monitor fuel imbalance and consider crossfeed operations if needed.",
+      "hint": "Look for EICAS messages and low pressure lights.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx8",
+      "front": "Explain the fuel quantity indicating system on the B787, including its components and accuracy.",
+      "back": "The fuel quantity system uses capacitance-type probes in each tank to measure fuel level and density. The system provides total fuel quantity and individual tank quantities on EICAS. Accuracy is within ±1% of total fuel. The system also includes a densitometer for temperature compensation. Fuel quantity is displayed in kilograms or pounds.",
+      "hint": "Capacitance probes and densitometers are key.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx9",
+      "front": "What is the purpose of the fuel crossfeed valve, and when is it used?",
+      "back": "The crossfeed valve allows fuel to flow between the left and right main tanks. It is used for fuel balancing (automatic or manual), to supply fuel to both engines from one tank in case of a pump failure, or to feed the APU from the right tank. It is a motor-operated valve controlled by the fuel management system.",
+      "hint": "It connects the two main tanks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx10",
+      "front": "Describe the fuel system's response to a single engine failure in flight.",
+      "back": "If one engine fails, the operating engine continues to draw fuel from its respective main tank. The crossfeed valve can be opened to allow the failed engine's tank to supply the operating engine, but this is not automatic. The center tank transfer pumps continue to operate if fuel remains. The crew must manage fuel balance and consider jettison if needed.",
+      "hint": "Crossfeed allows fuel from the failed engine's tank to be used.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx11",
+      "front": "What are the fuel temperature limitations and monitoring requirements on the B787?",
+      "back": "Fuel temperature is monitored by sensors in the main tanks. The minimum fuel temperature for operation is -54°C (-65°F) for Jet A and -47°C (-53°F) for Jet A1. If fuel temperature approaches these limits, the crew must increase speed or descend to warmer air. The fuel/oil heat exchangers help maintain temperature. There is no fuel heater on the B787.",
+      "hint": "No fuel heater; rely on heat exchangers and flight conditions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx12",
+      "front": "How does the B787 fuel system handle fuel imbalance beyond 200 kg?",
+      "back": "If imbalance exceeds 200 kg (440 lbs) and the center tank is empty, the automatic fuel trim system activates. The crossfeed valve opens, and a transfer pump in the heavier tank moves fuel to the lighter tank. The system continues until balance is restored. If automatic system fails, the crew can manually transfer fuel using the crossfeed and pump controls.",
+      "hint": "Automatic correction occurs above 200 kg imbalance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx13",
+      "front": "What are the indications and actions for a fuel filter bypass on the B787?",
+      "back": "A fuel filter bypass is indicated by a FUEL FILTER BYPASS message on EICAS. This occurs when the filter is clogged, allowing unfiltered fuel to the engine. The crew should monitor engine parameters and consider landing at the nearest suitable airport if the condition persists. The filter has a bypass valve that opens at a preset differential pressure.",
+      "hint": "EICAS message and potential engine performance issues.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx14",
+      "front": "Explain the role of the fuel/oil heat exchanger (FOHE) in the B787 fuel system.",
+      "back": "The FOHE uses engine oil to heat fuel, preventing ice formation in the fuel system and improving combustion efficiency. It also cools the engine oil. The FOHE is located on each engine and is part of the fuel metering unit. It is critical in cold weather operations to maintain fuel temperature above freezing.",
+      "hint": "Heats fuel with engine oil to prevent icing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx15",
+      "front": "What is the procedure for fuel transfer from the center tank to the main tanks in normal operation?",
+      "back": "In normal operation, the center tank transfer pumps (L and R) automatically transfer fuel to the respective main tanks when the main tank quantity drops below a preset level (typically 2,000 kg). The transfer continues until the center tank is empty or the main tanks are full. The crew can manually override this via the fuel management panel.",
+      "hint": "Automatic transfer based on main tank level.",
+      "difficulty": "hard"
     }
   ],
   "questions": [

@@ -140,6 +140,111 @@
       "back": "On the 787-8/9, it shows 'TRUCK ACTUATOR' information. On the 787-10, it shows 'SEMI LEVER GEAR' information.",
       "hint": "Think about the different MLG systems.",
       "difficulty": "hard"
+    },
+    {
+      "id": "fx1",
+      "front": "Describe the normal landing gear retraction and extension system on the B787. How does it differ from conventional hydraulic systems?",
+      "back": "The B787 uses a fully electric actuation system for normal gear retraction and extension. The LGCIU commands Gear Actuation Motors (GAMs) to move the gear via mechanical linkages. There is no hydraulic pressure involved in normal gear operation. This differs from conventional aircraft that use hydraulic actuators powered by the aircraft hydraulic system.",
+      "hint": "Think 'More Electric Aircraft' (MEA) concept.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx2",
+      "front": "What are the power supply sources for the two LGCIUs? What happens if one LGCIU fails?",
+      "back": "LGCIU 1 is powered by the Left Main AC Bus (via AC Bus 1). LGCIU 2 is powered by the Right Main AC Bus (via AC Bus 2). If one LGCIU fails, the remaining unit continues to control all gear functions, but redundancy is lost. A failure is indicated by an EICAS message and the associated LGCIU light on the overhead panel.",
+      "hint": "Each LGCIU is on a separate main AC bus.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the emergency gear extension procedure and its mechanical principle.",
+      "back": "The emergency gear extension is a gravity drop system. Pulling the guarded EMER GEAR EXTENSION handle mechanically releases the uplock hooks and door latches via cables. The gear free-falls and locks into the down position due to gravity and aerodynamic forces. No electrical or hydraulic power is required. The handle must be pulled fully and held until the gear is confirmed down and locked.",
+      "hint": "No power needed. It's a purely mechanical release.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx4",
+      "front": "Describe the nose wheel steering (NWS) system architecture. What are the two steering modes and their limits?",
+      "back": "NWS is electrically controlled and hydraulically actuated. It has two modes: Low Speed (max ±78° via tiller) and High Speed (max ±4° via rudder pedals). The transition from Low to High Speed mode occurs automatically at 60 knots groundspeed. The system uses a steering control module and feedback sensors.",
+      "hint": "Tiller for tight turns, pedals for runway centerline tracking.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx5",
+      "front": "How does the B787 brake system differ from traditional hydraulic brake systems?",
+      "back": "The B787 uses an electric brake actuation system (EBA). Each brake has an electric brake actuator (EBA) that applies clamping force to the carbon brake discs. There is no hydraulic brake system. The system is controlled by the Brake System Control Unit (BSCU) and provides anti-skid, auto-brake, and parking brake functions.",
+      "hint": "No brake hydraulic lines. Each brake has its own electric motor.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx6",
+      "front": "What is the purpose of the Landing Gear Control and Interface Unit (LGCIU)? How many are there?",
+      "back": "The LGCIU controls and monitors all landing gear functions: retraction, extension, door sequencing, and position indication. There are two independent LGCIUs (LGCIU 1 and 2) providing redundancy. Each LGCIU receives inputs from proximity sensors and controls the GAMs and door actuators.",
+      "hint": "The 'brain' of the landing gear system.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx7",
+      "front": "What indications do you have on the overhead panel for landing gear status?",
+      "back": "The overhead panel has three landing gear position indicator lights (green for down and locked, red for in transit or unsafe). There are also LGCIU 1 and LGCIU 2 fault lights. The EMER GEAR EXTENSION handle is located on the overhead panel, guarded, and colored red/yellow.",
+      "hint": "Green = safe, Red = unsafe/in transit.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx8",
+      "front": "What is the function of the Gear Actuation Motor (GAM)? How many are there?",
+      "back": "The GAM is an electric motor that drives the mechanical linkage to retract or extend a landing gear strut. There is one GAM per gear (nose, left main, right main). Each GAM is commanded by the active LGCIU and includes a brake to hold the gear in the retracted position.",
+      "hint": "One motor per gear leg.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx9",
+      "front": "Describe the landing gear door sequencing during retraction and extension.",
+      "back": "During retraction: doors open, gear retracts, doors close. During extension: doors open, gear extends and locks, doors close. The LGCIU controls the sequence using proximity sensors to ensure proper timing and prevent damage. If a door fails to close, an EICAS message is generated.",
+      "hint": "Doors must open before gear moves, and close after.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx10",
+      "front": "What is the parking brake system on the B787? How is it set and released?",
+      "back": "The parking brake is an electric system that applies the brakes via the EBA units. It is set by pulling the parking brake handle on the center pedestal. It is released by pushing the handle in. The system uses a separate electric motor to hold the brake pressure. An EICAS message indicates when the parking brake is set.",
+      "hint": "Electric, not hydraulic. Handle on center pedestal.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx11",
+      "front": "What happens if the landing gear is selected UP but one gear fails to retract?",
+      "back": "If a gear fails to retract, the LGCIU will detect the discrepancy via proximity sensors. The LGCIU will stop the retraction sequence and generate an EICAS message (e.g., L/G GEAR NOT RETRACTED). The gear will remain extended or partially retracted. The crew must follow the QRH procedure, which may include recycling the gear or performing an emergency extension.",
+      "hint": "The system stops and alerts the crew.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx12",
+      "front": "What is the purpose of the nose wheel steering (NWS) disconnect mechanism?",
+      "back": "The NWS disconnect mechanism allows the nose wheel to caster freely during towing or if the steering system fails. It is typically a mechanical pin or lever that disconnects the steering actuator from the nose gear. This prevents damage during towing and allows the gear to align with the runway during a steering failure.",
+      "hint": "Allows free castering for towing or failure.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx13",
+      "front": "How does the B787 auto-brake system work? What are the available deceleration rates?",
+      "back": "The auto-brake system is controlled by the BSCU. It automatically applies brakes after landing or during a rejected takeoff (RTO). Available deceleration rates are typically LO, MED, and MAX (for RTO). The system uses wheel speed sensors and inertial reference to maintain the selected rate. It disarms automatically after landing or when the pilot applies manual brakes.",
+      "hint": "LO, MED, MAX. RTO uses MAX.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx14",
+      "front": "What is the function of the proximity sensors in the landing gear system?",
+      "back": "Proximity sensors are used to detect the position of the landing gear (up/down), doors (open/closed), and uplock hooks. They provide digital signals to the LGCIU, which uses this information to control the sequencing and provide position indication to the crew. They are solid-state and highly reliable.",
+      "hint": "They tell the LGCIU where everything is.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx15",
+      "front": "What is the procedure if the landing gear cannot be extended normally?",
+      "back": "If normal extension fails, the crew should attempt an alternate extension using the EMER GEAR EXTENSION handle. This mechanically releases the uplocks and allows gravity drop. If that also fails, the crew must follow the QRH for a manual gear extension (if available) or prepare for a gear-up landing. The QRH provides specific steps based on the failure mode.",
+      "hint": "First step: pull the EMER GEAR EXTENSION handle.",
+      "difficulty": "Hard"
     }
   ],
   "questions": [

@@ -140,6 +140,111 @@
       "back": "It cools the PECS coolant. The insert is a spacer that allows ram air to flow into the PECS HX.",
       "hint": "It cools a liquid used for electronics.",
       "difficulty": "hard"
+    },
+    {
+      "id": "fx1",
+      "front": "What is the primary source of compressed air for the B787 air conditioning system, and how does it differ from previous Boeing models?",
+      "back": "The primary source is four electrically driven Cabin Air Compressors (CACs), two per pack. Unlike previous Boeing models that use engine bleed air, the B787 eliminates bleed air for air conditioning, relying on electric compression.",
+      "hint": "Think electric vs. pneumatic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx2",
+      "front": "Describe the role of the ozone converter in each B787 air conditioning pack.",
+      "back": "Each pack has a catalytic ozone converter that removes ozone from the compressed outside air before it enters the Air Cycle Machine (ACM). This prevents ozone from entering the cabin and protects downstream components.",
+      "hint": "Catalytic reaction.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx3",
+      "front": "How many temperature control zones does the B787 have, and what controls the temperature in each?",
+      "back": "There are seven independent zones: Flight Deck, Forward, Mid, Aft cabin, and three cargo compartments. Each zone has a dedicated trim air valve that modulates hot air from the packs to achieve the desired temperature.",
+      "hint": "Count the zones: 4 cabin + 3 cargo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx4",
+      "front": "Explain the function of the recirculation fans in the B787 air conditioning system.",
+      "back": "There are four recirculation fans (two per pack bay). They filter and recirculate cabin air back through the system, reducing the demand on the CACs by up to 50% and improving cabin humidity retention.",
+      "hint": "Reduce CAC load.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx5",
+      "front": "What happens if one of the two Cabin Air Compressors (CACs) in a pack fails?",
+      "back": "The remaining CAC in that pack can increase its speed to maintain adequate airflow. The system is designed for redundancy; a single CAC failure does not degrade cabin pressurization or cooling significantly, though pack capacity may be slightly reduced.",
+      "hint": "Redundancy in design.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "How does the B787 air conditioning system handle smoke or fume events in the cabin?",
+      "back": "The system can be set to 'Smoke Clearance' mode, which commands the CACs to full flow, opens the outflow valves to increase ventilation, and recirculation fans may be turned off to prevent recirculating contaminated air.",
+      "hint": "Full flow, open outflow.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx7",
+      "front": "What is the purpose of the Air Cycle Machine (ACM) in each B787 pack?",
+      "back": "The ACM is an air-to-air heat exchanger and turbine system that cools the compressed air from the CACs. It expands the air through a turbine, dropping its temperature significantly, and uses ram air as a heat sink.",
+      "hint": "Expansion cooling.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx8",
+      "front": "Describe the normal operating state of the two air conditioning packs in flight.",
+      "back": "Both packs are normally operating continuously. There is no 'standby' pack. Each pack provides conditioned air to its respective zone (left pack for flight deck and forward cabin; right pack for mid and aft cabin), with crossfeed capability.",
+      "hint": "Both always on.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx9",
+      "front": "What electrical power sources drive the Cabin Air Compressors (CACs)?",
+      "back": "Each CAC is powered by a dedicated Variable Frequency Starter Generator (VFSG) on the engine or APU. Specifically, CAC 1 and 2 are powered by the left engine VFSG, and CAC 3 and 4 by the right engine VFSG. The APU can power all four if needed.",
+      "hint": "VFSG from engines or APU.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx10",
+      "front": "How does the B787 maintain cabin pressure without bleed air?",
+      "back": "The CACs compress outside air to the required cabin pressure, which is then regulated by two digital Cabin Pressure Controllers (CPCs) and outflow valves. The system is entirely electric, eliminating pneumatic bleed air dependency.",
+      "hint": "Electric compression.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx11",
+      "front": "What is the function of the trim air valves in the B787 air conditioning system?",
+      "back": "Trim air valves modulate hot air from the packs into each of the seven temperature zones to fine-tune the temperature. They are electrically actuated and controlled by the zone controllers to maintain set temperatures.",
+      "hint": "Zone temperature adjustment.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx12",
+      "front": "Explain the cooling process within a B787 air conditioning pack from CAC output to cabin delivery.",
+      "back": "Compressed air from the CACs passes through an ozone converter, then a primary heat exchanger (cooled by ram air), then into the ACM where it is further cooled by expansion through a turbine. A secondary heat exchanger may also be used. The cold air is then mixed with recirculated air before distribution.",
+      "hint": "Ozone converter → heat exchangers → ACM turbine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx13",
+      "front": "What redundancy is provided for the Cabin Pressure Controllers (CPCs)?",
+      "back": "There are two digital CPCs, one active and one standby. If the active CPC fails, the standby automatically takes over without any crew action. Each CPC can control both outflow valves independently.",
+      "hint": "Dual digital controllers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx14",
+      "front": "How does the B787 air conditioning system optimize humidity in the cabin?",
+      "back": "By using recirculation fans to recirculate cabin air, the system retains more moisture compared to 100% fresh air systems. Additionally, the CACs can be modulated to reduce airflow slightly during low-demand phases, further improving humidity retention.",
+      "hint": "Recirculation retains moisture.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx15",
+      "front": "What is the impact of a dual CAC failure in one pack on cabin pressurization?",
+      "back": "If both CACs in one pack fail, that pack is inoperative. The remaining pack can still maintain cabin pressurization and cooling, but at a reduced capacity. The system may automatically increase the speed of the remaining CACs and optimize airflow distribution to maintain safe conditions.",
+      "hint": "Single pack operation.",
+      "difficulty": "hard"
     }
   ],
   "questions": [

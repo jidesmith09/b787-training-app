@@ -140,6 +140,111 @@
       "back": "Stores hydraulic fluid under pressure for emergency or peak demand use.",
       "hint": "Think of a device that stores energy in the form of pressurized fluid.",
       "difficulty": "medium"
+    },
+    {
+      "id": "fx1",
+      "front": "How many hydraulic systems does the B787 have, and what are their primary power sources?",
+      "back": "Three independent systems: Left, Center, and Right. Left and Right each have one EMP and one EDP. Center has two EMPs and no EDP.",
+      "hint": "Think 'L-C-R' and the number of pumps per system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx2",
+      "front": "What is the backup hydraulic power source in the B787 if both engines fail?",
+      "back": "The EMPs can be powered by the APU generator or battery power (via the electrical system). There is no RAT or pneumatic-driven hydraulic pump.",
+      "hint": "No RAT or pneumatics—rely on electrics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx3",
+      "front": "Describe the cooling method for the B787 EMPs.",
+      "back": "EMPs are cooled by the hydraulic fluid flowing through them. There is no separate cooling system; fluid circulation removes heat.",
+      "hint": "Fluid is both power and coolant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx4",
+      "front": "How are the hydraulic reservoirs pressurized in the B787?",
+      "back": "Each reservoir is pressurized by bleed air from the pneumatic system, typically at 50 psi.",
+      "hint": "Pneumatic system provides the pressure.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx5",
+      "front": "What happens if the Left hydraulic system loses all fluid?",
+      "back": "The Left system's EMP and EDP will fail. Affected systems include left engine thrust reverser, left landing gear, and some flight control actuators (e.g., left aileron, left elevator). Other systems may still operate via Center and Right.",
+      "hint": "Consider which actuators are dual-fed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "Explain the variable-speed, variable-displacement operation of the B787 EMP.",
+      "back": "The EMP motor speed and pump displacement are electronically controlled to match demand. When no flow is needed, the pump de-strokes to near-zero displacement, reducing power consumption and heat generation.",
+      "hint": "Only runs when needed—efficient.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx7",
+      "front": "What is the purpose of the hydraulic system shutoff valve (SOV)?",
+      "back": "The SOV isolates the EDP from the system, typically for maintenance or in case of a leak. It is electrically controlled and located in the EDP supply line.",
+      "hint": "Isolates pump from system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx8",
+      "front": "How does the B787 hydraulic system provide redundancy for flight controls?",
+      "back": "Each primary flight control surface (e.g., aileron, elevator, rudder) has two or three hydraulic actuators from different systems (e.g., Left and Center for left elevator). Loss of one system still allows control via the remaining actuators.",
+      "hint": "Multiple actuators per surface.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx9",
+      "front": "What is the normal operating pressure of the B787 hydraulic system?",
+      "back": "The normal operating pressure is 5,000 psi (345 bar).",
+      "hint": "Higher than many older aircraft (3,000 psi).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx10",
+      "front": "Describe the hydraulic fluid type used in the B787 and its key property.",
+      "back": "The B787 uses Skydrol LD-4 or equivalent phosphate ester-based fluid. It is fire-resistant and has low density for weight savings.",
+      "hint": "Purple fluid, fire-resistant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx11",
+      "front": "What is the function of the hydraulic system accumulator?",
+      "back": "The accumulator stores pressurized fluid to dampen pressure surges, provide emergency pressure for short-duration operations (e.g., brake release), and maintain system pressure when pumps are not running.",
+      "hint": "Stores energy, smooths flow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx12",
+      "front": "How is the Center hydraulic system powered differently from Left and Right?",
+      "back": "The Center system has two EMPs and no EDP. It relies entirely on electric power, providing redundancy if both engines fail.",
+      "hint": "All electric, no engine-driven pump.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx13",
+      "front": "What happens if a hydraulic leak is detected in one system?",
+      "back": "The system can be isolated by shutting off the affected pump(s) via the flight deck switches. The remaining systems continue to operate, and the leak does not affect them due to system independence.",
+      "hint": "Isolate and continue with other systems.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx14",
+      "front": "Explain the role of the hydraulic system in landing gear operation.",
+      "back": "The landing gear is hydraulically actuated (retraction/extension) and typically powered by the Left and Center systems. Gear doors and nose wheel steering also use hydraulic power.",
+      "hint": "Gear uses two systems for redundancy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx15",
+      "front": "What is the significance of the 5,000 psi operating pressure in the B787 hydraulic system?",
+      "back": "Higher pressure allows smaller-diameter actuators and tubing, reducing weight and improving efficiency. It also enables higher power density for flight control and landing gear systems.",
+      "hint": "Smaller components, less weight.",
+      "difficulty": "hard"
     }
   ],
   "questions": [
@@ -421,6 +526,42 @@
       "explanation": "The primary/demand role alternates based on the calendar day (odd/even).",
       "difficulty": "medium",
       "realWorldExample": "On an odd day, C1 is primary; on an even day, C2 is primary."
+    },
+    {
+      "0": "1",
+      "1": "0",
+      "2": "%",
+      "3": " ",
+      "4": "N",
+      "5": "2",
+      "id": "x1"
+    },
+    {
+      "0": "1",
+      "1": "5",
+      "2": "%",
+      "3": " ",
+      "4": "N",
+      "5": "2",
+      "id": "x2"
+    },
+    {
+      "0": "2",
+      "1": "0",
+      "2": "%",
+      "3": " ",
+      "4": "N",
+      "5": "2",
+      "id": "x3"
+    },
+    {
+      "0": "3",
+      "1": "0",
+      "2": "%",
+      "3": " ",
+      "4": "N",
+      "5": "2",
+      "id": "x4"
     }
   ],
   "troubleshooting": {

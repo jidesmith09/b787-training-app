@@ -140,6 +140,111 @@
       "back": "The First Officer's unit has a different cam with a centering detent to compensate for thermal expansion.",
       "hint": "This is a design difference to account for environmental effects.",
       "difficulty": "hard"
+    },
+    {
+      "id": "fx1",
+      "front": "Describe the difference between the B787's C* (C-star) control law and a traditional g-command system.",
+      "back": "C* blends pitch rate and normal acceleration (g) commands. At low speeds, it acts more like a pitch rate command for precise attitude control. At high speeds, it transitions to a g-command for structural protection and consistent feel. A traditional g-command system commands load factor directly, whereas C* provides a smoother, speed-dependent response.",
+      "hint": "Think of blending two inputs: one for low-speed handling, one for high-speed protection.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx2",
+      "front": "What happens to the B787's flight controls if all three Primary Flight Computers (PFCs) fail?",
+      "back": "If all three PFCs fail, the system reverts to Direct Law via the Remote Electronic Units (REUs). In Direct Law, sidestick inputs directly command surface position with no augmentation, turn coordination, or yaw damping. Protections like stall prevention and overspeed protection are lost. The flight deck will display 'DIRECT LAW' on the PFD.",
+      "hint": "No computers left to process laws—just raw stick to surface.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the purpose and operation of the 'Sidestick Priority Lockout' feature on the B787.",
+      "back": "The Sidestick Priority Lockout prevents dual, opposing inputs from causing control confusion. When one pilot presses and holds their sidestick priority switch, the other sidestick is electrically locked out (its inputs are ignored). The active pilot sees 'PRIORITY LEFT' or 'PRIORITY RIGHT' on the PFD. The locked-out sidestick can be overridden by the active pilot releasing their switch or the other pilot pressing their own priority switch.",
+      "hint": "It's a one-pilot-only control feature, not a push-to-talk.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx4",
+      "front": "What is the B787's 'Automatic Slat Extension' (ASE) system, and at what angle of attack does it activate?",
+      "back": "ASE automatically extends the slats from 0° to 10° (or from 10° to 20° if already extended) when the angle of attack exceeds a threshold (typically around 12-15 units, depending on configuration). This improves stall margin without pilot action. The flight deck displays 'AUTOMATIC SLAT EXTENSION' on the EICAS. It is independent of the flap lever position.",
+      "hint": "It's a safety net for high AOA, not a normal flap schedule.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx5",
+      "front": "How does the B787's rudder system differ from traditional cable-operated systems in terms of redundancy and feel?",
+      "back": "The B787's rudder is fully fly-by-wire with no mechanical cables. Pilot pedal inputs are sensed by force transducers, which send electrical signals to the PFCs and then to the Rudder Remote Electronic Unit (RREU). The system has triplex-redundant actuators and a backup hydraulic accumulator for emergency operation. Feel is provided by a spring cartridge and artificial feel unit, not by aerodynamic forces.",
+      "hint": "No cables—just force sensors and electronics.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "What is the function of the 'Yaw Damper' on the B787, and how is it integrated with the flight control laws?",
+      "back": "The yaw damper provides automatic rudder inputs to damp Dutch roll oscillations and coordinate turns. It is part of the normal control law and operates through the PFCs. The yaw damper can be manually disengaged via a switch on the overhead panel, but it automatically re-engages if the aircraft exceeds certain bank angles or sideslip limits. It is not a separate mechanical system but a software function.",
+      "hint": "It's a software function, not a separate box.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx7",
+      "front": "Describe the B787's 'Flap Load Relief' system and when it activates.",
+      "back": "Flap Load Relief automatically retracts the flaps from 30° to 25° (or from 25° to 20°) if the aircraft exceeds a certain airspeed (typically around 200-210 knots, depending on configuration). This prevents structural overload. The system is automatic and does not require pilot action. The flap lever position remains unchanged, and the flaps will re-extend when speed decreases below the threshold.",
+      "hint": "It protects the flaps from overspeed, not the pilot.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx8",
+      "front": "What are the 'Spoiler Panels' on the B787 used for, and how many are there per wing?",
+      "back": "There are 8 spoiler panels per wing (total 16). They serve multiple functions: roll augmentation (differential spoiler deflection), speed braking (symmetrical deflection), ground spoilers (full deflection on landing or rejected takeoff), and lift dumping. They are controlled by the PFCs and actuated by hydraulic power.",
+      "hint": "They do more than just slow you down.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx9",
+      "front": "Explain the 'Alternate Law' mode on the B787 and list the protections that are lost compared to Normal Law.",
+      "back": "Alternate Law is a degraded control law that activates after certain failures (e.g., loss of one PFC, invalid air data). It provides reduced functionality. Protections lost include: turn coordination, yaw damping, high-speed protection, and low-speed (stall) protection. The aircraft remains flyable but with less automation. The PFD displays 'ALTERNATE LAW'.",
+      "hint": "Less automation, more pilot workload.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx10",
+      "front": "What is the purpose of the 'Sidestick Disconnect' button on the B787?",
+      "back": "The Sidestick Disconnect button (located on the center pedestal) is used to mechanically disconnect the two sidesticks from each other in the event of a jam or malfunction. This allows each pilot to move their sidestick independently. It does not affect the electrical control logic but breaks the mechanical coupling between the sticks.",
+      "hint": "It's for mechanical jams, not electrical issues.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx11",
+      "front": "How does the B787's 'Stabilizer Trim' system work, and what are the primary and secondary modes?",
+      "back": "The stabilizer trim is electrically controlled and hydraulically actuated. Primary mode uses the PFCs to command trim based on airspeed and configuration (automatic trim). Secondary mode uses a manual switch on the control wheel to command trim directly, bypassing the PFCs. There is also a mechanical backup using a manual crank in the cockpit for emergency operation.",
+      "hint": "Automatic in normal mode, manual in backup.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx12",
+      "front": "What is the 'Flap/Slat Electronic Unit' (FSEU) and its role in the B787 flight control system?",
+      "back": "The FSEU controls and monitors the flap and slat systems. It receives commands from the PFCs and controls the hydraulic motors that drive the flap and slat actuators. It also monitors position, asymmetry, and overspeed conditions, and provides fault detection and annunciation. There are two FSEUs for redundancy.",
+      "hint": "It's the brain for the flaps and slats.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx13",
+      "front": "Describe the 'Rudder Trim' system on the B787 and how it is reset.",
+      "back": "Rudder trim is electrically controlled and hydraulically actuated. It is adjusted via a switch on the center pedestal. The trim position is displayed on the EICAS. To reset the rudder trim to neutral, the pilot can use the switch or press the 'RUD TRIM RESET' button, which automatically returns the rudder to neutral position.",
+      "hint": "It's electric, not manual.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fx14",
+      "front": "What is the 'Aileron Droop' feature on the B787, and when does it activate?",
+      "back": "Aileron Droop is a feature where the ailerons automatically deflect downward (droop) when the flaps are extended. This increases the wing camber and improves lift at low speeds, enhancing takeoff and landing performance. It is controlled by the PFCs and is synchronized with flap extension.",
+      "hint": "It's not a malfunction—it's designed to help at low speeds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx15",
+      "front": "How does the B787's 'Flight Control System' handle a dual hydraulic system failure?",
+      "back": "The B787 has three hydraulic systems (Left, Center, Right). If two systems fail, the remaining system can still power critical flight controls (e.g., one aileron, one elevator, rudder, and some spoilers). The PFCs will reconfigure control laws to optimize available surfaces. The aircraft remains controllable but with reduced performance and increased pilot workload.",
+      "hint": "Redundancy keeps you flying, but with limits.",
+      "difficulty": "hard"
     }
   ],
   "questions": [
@@ -421,6 +526,96 @@
       "explanation": "The Krueger flap is located between the inboard slat and the engine pylon on each wing.",
       "difficulty": "hard",
       "realWorldExample": "The Krueger flap extends to improve airflow over the wing during takeoff and landing."
+    },
+    {
+      "0": "H",
+      "1": "i",
+      "2": "g",
+      "3": "h",
+      "4": " ",
+      "5": "S",
+      "6": "p",
+      "7": "e",
+      "8": "e",
+      "9": "d",
+      "10": " ",
+      "11": "P",
+      "12": "r",
+      "13": "o",
+      "14": "t",
+      "15": "e",
+      "16": "c",
+      "17": "t",
+      "18": "i",
+      "19": "o",
+      "20": "n",
+      "id": "x1"
+    },
+    {
+      "0": "B",
+      "1": "a",
+      "2": "n",
+      "3": "k",
+      "4": " ",
+      "5": "A",
+      "6": "n",
+      "7": "g",
+      "8": "l",
+      "9": "e",
+      "10": " ",
+      "11": "P",
+      "12": "r",
+      "13": "o",
+      "14": "t",
+      "15": "e",
+      "16": "c",
+      "17": "t",
+      "18": "i",
+      "19": "o",
+      "20": "n",
+      "id": "x2"
+    },
+    {
+      "0": "S",
+      "1": "t",
+      "2": "a",
+      "3": "l",
+      "4": "l",
+      "5": " ",
+      "6": "P",
+      "7": "r",
+      "8": "o",
+      "9": "t",
+      "10": "e",
+      "11": "c",
+      "12": "t",
+      "13": "i",
+      "14": "o",
+      "15": "n",
+      "id": "x3"
+    },
+    {
+      "0": "L",
+      "1": "o",
+      "2": "a",
+      "3": "d",
+      "4": " ",
+      "5": "F",
+      "6": "a",
+      "7": "c",
+      "8": "t",
+      "9": "o",
+      "10": "r",
+      "11": " ",
+      "12": "L",
+      "13": "i",
+      "14": "m",
+      "15": "i",
+      "16": "t",
+      "17": "i",
+      "18": "n",
+      "19": "g",
+      "id": "x4"
     }
   ],
   "troubleshooting": {

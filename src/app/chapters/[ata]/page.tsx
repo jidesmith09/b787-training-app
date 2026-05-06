@@ -40,7 +40,7 @@ import {
 } from "lucide-react";
 import { cn, getAtaLabel } from "@/lib/utils";
 import { ChapterContent } from "@/lib/types";
-import ElexSystemDiagram from "@/components/systems/ElexSystemDiagram";
+import ReactFlowSystemDiagram from "@/components/systems/ReactFlowDiagram";
 
 function parseSummaryHTML(html: string) {
   const sections: { id: string; title: string; content: string; icon: string }[] = [];
@@ -449,11 +449,27 @@ export default function ChapterPage() {
                 ))}
 
                 {/* Interactive diagram */}
-                {ata === "24" && (
+              {/* Interactive system diagram */}
+              {(() => {
+                const systemMap: Record<string, string> = {
+                  "24": "electrical", "28": "fuel", "29": "hydraulic",
+                  "21": "air", "26": "fire", "27": "flight_controls",
+                  "32": "landing_gear", "G70": "powerplant", "G71": "powerplant",
+                  "G72": "powerplant", "G73": "powerplant", "G74": "powerplant",
+                  "G75": "powerplant", "G76": "powerplant", "G77": "powerplant",
+                  "G78": "powerplant", "G79": "powerplant", "G80": "powerplant",
+                };
+                const type = systemMap[ata] || null;
+                return type ? (
                   <div className="animate-fade-in">
-                    <ElexSystemDiagram />
+                    <ReactFlowSystemDiagram
+                      title={content.title}
+                      ata={ata}
+                      systemType={type as "electrical" | "fuel" | "hydraulic" | "air" | "fire" | "flight_controls" | "landing_gear" | "powerplant" | "generic"}
+                    />
                   </div>
-                )}
+                ) : null;
+              })()}
 
                 {/* Inline illustrations */}
                 {content.images && content.images.length > 0 && (

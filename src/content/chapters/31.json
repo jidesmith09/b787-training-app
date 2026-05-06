@@ -195,9 +195,140 @@
       "back": "1. Align (combiner not properly aligned), 2. Stow (combiner stowed), and 3. Analog light sensor data.",
       "hint": "These signals tell the projector the status of the combiner.",
       "difficulty": "hard"
+    },
+    {
+      "id": "fx1",
+      "front": "Describe the relationship between the Common Core System (CCS) and the EICAS display on the B787.",
+      "back": "EICAS is not a standalone computer; it is a software application hosted on the Integrated Modular Avionics (IMA) platform of the CCS cabinets. The CCS processes aircraft sensor data and generates the EICAS display images, which are then sent to the Display Units (DUs) via the ARINC 664 network.",
+      "hint": "Think of EICAS as an 'app' running on the main avionics computer.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx2",
+      "front": "What is the primary difference between a 'Warning' and a 'Caution' on B787 EICAS in terms of required pilot action?",
+      "back": "A Warning (red) requires immediate crew action to protect life or the aircraft. A Caution (amber) requires immediate crew awareness and subsequent action, but not necessarily instantaneous response. An Advisory (amber) provides information only with no required action.",
+      "hint": "Consider the urgency and the color red vs. amber.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the function of the 'EICAS Display Select Panel' on the aft overhead panel.",
+      "back": "The EICAS Display Select Panel allows the crew to manually select which EICAS page is displayed on the lower DUs. Options include: ENGINE (primary), STATUS (system status), SYSTEMS (synoptics), MAINT (maintenance data), and FUEL (fuel summary).",
+      "hint": "It's the panel used to change the lower DU display from the default engine page.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx4",
+      "front": "On the B787, what is the minimum recording duration for the Cockpit Voice Recorder (CVR) and Flight Data Recorder (FDR)?",
+      "back": "The combined CVR/FDR unit records a minimum of 25 hours of flight data and 2 hours of cockpit audio. This exceeds older regulatory requirements.",
+      "hint": "Think of the 'black box' in the tail cone.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx5",
+      "front": "What is the purpose of the Quick Access Recorder (QAR) on the B787?",
+      "back": "The QAR is a removable, solid-state recorder that stores a high-fidelity copy of flight data for airline maintenance and operational analysis (e.g., FOQA programs). It is not used for accident investigation.",
+      "hint": "It's for the airline's internal data analysis, not the regulatory authority.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx6",
+      "front": "Describe the aural alerts associated with Master Warning and Master Caution on the B787.",
+      "back": "Master Warning: A continuous, high-pitched tone. Master Caution: A single chime. Both are accompanied by flashing red (Warning) or amber (Caution) lights on the glareshield.",
+      "hint": "Continuous tone vs. single chime.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx7",
+      "front": "How does the B787's dual HUD system differ from typical HUD implementations on other commercial aircraft?",
+      "back": "The B787 is certified with a standard dual HUD for both pilots as the primary flight instrument for takeoff and landing. Most other aircraft have HUD as an option or only for the captain. This allows for enhanced situational awareness and reduced transition training.",
+      "hint": "It's standard equipment for both seats.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx8",
+      "front": "What is the 'STATUS' page on EICAS used for, and when is it automatically displayed?",
+      "back": "The STATUS page displays system configuration information (e.g., hydraulic quantities, oxygen pressure, APU status) and any active or stored maintenance messages. It is automatically displayed when a system configuration change occurs (e.g., landing gear extension) or when selected manually.",
+      "hint": "Think of it as the 'systems summary' page.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx9",
+      "front": "Explain the role of the 'Display Units (DUs)' in the B787 cockpit.",
+      "back": "The DUs are large-format, high-resolution LCD screens that serve as the primary flight displays (PFD), navigation displays (ND), and EICAS displays. They are interchangeable and receive data from the CCS via the ARINC 664 network.",
+      "hint": "They are the screens themselves, not the computers.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx10",
+      "front": "What does the term 'EICAS Alert Level 3' refer to in B787 documentation?",
+      "back": "EICAS Alert Level 3 is an Advisory. It is displayed in amber text on the EICAS status line and requires no immediate crew action. It provides information about system status or configuration.",
+      "hint": "Level 1 is Warning, Level 2 is Caution, Level 3 is Advisory.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx11",
+      "front": "How does the B787's FDR/CVR unit ensure data survivability after a crash?",
+      "back": "The combined unit is housed in a crash-survivable, fire-resistant, and waterproof enclosure located in the tail cone. It is painted bright orange for visibility and equipped with an underwater locator beacon (ULB) that activates on immersion.",
+      "hint": "Think of the 'black box' design features.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "fx12",
+      "front": "What is the function of the 'MAINT' page on EICAS?",
+      "back": "The MAINT (Maintenance) page displays detailed system diagnostic data, including fault codes, LRU status, and test results. It is used by maintenance personnel and is not typically used during normal flight operations.",
+      "hint": "It's for the mechanics, not the pilots in flight.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx13",
+      "front": "Describe the 'Master Warning' and 'Master Caution' lights on the glareshield.",
+      "back": "They are two push-button lights. The Master Warning light flashes red, and the Master Caution light flashes amber. Pressing either light acknowledges the alert and resets the flashing, but the associated EICAS message remains displayed.",
+      "hint": "They are buttons as well as lights.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "fx14",
+      "front": "What is the 'SYSTEMS' page on EICAS used for?",
+      "back": "The SYSTEMS page displays synoptic diagrams of various aircraft systems (e.g., electrical, hydraulic, pneumatic, fuel). It allows the crew to monitor system status and troubleshoot anomalies.",
+      "hint": "Think of the graphical diagrams of systems.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "fx15",
+      "front": "How does the B787's indicating system handle a failed Display Unit (DU)?",
+      "back": "The system automatically reconfigures the remaining DUs to display critical flight information. For example, if a PFD fails, the adjacent ND may display a composite PFD/ND format. The crew can also manually reconfigure using the Display Source panel.",
+      "hint": "The system has automatic reversionary modes.",
+      "difficulty": "Hard"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "0": "P",
+      "1": "F",
+      "2": "D",
+      "id": "x1"
+    },
+    {
+      "0": "N",
+      "1": "D",
+      "id": "x2"
+    },
+    {
+      "0": "H",
+      "1": "U",
+      "2": "D",
+      "id": "x3"
+    },
+    {
+      "0": "E",
+      "1": "I",
+      "2": "C",
+      "3": "A",
+      "4": "S",
+      "id": "x4"
+    }
+  ],
   "troubleshooting": {
     "title": "ATA 31 Troubleshooting",
     "scenarios": []

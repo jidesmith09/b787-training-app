@@ -195,6 +195,111 @@
       "back": "In a federated system, each function has its own LRU with a dedicated processor, power supply, and I/O. In the CCS, the application software runs on a shared GPM, and I/O is handled by RDCs over the CDN.",
       "hint": "Think 'one box per function' vs. 'shared computing resources'.",
       "difficulty": "medium"
+    },
+    {
+      "id": "fx1",
+      "front": "What is the primary benefit of the Common Core System (CCS) architecture on the B787 compared to traditional LRU-based systems?",
+      "back": "The CCS reduces weight, power consumption, and cooling requirements by replacing dozens of separate LRUs with 2 Core Processor Modules (CPMs) and 2 Remote Data Concentrators (RDCs) per zone. It also enables centralized software updates and fault isolation.",
+      "hint": "Think about consolidation and efficiency.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx2",
+      "front": "How many levels of redundancy exist in the B787 IMA for critical flight control systems, and what is the specific architecture?",
+      "back": "Critical flight controls are Quadruplex redundant, achieved through 4 independent CPMs (Left, Right, Center, and Tail zones), each with dedicated power and data paths. This ensures no single failure causes loss of control.",
+      "hint": "Count the CPMs in the four zones.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the role of Solid-State Power Controllers (SSPCs) in the B787 IMA and how they differ from traditional thermal circuit breakers.",
+      "back": "SSPCs are software-controlled electronic switches that replace thermal circuit breakers. They provide overcurrent protection, remote reset capability via the Maintenance Page, and real-time load monitoring. Unlike thermal breakers, they do not require physical access to reset and can be programmed for different trip curves.",
+      "hint": "Consider remote reset and software control.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx4",
+      "front": "What data bus is the backbone of the B787 IMA network, and what are its key characteristics?",
+      "back": "The backbone is ARINC 664 (AFDX), a deterministic switched Ethernet network operating at 100 Mbps. It uses virtual links (VLs) for guaranteed bandwidth and redundancy, ensuring deterministic timing for critical avionics data.",
+      "hint": "Think high-speed, deterministic Ethernet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx5",
+      "front": "Describe the concept of virtualization in the B787 Core Processor Modules (CPMs) and its safety significance.",
+      "back": "Each CPM hosts multiple virtual machines (VMs), each running a separate application (e.g., Flight Management, Autoflight, Air Data). Virtualization ensures fault containment—a failure in one VM cannot affect others, meeting DAL A requirements without dedicated hardware.",
+      "hint": "Think software isolation and fault containment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "What voltage powers the Common Core System (CCS), and how is backup power provided?",
+      "back": "The CCS operates on 28 VDC from the aircraft electrical system. Each CPM has a dedicated battery-backed power supply (BBPS) that provides at least 10 minutes of operation in case of total AC power loss, ensuring safe landing capability.",
+      "hint": "Consider DC power and emergency backup.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx7",
+      "front": "How do Remote Data Concentrators (RDCs) function in the B787 IMA, and what is their primary advantage?",
+      "back": "RDCs are distributed I/O units that interface with sensors, actuators, and discrete signals in each zone. They digitize analog signals and transmit data over AFDX to the CPMs. Their advantage is reducing wiring weight and complexity by localizing data acquisition.",
+      "hint": "Think distributed I/O and reduced wiring.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx8",
+      "front": "What happens if a Core Processor Module (CPM) fails in flight? Describe the reversionary mode.",
+      "back": "If a CPM fails, its hosted applications automatically migrate to another healthy CPM via the AFDX network, provided sufficient processing capacity exists. For critical functions, the system degrades gracefully (e.g., from quadruplex to triplex). No pilot action is required, but a status message appears on EICAS.",
+      "hint": "Think automatic migration and graceful degradation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx9",
+      "front": "What is the purpose of the ARINC 429 bus in the B787 IMA, given the primary use of AFDX?",
+      "back": "ARINC 429 is retained as a secondary bus for legacy sensors (e.g., some air data probes, engine parameters) that do not support AFDX. It provides backward compatibility and a simple, proven interface for non-critical data.",
+      "hint": "Think legacy sensor compatibility.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx10",
+      "front": "How does the B787 IMA handle software updates, and what is a key certification consideration?",
+      "back": "Software updates are performed centrally via a data loader connected to the CCS. All CPMs and RDCs can be updated simultaneously. Certification requires that updates do not affect safety-critical functions (DAL A) and are validated through regression testing per DO-178C.",
+      "hint": "Think centralized loading and safety-critical validation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx11",
+      "front": "What is the function of the Tail Zone CPM in the B787 IMA?",
+      "back": "The Tail Zone CPM hosts applications for systems located in the aft fuselage, such as auxiliary power unit (APU) controls, tail cone lighting, and some cabin systems. It provides redundancy for functions that are not flight-critical but require local processing.",
+      "hint": "Think aft systems and APU.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx12",
+      "front": "Explain the concept of 'deterministic timing' in the AFDX network and why it is critical for fly-by-wire systems.",
+      "back": "Deterministic timing means that data packets arrive within a guaranteed maximum latency, regardless of network load. This is achieved through virtual links (VLs) with fixed bandwidth allocation. It is critical for fly-by-wire to ensure control commands and sensor data are delivered predictably for stability and safety.",
+      "hint": "Think guaranteed latency and virtual links.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx13",
+      "front": "How does the B787 IMA support the Electronic Flight Bag (EFB) integration?",
+      "back": "The EFB connects to the CCS via a dedicated AFDX port, allowing it to access aircraft data (e.g., position, fuel, performance) for applications like electronic charts and performance calculations. The IMA provides a secure data partition to prevent EFB software from affecting critical systems.",
+      "hint": "Think secure data access and partitioning.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx14",
+      "front": "What is the role of the Maintenance Page in the B787 IMA for fault isolation?",
+      "back": "The Maintenance Page provides a centralized interface to view system status, fault logs, and reset SSPCs or software applications. It uses Built-In Test Equipment (BITE) data from CPMs and RDCs to isolate faults to a specific LRU or software module, reducing troubleshooting time.",
+      "hint": "Think centralized fault display and reset capability.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx15",
+      "front": "Describe the power-up sequence of the B787 IMA and how it ensures system integrity.",
+      "back": "On power-up, the CCS performs a Power-On Self-Test (POST) for each CPM and RDC. The CPMs then load their operating system and virtual machines from non-volatile memory. The AFDX network establishes virtual links, and applications start in a predefined order (critical first). If any component fails POST, it is isolated and reported via EICAS.",
+      "hint": "Think POST, sequential loading, and isolation.",
+      "difficulty": "hard"
     }
   ],
   "questions": [],

@@ -74,6 +74,12 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-4">
             <Link
+              href="/eicas"
+              className="text-xs font-semibold uppercase tracking-wider text-[#F5A623] hover:text-[#F5A623]/80 transition-colors"
+            >
+              EICAS SIM
+            </Link>
+            <Link
               href="/exterior"
               className="text-xs font-semibold uppercase tracking-wider text-[#5A6070] hover:text-[#E8ECF1] transition-colors"
             >

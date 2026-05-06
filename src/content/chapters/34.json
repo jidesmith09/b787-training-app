@@ -211,6 +211,111 @@
       "back": "Flight in RVSM airspace should be avoided.",
       "hint": "It's a specific operational limitation for RVSM.",
       "difficulty": "medium"
+    },
+    {
+      "id": "fx1",
+      "front": "Describe the IRS alignment process on the B787, including the differences between ALIGN, NAV, and ATT modes.",
+      "back": "The IRS alignment is automatic in ALIGN mode, requiring 3–5 minutes for a fast alignment if the aircraft position is known, or 10 minutes for a full alignment. In NAV mode, the system aligns manually with the same time requirements. ATT mode provides only attitude and heading data, without position information, and is used when alignment is not possible or for in-flight restart.",
+      "hint": "Consider the time requirements and position data availability for each mode.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx2",
+      "front": "How many GPS receivers are installed on the B787, and how do they interact with the FMS?",
+      "back": "Two independent GPS receivers (GPS 1 and GPS 2) are installed, each with its own antenna. They provide independent position data to the FMS and are not coupled to the IRS. GPS is the primary source for RAIM predictions.",
+      "hint": "Think about redundancy and the role of RAIM.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx3",
+      "front": "Explain the integration of ADIRUs on the B787 and how they replace traditional pitot-static systems.",
+      "back": "The B787 has two ADIRUs (ADIRU 1 and ADIRU 2), each combining an Air Data Module (ADM) and an Inertial Reference Unit (IRU). They provide airspeed, altitude, angle of attack, and inertial data via ARINC 429 buses, eliminating the need for a separate pitot-static system.",
+      "hint": "Focus on the combination of air data and inertial functions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx4",
+      "front": "What is the priority order for FMS navigation source selection on the B787, and when would IRS-only navigation be used?",
+      "back": "The priority order is GPS > IRS > DME/DME > VOR/DME. IRS-only navigation is used when GPS and radio navigation aids are unavailable, such as in polar regions or during GPS outages.",
+      "hint": "Consider the hierarchy and scenarios where GPS is lost.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx5",
+      "front": "Describe the RAIM prediction process on the B787 and its importance for navigation.",
+      "back": "RAIM (Receiver Autonomous Integrity Monitoring) is performed by the GPS receivers to detect and exclude faulty satellites. Predictions are made for the intended flight path to ensure GPS integrity, especially during approach and oceanic operations. If RAIM is unavailable, the FMS may revert to other navigation sources.",
+      "hint": "Think about integrity monitoring and its impact on flight planning.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx6",
+      "front": "How does the B787's Flight Management System (FMS) handle a loss of GPS signal?",
+      "back": "Upon GPS loss, the FMS automatically reverts to the next available source in the priority order (IRS, then DME/DME, then VOR/DME). The crew is alerted via a navigation status message, and position accuracy may degrade over time due to IRS drift.",
+      "hint": "Consider the automatic source switching and crew alerts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx7",
+      "front": "What is the purpose of the Inertial Reference System (IRS) in ATT mode, and when is it used?",
+      "back": "ATT mode provides only attitude and heading data, without position or ground speed. It is used for in-flight restart of the IRS after a failure, or when the aircraft cannot align due to movement or power loss. It allows continued flight with limited navigation capability.",
+      "hint": "Focus on the limitations and operational scenarios.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx8",
+      "front": "Explain the role of the Air Data Module (ADM) in the B787's ADIRU system.",
+      "back": "The ADM measures pitot and static pressures, total air temperature, and angle of attack. It converts these into digital data (airspeed, altitude, Mach number) and sends them via ARINC 429 to the ADIRU and other systems. It replaces traditional pneumatic instruments.",
+      "hint": "Think about the conversion of analog pressure to digital data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx9",
+      "front": "How does the B787 ensure redundancy in navigation data distribution?",
+      "back": "The aircraft uses dual ADIRUs, dual GPS receivers, and multiple ARINC 429 data buses. Each ADIRU and GPS receiver independently computes and broadcasts data. The FMS and other systems (e.g., flight displays, autopilot) can select from either source, ensuring no single point of failure.",
+      "hint": "Consider the dual architecture and bus design.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx10",
+      "front": "What is the significance of the 'NAV' mode during IRS alignment, and what happens if the aircraft moves during alignment?",
+      "back": "In NAV mode, the IRS aligns based on known position input. If the aircraft moves during alignment (e.g., pushed back or towed), the alignment may be interrupted or fail, requiring a restart. The system detects motion via accelerometers and may switch to ATT mode if alignment cannot complete.",
+      "hint": "Think about motion sensitivity and alignment failure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx11",
+      "front": "Describe the DME/DME navigation capability on the B787 and its limitations.",
+      "back": "DME/DME navigation uses distance measurements from two or more DME stations to triangulate position. It is available only within range of suitable ground stations and requires a database of station locations. Accuracy degrades with station geometry (e.g., low angle between stations).",
+      "hint": "Consider the need for multiple stations and geometric dilution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx12",
+      "front": "How does the B787's FMS handle VOR/DME navigation compared to GPS?",
+      "back": "VOR/DME provides bearing and distance from a single station, giving a radial fix. It is less accurate than GPS and is used as a backup when GPS and DME/DME are unavailable. The FMS automatically selects VOR/DME if higher-priority sources fail, but it requires manual tuning or database selection.",
+      "hint": "Think about accuracy and manual intervention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fx13",
+      "front": "What is the purpose of the RAIM prediction in the B787's flight planning, and how is it displayed to the crew?",
+      "back": "RAIM prediction ensures GPS integrity for the intended route, especially during non-precision approaches and oceanic navigation. It is displayed on the FMS flight plan page or via a dedicated RAIM prediction page. If RAIM is predicted to be unavailable, the crew must plan an alternate navigation method.",
+      "hint": "Consider the display location and operational impact.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx14",
+      "front": "Explain the process of IRS drift compensation on the B787 during extended navigation.",
+      "back": "The IRS continuously corrects for gyroscopic drift using accelerometer data and, when available, GPS updates. In IRS-only mode, drift accumulates over time (typically 0.8–1.0 nautical miles per hour). The FMS may use position updates from radio aids to reduce drift if available.",
+      "hint": "Think about drift rate and correction methods.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fx15",
+      "front": "What are the crew actions if both GPS receivers fail on the B787?",
+      "back": "The crew must verify the failure via the navigation status page. The FMS will automatically revert to IRS, then DME/DME or VOR/DME. The crew should monitor position accuracy, consider switching to raw data navigation (e.g., VOR or NDB), and coordinate with ATC for radar vectors or alternative routing.",
+      "hint": "Consider the automatic reversion and manual backup procedures.",
+      "difficulty": "hard"
     }
   ],
   "questions": [],

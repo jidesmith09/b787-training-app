@@ -34,488 +34,7 @@
       "content": "Control and integration with other systems use the Common Data Network (CDN) and a dedicated electrical power system data bus."
     }
   ],
-  "images": [
-    {
-      "filename": "page001_img01.png",
-      "caption": "ATA 24 Electrical Power — Page 1 (Distribution Diagram)",
-      "pageNumber": 1
-    },
-    {
-      "filename": "page006_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 6 (Distribution Diagram)",
-      "pageNumber": 6
-    },
-    {
-      "filename": "page011_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 11 (Distribution Diagram)",
-      "pageNumber": 11
-    },
-    {
-      "filename": "page016_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 16 (Distribution Diagram)",
-      "pageNumber": 16
-    },
-    {
-      "filename": "page021_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 21 (Distribution Diagram)",
-      "pageNumber": 21
-    },
-    {
-      "filename": "page026_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 26 (Distribution Diagram)",
-      "pageNumber": 26
-    },
-    {
-      "filename": "page031_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 31 (Distribution Diagram)",
-      "pageNumber": 31
-    },
-    {
-      "filename": "page036_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 36 (Distribution Diagram)",
-      "pageNumber": 36
-    },
-    {
-      "filename": "page041_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 41 (Distribution Diagram)",
-      "pageNumber": 41
-    },
-    {
-      "filename": "page046_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 46 (Distribution Diagram)",
-      "pageNumber": 46
-    },
-    {
-      "filename": "page051_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 51 (Distribution Diagram)",
-      "pageNumber": 51
-    },
-    {
-      "filename": "page056_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 56 (Distribution Diagram)",
-      "pageNumber": 56
-    },
-    {
-      "filename": "page061_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 61 (Distribution Diagram)",
-      "pageNumber": 61
-    },
-    {
-      "filename": "page066_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 66 (Distribution Diagram)",
-      "pageNumber": 66
-    },
-    {
-      "filename": "page071_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 71 (Distribution Diagram)",
-      "pageNumber": 71
-    },
-    {
-      "filename": "page076_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 76 (Distribution Diagram)",
-      "pageNumber": 76
-    },
-    {
-      "filename": "page081_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 81 (Distribution Diagram)",
-      "pageNumber": 81
-    },
-    {
-      "filename": "page086_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 86 (Distribution Diagram)",
-      "pageNumber": 86
-    },
-    {
-      "filename": "page091_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 91 (Distribution Diagram)",
-      "pageNumber": 91
-    },
-    {
-      "filename": "page096_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 96 (Distribution Diagram)",
-      "pageNumber": 96
-    },
-    {
-      "filename": "page101_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 101 (Distribution Diagram)",
-      "pageNumber": 101
-    },
-    {
-      "filename": "page106_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 106 (Distribution Diagram)",
-      "pageNumber": 106
-    },
-    {
-      "filename": "page111_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 111 (Distribution Diagram)",
-      "pageNumber": 111
-    },
-    {
-      "filename": "page116_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 116 (Distribution Diagram)",
-      "pageNumber": 116
-    },
-    {
-      "filename": "page121_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 121 (Distribution Diagram)",
-      "pageNumber": 121
-    },
-    {
-      "filename": "page126_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 126 (Distribution Diagram)",
-      "pageNumber": 126
-    },
-    {
-      "filename": "page131_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 131 (Distribution Diagram)",
-      "pageNumber": 131
-    },
-    {
-      "filename": "page136_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 136 (Distribution Diagram)",
-      "pageNumber": 136
-    },
-    {
-      "filename": "page141_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 141 (Distribution Diagram)",
-      "pageNumber": 141
-    },
-    {
-      "filename": "page146_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 146 (Distribution Diagram)",
-      "pageNumber": 146
-    },
-    {
-      "filename": "page151_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 151 (Distribution Diagram)",
-      "pageNumber": 151
-    },
-    {
-      "filename": "page156_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 156 (Distribution Diagram)",
-      "pageNumber": 156
-    },
-    {
-      "filename": "page161_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 161 (Distribution Diagram)",
-      "pageNumber": 161
-    },
-    {
-      "filename": "page166_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 166 (Distribution Diagram)",
-      "pageNumber": 166
-    },
-    {
-      "filename": "page171_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 171 (Distribution Diagram)",
-      "pageNumber": 171
-    },
-    {
-      "filename": "page176_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 176 (Distribution Diagram)",
-      "pageNumber": 176
-    },
-    {
-      "filename": "page181_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 181 (Distribution Diagram)",
-      "pageNumber": 181
-    },
-    {
-      "filename": "page186_img01.png",
-      "caption": "ATA 24 Electrical Power — Page 186 (Distribution Diagram)",
-      "pageNumber": 186
-    },
-    {
-      "filename": "page191_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 191 (Distribution Diagram)",
-      "pageNumber": 191
-    },
-    {
-      "filename": "page196_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 196 (Distribution Diagram)",
-      "pageNumber": 196
-    },
-    {
-      "filename": "page201_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 201 (Distribution Diagram)",
-      "pageNumber": 201
-    },
-    {
-      "filename": "page206_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 206 (Distribution Diagram)",
-      "pageNumber": 206
-    },
-    {
-      "filename": "page211_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 211 (Distribution Diagram)",
-      "pageNumber": 211
-    },
-    {
-      "filename": "page216_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 216 (Distribution Diagram)",
-      "pageNumber": 216
-    },
-    {
-      "filename": "page221_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 221 (Distribution Diagram)",
-      "pageNumber": 221
-    },
-    {
-      "filename": "page226_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 226 (Distribution Diagram)",
-      "pageNumber": 226
-    },
-    {
-      "filename": "page231_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 231 (Distribution Diagram)",
-      "pageNumber": 231
-    },
-    {
-      "filename": "page236_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 236 (Distribution Diagram)",
-      "pageNumber": 236
-    },
-    {
-      "filename": "page241_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 241 (Distribution Diagram)",
-      "pageNumber": 241
-    },
-    {
-      "filename": "page246_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 246 (Distribution Diagram)",
-      "pageNumber": 246
-    },
-    {
-      "filename": "page251_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 251 (Distribution Diagram)",
-      "pageNumber": 251
-    },
-    {
-      "filename": "page256_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 256 (Distribution Diagram)",
-      "pageNumber": 256
-    },
-    {
-      "filename": "page261_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 261 (Distribution Diagram)",
-      "pageNumber": 261
-    },
-    {
-      "filename": "page266_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 266 (Distribution Diagram)",
-      "pageNumber": 266
-    },
-    {
-      "filename": "page271_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 271 (Distribution Diagram)",
-      "pageNumber": 271
-    },
-    {
-      "filename": "page276_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 276 (Distribution Diagram)",
-      "pageNumber": 276
-    },
-    {
-      "filename": "page281_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 281 (Distribution Diagram)",
-      "pageNumber": 281
-    },
-    {
-      "filename": "page286_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 286 (Distribution Diagram)",
-      "pageNumber": 286
-    },
-    {
-      "filename": "page291_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 291 (Distribution Diagram)",
-      "pageNumber": 291
-    },
-    {
-      "filename": "page296_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 296 (Distribution Diagram)",
-      "pageNumber": 296
-    },
-    {
-      "filename": "page301_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 301 (Distribution Diagram)",
-      "pageNumber": 301
-    },
-    {
-      "filename": "page306_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 306 (Distribution Diagram)",
-      "pageNumber": 306
-    },
-    {
-      "filename": "page311_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 311 (Distribution Diagram)",
-      "pageNumber": 311
-    },
-    {
-      "filename": "page316_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 316 (Distribution Diagram)",
-      "pageNumber": 316
-    },
-    {
-      "filename": "page321_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 321 (Distribution Diagram)",
-      "pageNumber": 321
-    },
-    {
-      "filename": "page326_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 326 (Distribution Diagram)",
-      "pageNumber": 326
-    },
-    {
-      "filename": "page331_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 331 (Distribution Diagram)",
-      "pageNumber": 331
-    },
-    {
-      "filename": "page336_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 336 (Distribution Diagram)",
-      "pageNumber": 336
-    },
-    {
-      "filename": "page341_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 341 (Distribution Diagram)",
-      "pageNumber": 341
-    },
-    {
-      "filename": "page346_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 346 (Distribution Diagram)",
-      "pageNumber": 346
-    },
-    {
-      "filename": "page351_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 351 (Distribution Diagram)",
-      "pageNumber": 351
-    },
-    {
-      "filename": "page356_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 356 (Distribution Diagram)",
-      "pageNumber": 356
-    },
-    {
-      "filename": "page002_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 2",
-      "pageNumber": 2
-    },
-    {
-      "filename": "page002_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 2",
-      "pageNumber": 2
-    },
-    {
-      "filename": "page002_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 2",
-      "pageNumber": 2
-    },
-    {
-      "filename": "page045_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 45",
-      "pageNumber": 45
-    },
-    {
-      "filename": "page045_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 45",
-      "pageNumber": 45
-    },
-    {
-      "filename": "page045_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 45",
-      "pageNumber": 45
-    },
-    {
-      "filename": "page095_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 95",
-      "pageNumber": 95
-    },
-    {
-      "filename": "page095_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 95",
-      "pageNumber": 95
-    },
-    {
-      "filename": "page095_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 95",
-      "pageNumber": 95
-    },
-    {
-      "filename": "page145_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 145",
-      "pageNumber": 145
-    },
-    {
-      "filename": "page145_img02.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 145",
-      "pageNumber": 145
-    },
-    {
-      "filename": "page145_img03.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 145",
-      "pageNumber": 145
-    },
-    {
-      "filename": "page200_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 200",
-      "pageNumber": 200
-    },
-    {
-      "filename": "page200_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 200",
-      "pageNumber": 200
-    },
-    {
-      "filename": "page200_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 200",
-      "pageNumber": 200
-    },
-    {
-      "filename": "page250_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 250",
-      "pageNumber": 250
-    },
-    {
-      "filename": "page250_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 250",
-      "pageNumber": 250
-    },
-    {
-      "filename": "page250_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 250",
-      "pageNumber": 250
-    },
-    {
-      "filename": "page300_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 300",
-      "pageNumber": 300
-    },
-    {
-      "filename": "page300_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 300",
-      "pageNumber": 300
-    },
-    {
-      "filename": "page300_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 300",
-      "pageNumber": 300
-    },
-    {
-      "filename": "page340_img01.jpeg",
-      "caption": "ATA 24 Electrical Power — Page 340",
-      "pageNumber": 340
-    },
-    {
-      "filename": "page340_img02.png",
-      "caption": "ATA 24 Electrical Power — Page 340",
-      "pageNumber": 340
-    },
-    {
-      "filename": "page340_img03.png",
-      "caption": "ATA 24 Electrical Power — Page 340",
-      "pageNumber": 340
-    }
-  ],
+  "images": [],
   "flashcards": [
     {
       "id": "fc1",
@@ -900,6 +419,210 @@
       "explanation": "The ASGs are listed as main power generation sources, along with the VFSGs, in the teaching points.",
       "difficulty": "medium",
       "realWorldExample": "During a B787 flight with an engine failure, the APU ASG provides primary power to the electrical system until landing."
+    },
+    {
+      "0": "P",
+      "1": "n",
+      "2": "e",
+      "3": "u",
+      "4": "m",
+      "5": "a",
+      "6": "t",
+      "7": "i",
+      "8": "c",
+      "9": " ",
+      "10": "b",
+      "11": "l",
+      "12": "e",
+      "13": "e",
+      "14": "d",
+      "15": " ",
+      "16": "a",
+      "17": "i",
+      "18": "r",
+      "19": " ",
+      "20": "f",
+      "21": "r",
+      "22": "o",
+      "23": "m",
+      "24": " ",
+      "25": "t",
+      "26": "h",
+      "27": "e",
+      "28": " ",
+      "29": "A",
+      "30": "P",
+      "31": "U",
+      "id": "x1"
+    },
+    {
+      "0": "E",
+      "1": "l",
+      "2": "e",
+      "3": "c",
+      "4": "t",
+      "5": "r",
+      "6": "i",
+      "7": "c",
+      "8": " ",
+      "9": "p",
+      "10": "o",
+      "11": "w",
+      "12": "e",
+      "13": "r",
+      "14": " ",
+      "15": "f",
+      "16": "r",
+      "17": "o",
+      "18": "m",
+      "19": " ",
+      "20": "t",
+      "21": "h",
+      "22": "e",
+      "23": " ",
+      "24": "V",
+      "25": "a",
+      "26": "r",
+      "27": "i",
+      "28": "a",
+      "29": "b",
+      "30": "l",
+      "31": "e",
+      "32": " ",
+      "33": "F",
+      "34": "r",
+      "35": "e",
+      "36": "q",
+      "37": "u",
+      "38": "e",
+      "39": "n",
+      "40": "c",
+      "41": "y",
+      "42": " ",
+      "43": "S",
+      "44": "t",
+      "45": "a",
+      "46": "r",
+      "47": "t",
+      "48": "e",
+      "49": "r",
+      "50": " ",
+      "51": "G",
+      "52": "e",
+      "53": "n",
+      "54": "e",
+      "55": "r",
+      "56": "a",
+      "57": "t",
+      "58": "o",
+      "59": "r",
+      "60": "s",
+      "61": " ",
+      "62": "(",
+      "63": "V",
+      "64": "F",
+      "65": "S",
+      "66": "G",
+      "67": "s",
+      "68": ")",
+      "id": "x2"
+    },
+    {
+      "0": "H",
+      "1": "y",
+      "2": "d",
+      "3": "r",
+      "4": "a",
+      "5": "u",
+      "6": "l",
+      "7": "i",
+      "8": "c",
+      "9": " ",
+      "10": "p",
+      "11": "r",
+      "12": "e",
+      "13": "s",
+      "14": "s",
+      "15": "u",
+      "16": "r",
+      "17": "e",
+      "18": " ",
+      "19": "f",
+      "20": "r",
+      "21": "o",
+      "22": "m",
+      "23": " ",
+      "24": "t",
+      "25": "h",
+      "26": "e",
+      "27": " ",
+      "28": "E",
+      "29": "l",
+      "30": "e",
+      "31": "c",
+      "32": "t",
+      "33": "r",
+      "34": "i",
+      "35": "c",
+      "36": " ",
+      "37": "M",
+      "38": "o",
+      "39": "t",
+      "40": "o",
+      "41": "r",
+      "42": " ",
+      "43": "P",
+      "44": "u",
+      "45": "m",
+      "46": "p",
+      "47": "s",
+      "48": " ",
+      "49": "(",
+      "50": "E",
+      "51": "M",
+      "52": "P",
+      "53": "s",
+      "54": ")",
+      "id": "x3"
+    },
+    {
+      "0": "C",
+      "1": "r",
+      "2": "o",
+      "3": "s",
+      "4": "s",
+      "5": "-",
+      "6": "b",
+      "7": "l",
+      "8": "e",
+      "9": "e",
+      "10": "d",
+      "11": " ",
+      "12": "f",
+      "13": "r",
+      "14": "o",
+      "15": "m",
+      "16": " ",
+      "17": "t",
+      "18": "h",
+      "19": "e",
+      "20": " ",
+      "21": "o",
+      "22": "p",
+      "23": "p",
+      "24": "o",
+      "25": "s",
+      "26": "i",
+      "27": "t",
+      "28": "e",
+      "29": " ",
+      "30": "e",
+      "31": "n",
+      "32": "g",
+      "33": "i",
+      "34": "n",
+      "35": "e",
+      "id": "x4"
     }
   ],
   "troubleshooting": {
